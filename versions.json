@@ -1201,6 +1201,11 @@
    "version": 1,
    "at": "2026-12-25",
    "hash": "0dc88fe54b5c8bdc"
+  },
+  {
+   "version": 2,
+   "at": "2026-12-26",
+   "hash": "92f4af396fad2dad"
   }
  ],
  "articles/grammar/hebrew/h2": [
@@ -1215,6 +1220,11 @@
    "version": 1,
    "at": "2026-12-25",
    "hash": "6c2e4a19f8255ae1"
+  },
+  {
+   "version": 2,
+   "at": "2026-12-26",
+   "hash": "9493cc630020945f"
   }
  ],
  "articles/grammar/hebrew/h4": [
@@ -1236,6 +1246,11 @@
    "version": 1,
    "at": "2026-12-25",
    "hash": "259eca432ff4387d"
+  },
+  {
+   "version": 2,
+   "at": "2026-12-26",
+   "hash": "5cdf69a67e8d7b17"
   }
  ],
  "articles/grammar/hebrew/h7": [
@@ -1243,6 +1258,11 @@
    "version": 1,
    "at": "2026-12-25",
    "hash": "29a3fd9e6ea00fca"
+  },
+  {
+   "version": 2,
+   "at": "2026-12-26",
+   "hash": "d99ceb4af57bdd5c"
   }
  ],
  "articles/grammar/hebrew/h8": [
@@ -1250,6 +1270,11 @@
    "version": 1,
    "at": "2026-12-25",
    "hash": "d2fe854311e5ffa6"
+  },
+  {
+   "version": 2,
+   "at": "2026-12-26",
+   "hash": "c269fc97af382748"
   }
  ],
  "articles/grammar/hebrew/h9": [
@@ -1264,6 +1289,11 @@
    "version": 1,
    "at": "2026-12-25",
    "hash": "27f800c3d2c33f80"
+  },
+  {
+   "version": 2,
+   "at": "2026-12-26",
+   "hash": "190e3967b04da064"
   }
  ],
  "articles/grammar/hebrew/h11": [
@@ -1271,6 +1301,11 @@
    "version": 1,
    "at": "2026-12-25",
    "hash": "49e098267c8b0212"
+  },
+  {
+   "version": 2,
+   "at": "2026-12-26",
+   "hash": "a351a1838470b1c6"
   }
  ],
  "articles/grammar/greek/g1": [
@@ -1285,6 +1320,11 @@
    "version": 1,
    "at": "2026-12-25",
    "hash": "572a701804f12871"
+  },
+  {
+   "version": 2,
+   "at": "2026-12-26",
+   "hash": "e0204ace05c613b9"
   }
  ],
  "articles/grammar/greek/g3": [
@@ -1299,6 +1339,11 @@
    "version": 1,
    "at": "2026-12-25",
    "hash": "6f6b5c252a51320b"
+  },
+  {
+   "version": 2,
+   "at": "2026-12-26",
+   "hash": "6bca9ca99af98d33"
   }
  ],
  "articles/grammar/greek/g5": [
@@ -1306,6 +1351,11 @@
    "version": 1,
    "at": "2026-12-25",
    "hash": "ad87edb0aa9f62eb"
+  },
+  {
+   "version": 2,
+   "at": "2026-12-26",
+   "hash": "70412d35fda7e079"
   }
  ],
  "articles/grammar/greek/g6": [
@@ -1313,6 +1363,11 @@
    "version": 1,
    "at": "2026-12-25",
    "hash": "6af15ff45d544808"
+  },
+  {
+   "version": 2,
+   "at": "2026-12-26",
+   "hash": "698e48b304e2bd52"
   }
  ],
  "articles/grammar/greek/g7": [
@@ -1320,6 +1375,11 @@
    "version": 1,
    "at": "2026-12-25",
    "hash": "b66d487b672c067c"
+  },
+  {
+   "version": 2,
+   "at": "2026-12-26",
+   "hash": "a9878bffb4cc285d"
   }
  ],
  "articles/grammar/greek/g8": [
@@ -1327,6 +1387,11 @@
    "version": 1,
    "at": "2026-12-25",
    "hash": "eecce9b06306762e"
+  },
+  {
+   "version": 2,
+   "at": "2026-12-26",
+   "hash": "8610fffc2e83a468"
   }
  ],
  "articles/grammar/greek/g9": [
@@ -1341,6 +1406,11 @@
    "version": 1,
    "at": "2026-12-25",
    "hash": "dcaeb4a9068fda20"
+  },
+  {
+   "version": 2,
+   "at": "2026-12-26",
+   "hash": "c5eae25cb95c5acf"
   }
  ],
  "articles/grammar/greek/g11": [
@@ -1348,6 +1418,11 @@
    "version": 1,
    "at": "2026-12-25",
    "hash": "e05a6983ffe81906"
+  },
+  {
+   "version": 2,
+   "at": "2026-12-26",
+   "hash": "490ea11efd5f4f27"
   }
  ]
 }

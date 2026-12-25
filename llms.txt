@@ -13,28 +13,28 @@
 
 语法怎样影响经文理解，分条说明；每条的编号就是锚点，如 H4.1 在 `https://lodebar2026.github.io/original-bible-reader/articles/grammar/hebrew/h4/#h4-1`。
 
-- [H1 动词形式](https://lodebar2026.github.io/original-bible-reader/articles/grammar/hebrew/h1/)（希伯来文，未审校）：qatal（完成式）；yiqtol（未完成式）；wayyiqtol 与叙事主线；weqatal；分词作谓语；诗歌里 qatal 与 yiqtol 交替；分词作名词或修饰语；היה：是、有、发生、成为
+- [H1 动词形式：时间与体](https://lodebar2026.github.io/original-bible-reader/articles/grammar/hebrew/h1/)（希伯来文，未审校）：qatal（完成式）；yiqtol（未完成式）；wayyiqtol 与叙事主线；weqatal；分词作谓语；诗歌里 qatal 与 yiqtol 交替；分词作名词或修饰语；היה：是、有、发生、成为
 - [H2 意愿与命令](https://lodebar2026.github.io/original-bible-reader/articles/grammar/hebrew/h2/)（希伯来文，未审校）：祈使式、jussive、cohortative；意愿式串联：目的与结果；两种禁止：לֹא + yiqtol 与 אַל + jussive；weyiqtol（וְ 加 yiqtol）
-- [H3 动词词干](https://lodebar2026.github.io/original-bible-reader/articles/grammar/hebrew/h3/)（希伯来文，未审校）：Qal；Niphal；Piel：不只是“加强”；Hiphil：使动、宣告；Hithpael：反身、相互；被动词干与不说出施事者；罕见词干
+- [H3 动词词干](https://lodebar2026.github.io/original-bible-reader/articles/grammar/hebrew/h3/)（希伯来文，未审校）：Qal；Niphal；Piel：不只是“加强”；Hiphil：使动、宣告；Hithpael：反身、相互；被动词干（Pual、Hophal）与不说出施事者；罕见词干
 - [H4 不定式](https://lodebar2026.github.io/original-bible-reader/articles/grammar/hebrew/h4/)（希伯来文，未审校）：不定式独立形加同根动词；不定式附属形：时间、目的、说明；不定式独立形单独用
 - [H5 名词](https://lodebar2026.github.io/original-bible-reader/articles/grammar/hebrew/h5/)（希伯来文，未审校）：附属结构的各种关系；有定与无定；数：复数的几种意义，集合名词；语法性与所指；同位语；比较与最高级；形容词：修饰、作谓语、当名词；数词的几种用法；方向词尾 ־ָה
-- [H6 代词与指示](https://lodebar2026.github.io/original-bible-reader/articles/grammar/hebrew/h6/)（希伯来文，未审校）：独立代词与动词并用；代词后缀：所属还是对象；人称与数的突然转换；指示代词：这、那；“有人”“什么都不”：不定的说法
-- [H7 语序与句型](https://lodebar2026.github.io/original-bible-reader/articles/grammar/hebrew/h7/)（希伯来文，未审校）：动词前的成分：话题与焦点；名词句：分类与指认；悬置成分加复指代词；省略与一词管两行；主语与动词的数不一致；宾语标记 אֵת 与双宾语；呼语
-- [H8 连接与关系](https://lodebar2026.github.io/original-bible-reader/articles/grammar/hebrew/h8/)（希伯来文，未审校）：waw：接续、对比、背景、说明；כִּי：因为、当、引出内容、“却”；אֲשֶׁר 从句；条件句与誓言式 אִם；介词 בְּ、לְ、מִן、עַל 中影响理解的用法；疑问句；两个动词合说一件事；גַּם、אַף、רַק、אַךְ：也、何况、只、实在；否定：לֹא、אֵין，以及“有” יֵשׁ；目的与防止：לְמַעַן、פֶּן、בַּעֲבוּר；כַּאֲשֶׁר、יַעַן、עֵקֶב、טֶרֶם：照着、因为、还没有；其余介词：אֶל、כְּ、עַד、עִם、אֵת、תַּחַת、אַחַר；感叹词；אוֹ：或
+- [H6 代词与指示](https://lodebar2026.github.io/original-bible-reader/articles/grammar/hebrew/h6/)（希伯来文，未审校）：独立代词与动词并用；代词后缀：所属还是对象；人称与数的突然转换；指示代词：这、那；“有人”“彼此”“什么都不”：不定的说法
+- [H7 语序与句型](https://lodebar2026.github.io/original-bible-reader/articles/grammar/hebrew/h7/)（希伯来文，未审校）：动词前的成分：话题与焦点；名词句：分类与指认；悬置成分加复指代词；省略与一词管两行；主语与动词的数不一致；宾语标记 אֵת、双宾语与同源宾语；呼语
+- [H8 连接与关系](https://lodebar2026.github.io/original-bible-reader/articles/grammar/hebrew/h8/)（希伯来文，未审校）：waw：接续、对比、背景、说明；כִּי：因为、当、引出内容、“却”；אֲשֶׁר 从句；条件句与誓言式 אִם；介词 בְּ、לְ、מִן、עַל 中影响理解的用法；疑问句；两个动词合说一件事；גַּם、אַף、רַק、אַךְ：也、何况、只、实在；否定：לֹא、אֵין，以及“有” יֵשׁ；目的与防止：לְמַעַן、פֶּן、בַּעֲבוּר；כַּאֲשֶׁר、יַעַן、עֵקֶב、טֶרֶם：照着、当……时候、因为、还没有；其余介词：אֶל、כְּ、עַד、עִם、אֵת、תַּחַת、אַחַר；感叹词；אוֹ：或；不用连词；让步：虽然、即使
 - [H9 惯用语](https://lodebar2026.github.io/original-bible-reader/articles/grammar/hebrew/h9/)（希伯来文，未审校）：动词加身体部位；同一说法有几个意思；动词加名词的固定搭配；带身体部位的介词短语；“……之子”；委婉说法；对话里的套语
 - [H10 语篇](https://lodebar2026.github.io/original-bible-reader/articles/grammar/hebrew/h10/)（希伯来文，未审校）：划分段落与场景；背景、插叙与倒叙；הִנֵּה：请人看；人物的称呼；重复与小改动；וְעַתָּה 与 לָכֵן：由事实转到结论；诗歌的平行句；首尾呼应与交错；句子副词：אָז、אוּלַי、אוּלָם、אֲבָל、אָכֵן
-- [H11 修辞](https://lodebar2026.github.io/original-bible-reader/articles/grammar/hebrew/h11/)（希伯来文，未审校）：比喻：明说与直说；借代；夸张；两端代表全部；两词合表一意（重言）；反问；反语；近音双关
+- [H11 修辞](https://lodebar2026.github.io/original-bible-reader/articles/grammar/hebrew/h11/)（希伯来文，未审校）：比喻：明喻与隐喻；借代；夸张；两端代表全部；两词合表一意（重言）；反问；反语；近音双关
 - [G1 动词的体与时态](https://lodebar2026.github.io/original-bible-reader/articles/grammar/greek/g1/)（希腊文，未审校）：体与时间：先看怎样呈现，再看何时发生；不定过去时：整体呈现，不等于“一次性”；现在时：进行、惯常、格言；历史现在时；未完成时；完成时与过去完成时；将来时
-- [G2 语态与语气](https://lodebar2026.github.io/original-bible-reader/articles/grammar/greek/g2/)（希腊文，未审校）：中间语态，以及只有中间、被动形的动词；被动与不说出施事者；虚拟语气：劝勉、犹疑、目的；οὐ μή 加虚拟语气；命令与禁止：现在时与不定过去时；祈愿语气：祝愿、“绝不可”、委婉的问法
+- [G2 语态与语气](https://lodebar2026.github.io/original-bible-reader/articles/grammar/greek/g2/)（希腊文，未审校）：中间语态，以及只有中间、被动形的动词；被动与不说出施事者；虚拟式：劝勉、犹疑、目的；οὐ μή 加虚拟式；命令与禁止：现在时与不定过去时；祈愿式：祝愿、“绝不可”、委婉的问法
 - [G3 格](https://lodebar2026.github.io/original-bible-reader/articles/grammar/greek/g3/)（希腊文，未审校）：主格与呼格；属格：主语性、宾语性等关系；与格：工具、范围、关联；宾格：双宾语、范围
-- [G4 冠词与形容词](https://lodebar2026.github.io/original-bible-reader/articles/grammar/greek/g4/)（希腊文，未审校）：冠词的作用：指认、归类、回指；无冠词名词：不定、性质、有定；动词前的无冠词表语；一个冠词管两个名词（Sharp 规则及其范围）；形容词的位置：修饰还是作谓语；比较级与最高级
-- [G5 代词](https://lodebar2026.github.io/original-bible-reader/articles/grammar/greek/g5/)（希腊文，未审校）：主格人称代词；αὐτός 的三种用法；关系代词与先行词不合；指示代词：οὗτος 与 ἐκεῖνος；不定代词与疑问代词：τις、τίς
-- [G6 分词与不定式](https://lodebar2026.github.io/original-bible-reader/articles/grammar/greek/g6/)（希腊文，未审校）：状语分词：时间、方式、原因、让步；伴随分词，与祈使式连用；独立属格；迂说结构；不定式：目的、结果、内容；带冠词的分词
+- [G4 冠词与形容词](https://lodebar2026.github.io/original-bible-reader/articles/grammar/greek/g4/)（希腊文，未审校）：冠词的作用：指认、归类、回指；无冠词名词：不定、性质、有定；系动词前的无冠词表语；一个冠词管两个名词（Sharp 规则及其范围）；形容词的位置：修饰还是作谓语；比较级与最高级
+- [G5 代词](https://lodebar2026.github.io/original-bible-reader/articles/grammar/greek/g5/)（希腊文，未审校）：主格人称代词；αὐτός 的三种用法；关系代词与先行词不合；指示代词：οὗτος 与 ἐκεῖνος；不定代词与疑问代词：τις、τίς；反身代词与相互代词：“自己”与“彼此”
+- [G6 分词与不定式](https://lodebar2026.github.io/original-bible-reader/articles/grammar/greek/g6/)（希腊文，未审校）：状语分词：时间、方式、原因、让步；伴随分词：借用主要动词的语气；独立属格；迂说结构；不定式：目的、结果、内容；带冠词的分词；分词单独当命令
 - [G7 语序与信息安排](https://lodebar2026.github.io/original-bible-reader/articles/grammar/greek/g7/)（希腊文，未审校）：前置：框架与焦点；μέν、δέ、ἀλλά 与对照；预指：先用代词指后文；人称与数：主谓不一致、泛指的“他们”、“我们”指谁
-- [G8 连接与句子关系](https://lodebar2026.github.io/original-bible-reader/articles/grammar/greek/g8/)（希腊文，未审校）：καί、δέ、οὖν、γάρ；ἵνα 与 ὅτι；条件句：第一类不等于“既然”；介词 ἐν、εἰς、διά、ὑπέρ 中影响理解的用法；否定与带预期的问句：οὐ、μή；介词 ἐκ、ἀπό、παρά、ὑπό；介词 ἐπί、κατά、πρός、περί；介词 μετά、σύν、πρό；时间与比较：ὅτε、ὅταν、ἕως、ὡς、καθώς；结果与推论：ὥστε、διό、ἄρα；提醒与感叹：ἰδού、ἀμήν、οὐαί
+- [G8 连接与句子关系](https://lodebar2026.github.io/original-bible-reader/articles/grammar/greek/g8/)（希腊文，未审校）：καί、δέ、οὖν、γάρ；ἵνα 与 ὅτι；条件句：第一类不等于“既然”；介词 ἐν、εἰς、διά、ὑπέρ、ἀντί 中影响理解的用法；否定与带预期的问句：οὐ、μή；介词 ἐκ、ἀπό、παρά、ὑπό；介词 ἐπί、κατά、πρός、περί；介词 μετά、σύν、πρό、χωρίς；时间与比较：ὅτε、ὅταν、ἕως、ὡς、καθώς；结果与推论：ὥστε、διό、ἄρα；提醒与感叹：ἰδού、ἀμήν、οὐαί；让步：καίπερ、εἰ καί、καὶ ἐάν
 - [G9 惯用语](https://lodebar2026.github.io/original-bible-reader/articles/grammar/greek/g9/)（希腊文，未审校）：动词加身体部位；带身体部位的介词短语；“……之子”；委婉说法；对话里的套语；希伯来式的重复
-- [G10 语篇](https://lodebar2026.github.io/original-bible-reader/articles/grammar/greek/g10/)（希腊文，未审校）：长句与段落；主句与附属成分的层次；不用连词；先说“我要说”；人物的称呼；换话题的标记
-- [G11 修辞](https://lodebar2026.github.io/original-bible-reader/articles/grammar/greek/g11/)（希腊文，未审校）：比喻；借代；夸张；反问；反语；顶真层递；双关与同源词
+- [G10 语篇](https://lodebar2026.github.io/original-bible-reader/articles/grammar/greek/g10/)（希腊文，未审校）：长句与段落；主句与附属成分的层次；不用连词；先说“我要说”；人物的称呼；换话题的标记；句子中途岔开；首尾呼应与交错
+- [G11 修辞](https://lodebar2026.github.io/original-bible-reader/articles/grammar/greek/g11/)（希腊文，未审校）：比喻：明喻与隐喻；借代；夸张与往轻里说；反问；反语；顶真层递；双关与同源词
 
 ## 创世记
 
