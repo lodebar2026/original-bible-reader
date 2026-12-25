@@ -567,6 +567,7 @@
   "lexicon/ubs/h85.js",
   "lexicon/ubs/h86.js",
   "lexicon/ubs/h90.js",
+  "llms.txt",
   "nehemiah/1/data.js",
   "nehemiah/1/index.html",
   "nehemiah/10/data.js",
@@ -603,6 +604,7 @@
   "ruth/4/data.js",
   "ruth/4/index.html",
   "ruth/index.html",
+  "sitemap.xml",
   "versions.json"
  ]
 }

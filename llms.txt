@@ -1,0 +1,171 @@
+# 圣经原文辅读
+
+> 圣经原文（希伯来文、希腊文）与中文译文逐节对照，并附每句话的子句结构图。译文依原文的句法分析译出；小标题按原文另拟，不取自任何译本。
+
+- 译文先由 AI 依原文分析、翻译，是否有人工审校见各章顶栏；下面标“未审校”的章请留意可能有错，引用时请一并注明。
+- 译文、小标题与结构分析的许可：CC BY 4.0。引用请署名“圣经原文辅读”并附该章网址。原文数据、词典、字体另有各自的许可，见“关于”页。
+- 每章网页的 HTML 里直接写着全部原文与译文，不必运行脚本；第 n 节的锚点是 `#vn`，如 `https://lodebar2026.github.io/original-bible-reader/genesis/1/#v1`。
+- [关于、数据来源与许可](https://lodebar2026.github.io/original-bible-reader/about/)
+- [更新记录](https://lodebar2026.github.io/original-bible-reader/changelog/)
+
+## 创世记
+
+- [创世记 1](https://lodebar2026.github.io/original-bible-reader/genesis/1/)（未审校）：神创造天和地
+- [创世记 2](https://lodebar2026.github.io/original-bible-reader/genesis/2/)（未审校）：神祝福第七天；神把人安置在伊甸园
+- [创世记 3](https://lodebar2026.github.io/original-bible-reader/genesis/3/)（未审校）：人被赶出伊甸园
+- [创世记 4](https://lodebar2026.github.io/original-bible-reader/genesis/4/)（未审校）：该隐杀了弟弟亚伯
+- [创世记 5](https://lodebar2026.github.io/original-bible-reader/genesis/5/)（未审校）：亚当的后代到挪亚
+- [创世记 6](https://lodebar2026.github.io/original-bible-reader/genesis/6/)（未审校）：耶和华后悔造了人；洪水除灭地上的生物
+- [创世记 7](https://lodebar2026.github.io/original-bible-reader/genesis/7/)（未审校）：无小标题
+- [创世记 8](https://lodebar2026.github.io/original-bible-reader/genesis/8/)（未审校）：挪亚一家出方舟；神与一切活物立约
+- [创世记 9](https://lodebar2026.github.io/original-bible-reader/genesis/9/)（未审校）：挪亚的后代
+- [创世记 10](https://lodebar2026.github.io/original-bible-reader/genesis/10/)（未审校）：挪亚的子孙分为列国
+- [创世记 11](https://lodebar2026.github.io/original-bible-reader/genesis/11/)（未审校）：耶和华使人分散全地；闪的后代到亚伯兰；他拉带亚伯兰离开吾珥
+- [创世记 12](https://lodebar2026.github.io/original-bible-reader/genesis/12/)（未审校）：耶和华应许祝福亚伯兰；法老把撒莱还给亚伯兰
+- [创世记 13](https://lodebar2026.github.io/original-bible-reader/genesis/13/)（未审校）：耶和华应许把全地赐给亚伯兰
+- [创世记 14](https://lodebar2026.github.io/original-bible-reader/genesis/14/)（未审校）：亚伯兰救回罗得；麦基洗德祝福亚伯兰
+- [创世记 15](https://lodebar2026.github.io/original-bible-reader/genesis/15/)（未审校）：耶和华与亚伯兰立约
+- [创世记 16](https://lodebar2026.github.io/original-bible-reader/genesis/16/)（未审校）：夏甲给亚伯兰生以实玛利
+- [创世记 17](https://lodebar2026.github.io/original-bible-reader/genesis/17/)（未审校）：神以割礼为约的记号；神应许撒拉生儿子
+- [创世记 18](https://lodebar2026.github.io/original-bible-reader/genesis/18/)（未审校）：亚伯拉罕为所多玛求情
+- [创世记 19](https://lodebar2026.github.io/original-bible-reader/genesis/19/)（未审校）：两个使者领罗得出所多玛；耶和华倾覆所多玛和蛾摩拉；罗得的女儿生摩押和便·亚米
+- [创世记 20](https://lodebar2026.github.io/original-bible-reader/genesis/20/)（未审校）：亚比米勒把撒拉还给亚伯拉罕
+- [创世记 21](https://lodebar2026.github.io/original-bible-reader/genesis/21/)（未审校）：撒拉给亚伯拉罕生以撒；从以撒出的才称为后裔；亚伯拉罕与亚比米勒立约
+- [创世记 22](https://lodebar2026.github.io/original-bible-reader/genesis/22/)（未审校）：神要亚伯拉罕献上以撒
+- [创世记 23](https://lodebar2026.github.io/original-bible-reader/genesis/23/)（未审校）：亚伯拉罕在迦南买得坟地
+- [创世记 24](https://lodebar2026.github.io/original-bible-reader/genesis/24/)（未审校）：利百加作以撒的妻子
+- [创世记 25](https://lodebar2026.github.io/original-bible-reader/genesis/25/)（未审校）：亚伯拉罕死后神祝福以撒；耶和华说大的要服事小的；以扫把长子名分卖给雅各
+- [创世记 26](https://lodebar2026.github.io/original-bible-reader/genesis/26/)（未审校）：耶和华向以撒重申应许；亚比米勒看见耶和华与以撒同在
+- [创世记 27](https://lodebar2026.github.io/original-bible-reader/genesis/27/)（未审校）：雅各用诡计拿走以扫的祝福
+- [创世记 28](https://lodebar2026.github.io/original-bible-reader/genesis/28/)（未审校）：以撒愿雅各得亚伯拉罕的祝福；以扫娶以实玛利的女儿；耶和华在伯特利应许雅各
+- [创世记 29](https://lodebar2026.github.io/original-bible-reader/genesis/29/)（未审校）：雅各娶了利亚和拉结；神使利亚和拉结生育
+- [创世记 30](https://lodebar2026.github.io/original-bible-reader/genesis/30/)（未审校）：雅各的羊群大大增多
+- [创世记 37](https://lodebar2026.github.io/original-bible-reader/genesis/37/)（未审校）：约瑟梦见全家向他下拜；哥哥们把约瑟卖到埃及
+- [创世记 38](https://lodebar2026.github.io/original-bible-reader/genesis/38/)（未审校）：她玛给犹大生法勒斯和谢拉
+- [创世记 39](https://lodebar2026.github.io/original-bible-reader/genesis/39/)（未审校）：耶和华在埃及与约瑟同在
+- [创世记 40](https://lodebar2026.github.io/original-bible-reader/genesis/40/)（未审校）：约瑟在监狱里解的梦应验
+- [创世记 41](https://lodebar2026.github.io/original-bible-reader/genesis/41/)（未审校）：约瑟给法老解梦；法老派约瑟治理埃及全地
+- [创世记 42](https://lodebar2026.github.io/original-bible-reader/genesis/42/)（未审校）：哥哥们下埃及向约瑟下拜
+
+## 路得记
+
+- [路得记 1](https://lodebar2026.github.io/original-bible-reader/ruth/1/)（未审校）：拿俄米丧夫丧子；路得不肯离开拿俄米；拿俄米空空地回到伯利恒
+- [路得记 2](https://lodebar2026.github.io/original-bible-reader/ruth/2/)（未审校）：波阿斯恩待拾穗的路得
+- [路得记 3](https://lodebar2026.github.io/original-bible-reader/ruth/3/)（未审校）：波阿斯答应路得的请求
+- [路得记 4](https://lodebar2026.github.io/original-bible-reader/ruth/4/)（未审校）：波阿斯在城门口办成赎回；拿俄米得了儿子；从法勒斯到大卫的家谱
+
+## 撒母耳记上
+
+- [撒母耳记上 1](https://lodebar2026.github.io/original-bible-reader/1-samuel/1/)（未审校）：哈拿求得撒母耳；哈拿把撒母耳借给耶和华
+- [撒母耳记上 2](https://lodebar2026.github.io/original-bible-reader/1-samuel/2/)（未审校）：哈拿称颂耶和华使人升高；以利的儿子藐视耶和华的供物；以利的儿子不听父亲劝告；神人宣告以利家受罚
+- [撒母耳记上 3](https://lodebar2026.github.io/original-bible-reader/1-samuel/3/)（未审校）：撒母耳被立为耶和华的先知
+- [撒母耳记上 4](https://lodebar2026.github.io/original-bible-reader/1-samuel/4/)（未审校）：约柜被非利士人掳去；以利听到约柜被掳而死
+- [撒母耳记上 5](https://lodebar2026.github.io/original-bible-reader/1-samuel/5/)（未审校）：耶和华的手打击非利士人
+- [撒母耳记上 6](https://lodebar2026.github.io/original-bible-reader/1-samuel/6/)（未审校）：非利士人送回约柜
+- [撒母耳记上 7](https://lodebar2026.github.io/original-bible-reader/1-samuel/7/)（未审校）：耶和华在米斯巴击溃非利士人
+- [撒母耳记上 8](https://lodebar2026.github.io/original-bible-reader/1-samuel/8/)（未审校）：以色列长老要求立王；撒母耳讲明王的惯例；百姓坚持要有王
+- [撒母耳记上 9](https://lodebar2026.github.io/original-bible-reader/1-samuel/9/)（未审校）：耶和华把扫罗指给撒母耳
+- [撒母耳记上 10](https://lodebar2026.github.io/original-bible-reader/1-samuel/10/)（未审校）：撒母耳膏扫罗作总管；扫罗中签被选为王
+- [撒母耳记上 11](https://lodebar2026.github.io/original-bible-reader/1-samuel/11/)（未审校）：扫罗拯救基列雅比人；百姓在吉甲立扫罗为王
+- [撒母耳记上 12](https://lodebar2026.github.io/original-bible-reader/1-samuel/12/)（未审校）：撒母耳告诫百姓畏惧耶和华
+- [撒母耳记上 13](https://lodebar2026.github.io/original-bible-reader/1-samuel/13/)（未审校）：非利士人会集攻打以色列；扫罗的国不能立住
+- [撒母耳记上 14](https://lodebar2026.github.io/original-bible-reader/1-samuel/14/)（未审校）：约拿单突袭使非利士人溃逃；扫罗的誓言险些害死约拿单；扫罗攻打四围的仇敌
+- [撒母耳记上 15](https://lodebar2026.github.io/original-bible-reader/1-samuel/15/)（未审校）：耶和华厌弃扫罗作王
+- [撒母耳记上 16](https://lodebar2026.github.io/original-bible-reader/1-samuel/16/)（未审校）：撒母耳膏大卫；大卫到扫罗面前弹琴
+- [撒母耳记上 17](https://lodebar2026.github.io/original-bible-reader/1-samuel/17/)（未审校）：大卫击杀歌利亚
+- [撒母耳记上 18](https://lodebar2026.github.io/original-bible-reader/1-samuel/18/)（未审校）：约拿单与大卫立约；扫罗开始敌视大卫；大卫娶扫罗的女儿米甲
+- [撒母耳记上 19](https://lodebar2026.github.io/original-bible-reader/1-samuel/19/)（未审校）：扫罗屡次要杀大卫
+- [撒母耳记上 20](https://lodebar2026.github.io/original-bible-reader/1-samuel/20/)（未审校）：约拿单让大卫平安离去
+- [撒母耳记上 21](https://lodebar2026.github.io/original-bible-reader/1-samuel/21/)（未审校）：挪伯的祭司帮助大卫；大卫在迦特装疯
+- [撒母耳记上 22](https://lodebar2026.github.io/original-bible-reader/1-samuel/22/)（未审校）：大卫作四百人的首领；扫罗下令杀挪伯的祭司
+- [撒母耳记上 23](https://lodebar2026.github.io/original-bible-reader/1-samuel/23/)（未审校）：大卫拯救基伊拉的居民；扫罗在旷野追赶大卫
+- [撒母耳记上 24](https://lodebar2026.github.io/original-bible-reader/1-samuel/24/)（未审校）：大卫在洞里不杀扫罗
+- [撒母耳记上 25](https://lodebar2026.github.io/original-bible-reader/1-samuel/25/)（未审校）：亚比该拦阻大卫流人的血
+- [撒母耳记上 26](https://lodebar2026.github.io/original-bible-reader/1-samuel/26/)（未审校）：大卫在营中不杀扫罗
+- [撒母耳记上 27](https://lodebar2026.github.io/original-bible-reader/1-samuel/27/)（未审校）：大卫投奔迦特王亚吉
+- [撒母耳记上 28](https://lodebar2026.github.io/original-bible-reader/1-samuel/28/)（未审校）：撒母耳预告扫罗败亡
+- [撒母耳记上 29](https://lodebar2026.github.io/original-bible-reader/1-samuel/29/)（未审校）：非利士人的首领不让大卫出战
+- [撒母耳记上 30](https://lodebar2026.github.io/original-bible-reader/1-samuel/30/)（未审校）：亚玛力人掳掠洗革拉；大卫夺回被掳的一切
+- [撒母耳记上 31](https://lodebar2026.github.io/original-bible-reader/1-samuel/31/)（未审校）：扫罗死在基利波山
+
+## 撒母耳记下
+
+- [撒母耳记下 1](https://lodebar2026.github.io/original-bible-reader/2-samuel/1/)（未审校）：大卫得知扫罗的死讯；大卫为扫罗和约拿单作哀歌
+- [撒母耳记下 2](https://lodebar2026.github.io/original-bible-reader/2-samuel/2/)（未审校）：犹大人膏大卫作王；押尼珥立伊施波设作王；押尼珥在基遍杀死亚撒黑
+- [撒母耳记下 3](https://lodebar2026.github.io/original-bible-reader/2-samuel/3/)（未审校）：押尼珥要使以色列归向大卫；约押杀死押尼珥；以色列人知道王没有杀押尼珥
+- [撒母耳记下 4](https://lodebar2026.github.io/original-bible-reader/2-samuel/4/)（未审校）：伊施波设被杀
+- [撒母耳记下 5](https://lodebar2026.github.io/original-bible-reader/2-samuel/5/)（未审校）：以色列众长老膏大卫作王；大卫两次击败非利士人
+- [撒母耳记下 6](https://lodebar2026.github.io/original-bible-reader/2-samuel/6/)（未审校）：大卫去接神的约柜；乌撒因触碰约柜而死；约柜安放在大卫城
+- [撒母耳记下 7](https://lodebar2026.github.io/original-bible-reader/2-samuel/7/)（未审校）：耶和华应许大卫的家永久稳固；大卫求耶和华祝福他的家
+- [撒母耳记下 8](https://lodebar2026.github.io/original-bible-reader/2-samuel/8/)（未审校）：耶和华处处拯救大卫；大卫以公正和公义治理众民
+- [撒母耳记下 9](https://lodebar2026.github.io/original-bible-reader/2-samuel/9/)（未审校）：大卫向米非波设行慈爱
+- [撒母耳记下 10](https://lodebar2026.github.io/original-bible-reader/2-samuel/10/)（未审校）：以色列击败亚扪人和亚兰人
+- [撒母耳记下 11](https://lodebar2026.github.io/original-bible-reader/2-samuel/11/)（未审校）：大卫杀乌利亚夺他的妻子
+- [撒母耳记下 12](https://lodebar2026.github.io/original-bible-reader/2-samuel/12/)（未审校）：拿单指责大卫；大卫的孩子病死；所罗门出生；大卫攻取拉巴
+- [撒母耳记下 13](https://lodebar2026.github.io/original-bible-reader/2-samuel/13/)（未审校）：暗嫩凌辱他玛；押沙龙杀死暗嫩；押沙龙逃往基述
+- [撒母耳记下 14](https://lodebar2026.github.io/original-bible-reader/2-samuel/14/)（未审校）：约押促成押沙龙回来
+- [撒母耳记下 15](https://lodebar2026.github.io/original-bible-reader/2-samuel/15/)（未审校）：押沙龙在希伯仑谋反；大卫逃离耶路撒冷
+- [撒母耳记下 16](https://lodebar2026.github.io/original-bible-reader/2-samuel/16/)（未审校）：王把米非波设的一切给洗巴；示每咒诅大卫；押沙龙占有父亲的妾
+- [撒母耳记下 17](https://lodebar2026.github.io/original-bible-reader/2-samuel/17/)（未审校）：耶和华破坏亚希多弗的计谋
+- [撒母耳记下 18](https://lodebar2026.github.io/original-bible-reader/2-samuel/18/)（未审校）：约押杀死押沙龙；亚希玛斯跑去向大卫报信；大卫为押沙龙哀哭
+- [撒母耳记下 19](https://lodebar2026.github.io/original-bible-reader/2-samuel/19/)（未审校）：约押责备大卫；犹大人请王回来；王渡过约旦河
+- [撒母耳记下 20](https://lodebar2026.github.io/original-bible-reader/2-samuel/20/)（未审校）：示巴背叛大卫被杀
+- [撒母耳记下 21](https://lodebar2026.github.io/original-bible-reader/2-samuel/21/)（未审校）：扫罗的七个子孙交给基遍人；大卫的仆人击杀拉法的后代
+- [撒母耳记下 22](https://lodebar2026.github.io/original-bible-reader/2-samuel/22/)（未审校）：大卫歌颂耶和华的拯救
+- [撒母耳记下 23](https://lodebar2026.github.io/original-bible-reader/2-samuel/23/)（未审校）：大卫末后的话；大卫的勇士
+- [撒母耳记下 24](https://lodebar2026.github.io/original-bible-reader/2-samuel/24/)（未审校）：大卫数点以色列人；耶和华降瘟疫给以色列；大卫筑坛止住灾疫
+
+## 尼希米记
+
+- [尼希米记 1](https://lodebar2026.github.io/original-bible-reader/nehemiah/1/)（未审校）：尼希米听说城墙被拆毁；尼希米为以色列人祷告
+- [尼希米记 2](https://lodebar2026.github.io/original-bible-reader/nehemiah/2/)（未审校）：王准尼希米回去建城；众人决意重建城墙
+- [尼希米记 3](https://lodebar2026.github.io/original-bible-reader/nehemiah/3/)（未审校）：众人分段修造城墙
+- [尼希米记 4](https://lodebar2026.github.io/original-bible-reader/nehemiah/4/)（未审校）：仇敌密谋攻打耶路撒冷；民众带着兵器建造城墙
+- [尼希米记 5](https://lodebar2026.github.io/original-bible-reader/nehemiah/5/)（未审校）：贵族和官员答应归还田地；尼希米不吃省长的俸禄
+- [尼希米记 6](https://lodebar2026.github.io/original-bible-reader/nehemiah/6/)（未审校）：仇敌设计恐吓尼希米；城墙五十二天修完
+- [尼希米记 7](https://lodebar2026.github.io/original-bible-reader/nehemiah/7/)（未审校）：首批归回者的家谱；归回会众的总数
+- [尼希米记 8](https://lodebar2026.github.io/original-bible-reader/nehemiah/8/)（未审校）：以斯拉向民众宣读律法；民众明白律法而喜乐；会众照律法住棚守节
+- [尼希米记 9](https://lodebar2026.github.io/original-bible-reader/nehemiah/9/)（未审校）：以色列人认罪祷告
+- [尼希米记 10](https://lodebar2026.github.io/original-bible-reader/nehemiah/10/)（未审校）：在约上盖印的人；其余的民众起誓遵行律法
+- [尼希米记 11](https://lodebar2026.github.io/original-bible-reader/nehemiah/11/)（未审校）：民众抽签住进耶路撒冷；犹大和便雅悯人的村庄
+- [尼希米记 12](https://lodebar2026.github.io/original-bible-reader/nehemiah/12/)（未审校）：历代祭司和利未人的名单；众人快乐地奉献城墙；以色列人供给祭司和利未人
+- [尼希米记 13](https://lodebar2026.github.io/original-bible-reader/nehemiah/13/)（未审校）：尼希米指责违背律法的人
+
+## 传道书
+
+- [传道书 1](https://lodebar2026.github.io/original-bible-reader/ecclesiastes/1/)（未审校）：日光之下没有新事；寻求智慧也是捕风
+- [传道书 2](https://lodebar2026.github.io/original-bible-reader/ecclesiastes/2/)（未审校）：试过喜乐也是虚空；智慧人和愚昧人一样死去；劳碌所得留给后人
+- [传道书 3](https://lodebar2026.github.io/original-bible-reader/ecclesiastes/3/)（未审校）：万事都有定时；神使万事各按其时合宜；人和兽都归于尘土
+- [传道书 4](https://lodebar2026.github.io/original-bible-reader/ecclesiastes/4/)（未审校）：人的劳碌出于嫉妒
+- [传道书 5](https://lodebar2026.github.io/original-bible-reader/ecclesiastes/5/)（未审校）：在神面前言语要少；贪爱银子的不得满足
+- [传道书 6](https://lodebar2026.github.io/original-bible-reader/ecclesiastes/6/)（未审校）：无小标题
+- [传道书 7](https://lodebar2026.github.io/original-bible-reader/ecclesiastes/7/)（未审校）：智慧虽好却离人很远
+- [传道书 8](https://lodebar2026.github.io/original-bible-reader/ecclesiastes/8/)（未审校）：智慧人遵守王的命令；恶事没有立刻判罪；智慧人也查不透世事
+- [传道书 9](https://lodebar2026.github.io/original-bible-reader/ecclesiastes/9/)（未审校）：义人和恶人遭遇相同；趁活着欢喜吃喝；智慧胜过勇力却被藐视
+- [传道书 10](https://lodebar2026.github.io/original-bible-reader/ecclesiastes/10/)（未审校）：无小标题
+- [传道书 11](https://lodebar2026.github.io/original-bible-reader/ecclesiastes/11/)（未审校）：不知将来仍要撒种
+- [传道书 12](https://lodebar2026.github.io/original-bible-reader/ecclesiastes/12/)（未审校）：趁青春记念创造你的主；畏惧神，遵守他的命令
+
+## 何西阿书
+
+- [何西阿书 1](https://lodebar2026.github.io/original-bible-reader/hosea/1/)（未审校）：何西阿娶淫乱的女子；以色列人被称为活神的儿子
+- [何西阿书 2](https://lodebar2026.github.io/original-bible-reader/hosea/2/)（未审校）：以色列追随情人忘记耶和华；耶和华重新聘以色列为妻
+- [何西阿书 3](https://lodebar2026.github.io/original-bible-reader/hosea/3/)（未审校）：以色列人日后寻求耶和华
+- [何西阿书 4](https://lodebar2026.github.io/original-bible-reader/hosea/4/)（未审校）：这地无人认识神
+- [何西阿书 5](https://lodebar2026.github.io/original-bible-reader/hosea/5/)（未审校）：耶和华离开以法莲和犹大
+- [何西阿书 6](https://lodebar2026.github.io/original-bible-reader/hosea/6/)（未审校）：以色列不真心归向耶和华
+- [何西阿书 7](https://lodebar2026.github.io/original-bible-reader/hosea/7/)（未审校）：无小标题
+- [何西阿书 8](https://lodebar2026.github.io/original-bible-reader/hosea/8/)（未审校）：以色列种风收暴风
+- [何西阿书 9](https://lodebar2026.github.io/original-bible-reader/hosea/9/)（未审校）：以色列受罚的日子来到
+- [何西阿书 10](https://lodebar2026.github.io/original-bible-reader/hosea/10/)（未审校）：无小标题
+- [何西阿书 11](https://lodebar2026.github.io/original-bible-reader/hosea/11/)（未审校）：耶和华不忍舍弃以法莲
+- [何西阿书 12](https://lodebar2026.github.io/original-bible-reader/hosea/12/)（未审校）：耶和华照雅各的行为报应他
+- [何西阿书 13](https://lodebar2026.github.io/original-bible-reader/hosea/13/)（未审校）：以法莲忘记耶和华而败亡
+- [何西阿书 14](https://lodebar2026.github.io/original-bible-reader/hosea/14/)（未审校）：耶和华医治归回的以色列
+
+## 约拿书
+
+- [约拿书 1](https://lodebar2026.github.io/original-bible-reader/jonah/1/)（未审校）：约拿躲避耶和华；约拿被抛进海里；约拿在鱼腹中祷告
+- [约拿书 2](https://lodebar2026.github.io/original-bible-reader/jonah/2/)（未审校）：无小标题
+- [约拿书 3](https://lodebar2026.github.io/original-bible-reader/jonah/3/)（未审校）：尼尼微人信神；神不降灾给尼尼微
+- [约拿书 4](https://lodebar2026.github.io/original-bible-reader/jonah/4/)（未审校）：耶和华顾惜尼尼微
