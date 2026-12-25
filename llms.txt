@@ -9,6 +9,33 @@
 - [BibleSkill](https://github.com/lodebar2026/BibleSkill)：翻译流程、结构图和生成本站的程序
 - [更新记录](https://lodebar2026.github.io/original-bible-reader/changelog/)
 
+## 原文语法
+
+语法怎样影响经文理解，分条说明；每条的编号就是锚点，如 H4.1 在 `https://lodebar2026.github.io/original-bible-reader/articles/grammar/hebrew/h4/#h4-1`。
+
+- [H1 动词形式](https://lodebar2026.github.io/original-bible-reader/articles/grammar/hebrew/h1/)（希伯来文，未审校）：qatal（完成式）；yiqtol（未完成式）；wayyiqtol 与叙事主线；weqatal；分词作谓语；诗歌里 qatal 与 yiqtol 交替；分词作名词或修饰语；היה：是、有、发生、成为
+- [H2 意愿与命令](https://lodebar2026.github.io/original-bible-reader/articles/grammar/hebrew/h2/)（希伯来文，未审校）：祈使式、jussive、cohortative；意愿式串联：目的与结果；两种禁止：לֹא + yiqtol 与 אַל + jussive；weyiqtol（וְ 加 yiqtol）
+- [H3 动词词干](https://lodebar2026.github.io/original-bible-reader/articles/grammar/hebrew/h3/)（希伯来文，未审校）：Qal；Niphal；Piel：不只是“加强”；Hiphil：使动、宣告；Hithpael：反身、相互；被动词干与不说出施事者；罕见词干
+- [H4 不定式](https://lodebar2026.github.io/original-bible-reader/articles/grammar/hebrew/h4/)（希伯来文，未审校）：不定式独立形加同根动词；不定式附属形：时间、目的、说明；不定式独立形单独用
+- [H5 名词](https://lodebar2026.github.io/original-bible-reader/articles/grammar/hebrew/h5/)（希伯来文，未审校）：附属结构的各种关系；有定与无定；数：复数的几种意义，集合名词；语法性与所指；同位语；比较与最高级；形容词：修饰、作谓语、当名词；数词的几种用法；方向词尾 ־ָה
+- [H6 代词与指示](https://lodebar2026.github.io/original-bible-reader/articles/grammar/hebrew/h6/)（希伯来文，未审校）：独立代词与动词并用；代词后缀：所属还是对象；人称与数的突然转换；指示代词：这、那；“有人”“什么都不”：不定的说法
+- [H7 语序与句型](https://lodebar2026.github.io/original-bible-reader/articles/grammar/hebrew/h7/)（希伯来文，未审校）：动词前的成分：话题与焦点；名词句：分类与指认；悬置成分加复指代词；省略与一词管两行；主语与动词的数不一致；宾语标记 אֵת 与双宾语；呼语
+- [H8 连接与关系](https://lodebar2026.github.io/original-bible-reader/articles/grammar/hebrew/h8/)（希伯来文，未审校）：waw：接续、对比、背景、说明；כִּי：因为、当、引出内容、“却”；אֲשֶׁר 从句；条件句与誓言式 אִם；介词 בְּ、לְ、מִן、עַל 中影响理解的用法；疑问句；两个动词合说一件事；גַּם、אַף、רַק、אַךְ：也、何况、只、实在；否定：לֹא、אֵין，以及“有” יֵשׁ；目的与防止：לְמַעַן、פֶּן、בַּעֲבוּר；כַּאֲשֶׁר、יַעַן、עֵקֶב、טֶרֶם：照着、因为、还没有；其余介词：אֶל、כְּ、עַד、עִם、אֵת、תַּחַת、אַחַר；感叹词；אוֹ：或
+- [H9 惯用语](https://lodebar2026.github.io/original-bible-reader/articles/grammar/hebrew/h9/)（希伯来文，未审校）：动词加身体部位；同一说法有几个意思；动词加名词的固定搭配；带身体部位的介词短语；“……之子”；委婉说法；对话里的套语
+- [H10 语篇](https://lodebar2026.github.io/original-bible-reader/articles/grammar/hebrew/h10/)（希伯来文，未审校）：划分段落与场景；背景、插叙与倒叙；הִנֵּה：请人看；人物的称呼；重复与小改动；וְעַתָּה 与 לָכֵן：由事实转到结论；诗歌的平行句；首尾呼应与交错；句子副词：אָז、אוּלַי、אוּלָם、אֲבָל、אָכֵן
+- [H11 修辞](https://lodebar2026.github.io/original-bible-reader/articles/grammar/hebrew/h11/)（希伯来文，未审校）：比喻：明说与直说；借代；夸张；两端代表全部；两词合表一意（重言）；反问；反语；近音双关
+- [G1 动词的体与时态](https://lodebar2026.github.io/original-bible-reader/articles/grammar/greek/g1/)（希腊文，未审校）：体与时间：先看怎样呈现，再看何时发生；不定过去时：整体呈现，不等于“一次性”；现在时：进行、惯常、格言；历史现在时；未完成时；完成时与过去完成时；将来时
+- [G2 语态与语气](https://lodebar2026.github.io/original-bible-reader/articles/grammar/greek/g2/)（希腊文，未审校）：中间语态，以及只有中间、被动形的动词；被动与不说出施事者；虚拟语气：劝勉、犹疑、目的；οὐ μή 加虚拟语气；命令与禁止：现在时与不定过去时；祈愿语气：祝愿、“绝不可”、委婉的问法
+- [G3 格](https://lodebar2026.github.io/original-bible-reader/articles/grammar/greek/g3/)（希腊文，未审校）：主格与呼格；属格：主语性、宾语性等关系；与格：工具、范围、关联；宾格：双宾语、范围
+- [G4 冠词与形容词](https://lodebar2026.github.io/original-bible-reader/articles/grammar/greek/g4/)（希腊文，未审校）：冠词的作用：指认、归类、回指；无冠词名词：不定、性质、有定；动词前的无冠词表语；一个冠词管两个名词（Sharp 规则及其范围）；形容词的位置：修饰还是作谓语；比较级与最高级
+- [G5 代词](https://lodebar2026.github.io/original-bible-reader/articles/grammar/greek/g5/)（希腊文，未审校）：主格人称代词；αὐτός 的三种用法；关系代词与先行词不合；指示代词：οὗτος 与 ἐκεῖνος；不定代词与疑问代词：τις、τίς
+- [G6 分词与不定式](https://lodebar2026.github.io/original-bible-reader/articles/grammar/greek/g6/)（希腊文，未审校）：状语分词：时间、方式、原因、让步；伴随分词，与祈使式连用；独立属格；迂说结构；不定式：目的、结果、内容；带冠词的分词
+- [G7 语序与信息安排](https://lodebar2026.github.io/original-bible-reader/articles/grammar/greek/g7/)（希腊文，未审校）：前置：框架与焦点；μέν、δέ、ἀλλά 与对照；预指：先用代词指后文；人称与数：主谓不一致、泛指的“他们”、“我们”指谁
+- [G8 连接与句子关系](https://lodebar2026.github.io/original-bible-reader/articles/grammar/greek/g8/)（希腊文，未审校）：καί、δέ、οὖν、γάρ；ἵνα 与 ὅτι；条件句：第一类不等于“既然”；介词 ἐν、εἰς、διά、ὑπέρ 中影响理解的用法；否定与带预期的问句：οὐ、μή；介词 ἐκ、ἀπό、παρά、ὑπό；介词 ἐπί、κατά、πρός、περί；介词 μετά、σύν、πρό；时间与比较：ὅτε、ὅταν、ἕως、ὡς、καθώς；结果与推论：ὥστε、διό、ἄρα；提醒与感叹：ἰδού、ἀμήν、οὐαί
+- [G9 惯用语](https://lodebar2026.github.io/original-bible-reader/articles/grammar/greek/g9/)（希腊文，未审校）：动词加身体部位；带身体部位的介词短语；“……之子”；委婉说法；对话里的套语；希伯来式的重复
+- [G10 语篇](https://lodebar2026.github.io/original-bible-reader/articles/grammar/greek/g10/)（希腊文，未审校）：长句与段落；主句与附属成分的层次；不用连词；先说“我要说”；人物的称呼；换话题的标记
+- [G11 修辞](https://lodebar2026.github.io/original-bible-reader/articles/grammar/greek/g11/)（希腊文，未审校）：比喻；借代；夸张；反问；反语；顶真层递；双关与同源词
+
 ## 创世记
 
 - [创世记 1](https://lodebar2026.github.io/original-bible-reader/genesis/1/)（未审校）：神创造天和地
@@ -170,3 +197,34 @@
 - [约拿书 2](https://lodebar2026.github.io/original-bible-reader/jonah/2/)（未审校）：无小标题
 - [约拿书 3](https://lodebar2026.github.io/original-bible-reader/jonah/3/)（未审校）：尼尼微人信神；神不降灾给尼尼微
 - [约拿书 4](https://lodebar2026.github.io/original-bible-reader/jonah/4/)（未审校）：耶和华顾惜尼尼微
+
+## 使徒行传
+
+- [使徒行传 1](https://lodebar2026.github.io/original-bible-reader/acts/1/)（未审校）：耶稣吩咐使徒等候圣灵；耶稣升天前托付见证；马提亚补上犹大的职分
+- [使徒行传 2](https://lodebar2026.github.io/original-bible-reader/acts/2/)（未审校）：门徒被圣灵充满；彼得宣告耶稣是主是基督；主天天加添得救的人
+- [使徒行传 3](https://lodebar2026.github.io/original-bible-reader/acts/3/)（未审校）：瘸腿的人因耶稣的名行走；彼得劝百姓悔改
+- [使徒行传 4](https://lodebar2026.github.io/original-bible-reader/acts/4/)（未审校）：公会禁止奉耶稣的名讲论；门徒求神使他们坦然讲道；信的人凡物公用
+- [使徒行传 5](https://lodebar2026.github.io/original-bible-reader/acts/5/)（未审校）：亚拿尼亚夫妇对圣灵说谎；使徒行许多神迹奇事；使徒顺从神不顺从人
+- [使徒行传 6](https://lodebar2026.github.io/original-bible-reader/acts/6/)（未审校）：门徒选出七人管理供给；司提反被诬告
+- [使徒行传 7](https://lodebar2026.github.io/original-bible-reader/acts/7/)（未审校）：司提反指责百姓抗拒圣灵；司提反被石头打死
+- [使徒行传 8](https://lodebar2026.github.io/original-bible-reader/acts/8/)（未审校）：教会遭迫害而分散；撒玛利亚接受神的道；腓利向埃塞俄比亚太监传扬耶稣
+- [使徒行传 9](https://lodebar2026.github.io/original-bible-reader/acts/9/)（未审校）：主拣选扫罗；扫罗在大马士革宣讲耶稣；扫罗逃离大马士革；扫罗在耶路撒冷放胆传讲；彼得在吕大医好以尼雅；彼得在约帕使大比大活过来
+- [使徒行传 10](https://lodebar2026.github.io/original-bible-reader/acts/10/)（未审校）：神引彼得到哥尼流家；彼得向外邦人传讲耶稣；圣灵降在外邦人身上
+- [使徒行传 11](https://lodebar2026.github.io/original-bible-reader/acts/11/)（未审校）：神也把悔改给了外邦人；安提阿许多人归向主
+- [使徒行传 12](https://lodebar2026.github.io/original-bible-reader/acts/12/)（未审校）：希律下手苦害教会；天使领彼得出监；希律被天使击打而死
+- [使徒行传 13](https://lodebar2026.github.io/original-bible-reader/acts/13/)（未审校）：圣灵差遣巴拿巴和扫罗；塞浦路斯的省长信了；保罗和巴拿巴转向外邦人
+- [使徒行传 14](https://lodebar2026.github.io/original-bible-reader/acts/14/)（未审校）：以哥念城里的人分裂；路司得人要向使徒献祭；使徒回安提阿报告神所做的事
+- [使徒行传 15](https://lodebar2026.github.io/original-bible-reader/acts/15/)（未审校）：外邦人同样因主的恩典得救；耶路撒冷教会写信给外邦信徒；保罗和巴拿巴分开
+- [使徒行传 16](https://lodebar2026.github.io/original-bible-reader/acts/16/)（未审校）：提摩太与保罗同行；异象引保罗往马其顿；主开启吕底亚的心；腓立比的狱警全家信神
+- [使徒行传 17](https://lodebar2026.github.io/original-bible-reader/acts/17/)（未审校）：帖撒罗尼迦的犹太人引起骚乱；庇哩亚人天天查考经文；保罗向雅典人传讲创造万物的神
+- [使徒行传 18](https://lodebar2026.github.io/original-bible-reader/acts/18/)（未审校）：哥林多许多人信主；保罗经以弗所回安提阿；亚波罗表明耶稣是基督
+- [使徒行传 19](https://lodebar2026.github.io/original-bible-reader/acts/19/)（未审校）：亚细亚的人都听见主的道；主的道在以弗所兴旺；以弗所人为亚底米骚动
+- [使徒行传 20](https://lodebar2026.github.io/original-bible-reader/acts/20/)（未审校）：保罗经马其顿到特罗亚；犹推古活过来；保罗赶往耶路撒冷；保罗嘱咐以弗所的长老
+- [使徒行传 21](https://lodebar2026.github.io/original-bible-reader/acts/21/)（未审校）：保罗甘愿为主的名受捆绑；长老劝保罗表明自己遵守律法；保罗在圣殿被抓住；保罗向耶路撒冷的百姓申辩
+- [使徒行传 22](https://lodebar2026.github.io/original-bible-reader/acts/22/)（未审校）：神选定保罗作见证人；主差遣保罗往外邦人那里去；保罗说明自己是罗马人；保罗在公会申辩
+- [使徒行传 23](https://lodebar2026.github.io/original-bible-reader/acts/23/)（未审校）：犹太人密谋杀保罗；千夫长把保罗送到凯撒利亚
+- [使徒行传 24](https://lodebar2026.github.io/original-bible-reader/acts/24/)（未审校）：帖土罗控告保罗；保罗向腓力斯申辩；腓力斯把保罗留在监里
+- [使徒行传 25](https://lodebar2026.github.io/original-bible-reader/acts/25/)（未审校）：保罗上诉凯撒；非斯都查不出保罗有该死的罪
+- [使徒行传 26](https://lodebar2026.github.io/original-bible-reader/acts/26/)（未审校）：保罗因盼望神的应许受审；耶稣差保罗使人归向神；保罗见证基督受苦和复活；亚基帕说保罗本可以释放
+- [使徒行传 27](https://lodebar2026.github.io/original-bible-reader/acts/27/)（未审校）：保罗坐船往意大利；神应许保全同船的人；船上的人全都得救上岸
+- [使徒行传 28](https://lodebar2026.github.io/original-bible-reader/acts/28/)（未审校）：保罗在马耳他医好病人；保罗到了罗马；保罗在罗马坦然宣讲神的国
