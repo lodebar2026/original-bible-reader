@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>尼希米记 3 · 圣经原文辅读</title>
+<meta name="description" content="尼希米记第 3 章：原文与中文对照、句子结构图">
+<link rel="icon" href="data:,">
+<script>try { document.documentElement.dataset.theme = localStorage.getItem('bs-theme') || ''; } catch (e) {}</script>
+<link rel="stylesheet" href="../../assets/diagram.css?v=e1739eba">
+<link rel="stylesheet" href="../../assets/site.css?v=edf19943">
+</head>
+<body class="mode-read read-rows" data-root="../../" data-book="nehemiah" data-chapter="3">
+<header id="top">
+  <div class="top-side top-left">
+    <a class="site-name" href="../../genesis/1/">圣经原文辅读</a>
+    <a href="../../about/">关于</a>
+    <a href="../../changelog/">更新记录</a>
+  </div>
+  <div class="top-center">
+    <div id="refPicker" class="ref-picker">
+      <a id="refPrev" href="../2/" aria-label="上一章" title="上一章 · 尼希米记 2"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></a>
+      <a id="refBtn" href="../" title="选择书卷与章"><span id="refBook">尼希米记</span><span id="refChapter">3</span></a>
+      <a id="refNext" href="../4/" aria-label="下一章" title="下一章 · 尼希米记 4"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a>
+      <div id="refPop" class="ref-pop" hidden></div>
+    </div>
+    <a class="state unreviewed" href="../../about/#review" data-review="unreviewed" title="AI 译稿，未经人工审校">未审校</a>
+    <div id="modeSwitch" class="seg" role="group" aria-label="界面模式" hidden>
+      <button type="button" data-mode="read" aria-pressed="true" title="只看原文与译文">对照阅读</button>
+      <button type="button" data-mode="diagram" aria-pressed="false" title="只看结构图">结构图</button>
+    </div>
+  </div>
+  <div class="top-side top-right">
+    <div id="layoutSwitch" class="seg" role="group" aria-label="对照排版" hidden>
+      <button type="button" data-layout="rows" aria-pressed="true" title="每节原文在上、译文在下">逐节</button>
+      <button type="button" data-layout="cols" aria-pressed="false" title="原文、译文左右两栏，各按段落排">左右</button>
+      <button type="button" data-layout="zh" aria-pressed="false" title="只看译文">译文</button>
+    </div>
+    <button type="button" id="themeToggle" class="icon-btn" title="切换到黑夜模式" aria-pressed="false" hidden></button>
+    <div class="settings" id="settings" hidden>
+      <button type="button" id="settingsBtn" class="icon-btn" title="设置" aria-haspopup="true" aria-expanded="false"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button>
+      <div id="settingsPop" class="settings-pop" hidden>
+        <div class="set-sect">结构图</div>
+        <div id="settingsDiagram" class="set-group"></div>
+      </div>
+    </div>
+  </div>
+</header>
+<h1 class="sr-only">尼希米记 第 3 章</h1>
+<div id="reader" class="bs-diagram ot">
+  <main>
+    <section class="card" id="textCard"><div id="rows" class="rows">
+<div class="ptitle">众人分段修造城墙</div>
+<div class="vrow" id="v1" data-bcv="16003001"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16003001">1</span>וַיָּ֡קָם אֶלְיָשִׁיב֩ הַכֹּהֵ֨ן הַגָּד֜וֹל וְאֶחָ֣יו הַכֹּהֲנִ֗ים וַיִּבְנוּ֙ אֶת־שַׁ֣עַר הַצֹּ֔אן הֵ֣מָּה קִדְּשׁ֔וּהוּ וֽ͏ַיַּעֲמִ֖ידוּ דַּלְתֹתָ֑יו וְעַד־מִגְדַּ֤ל הַמֵּאָה֙ קִדְּשׁ֔וּהוּ עַ֖ד מִגְדַּ֥ל חֲנַנְאֵֽל׃ <span class="pesamekh closed" title="封闭段（סתומה）：行内空开">ס</span> </div><div class="vzh trans">大祭司以利亚实和他的弟兄众祭司起来，建造了羊门。他们将他分别为圣，又安立了他的门扇；而且直到哈米亚楼，他们都将他分别为圣，直到哈楠业楼。</div></div>
+<div class="vrow" id="v2" data-bcv="16003002"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16003002">2</span>וְעַל־יָד֥וֹ בָנ֖וּ אַנְשֵׁ֣י יְרֵח֑וֹ <span class="pesamekh closed" title="封闭段（סתומה）：行内空开">ס</span> וְעַל־יָד֣וֹ בָנָ֔ה זַכּ֖וּר בֶּן־אִמְרִֽי׃ <span class="pesamekh closed" title="封闭段（סתומה）：行内空开">ס</span> </div><div class="vzh trans">在他身旁，耶利哥人建造。在他身旁，音利的儿子撒刻建造。</div></div>
+<div class="vrow" id="v3" data-bcv="16003003"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16003003">3</span>וְאֵת֙ שַׁ֣עַר הַדָּגִ֔ים בָּנ֖וּ בְּנֵ֣י הַסְּנָאָ֑ה הֵ֣מָּה קֵר֔וּהוּ וֽ͏ַיַּעֲמִ֙ידוּ֙ דַּלְתֹתָ֔יו מַנְעוּלָ֖יו וּבְרִיחָֽיו׃ <span class="pesamekh closed" title="封闭段（סתומה）：行内空开">ס</span> </div><div class="vzh trans">鱼门，哈西拿的子孙建造了。他们为他架设横梁，又安立了他的门扇、锁和门闩。</div></div>
+<div class="vrow" id="v4" data-bcv="16003004"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16003004">4</span>וְעַל־יָדָ֣ם הֶחֱזִ֗יק מְרֵמ֤וֹת בֶּן־אוּרִיָּה֙ בֶּן־הַקּ֔וֹץ <span class="pesamekh closed" title="封闭段（סתומה）：行内空开">ס</span> וְעַל־יָדָ֣ם הֶחֱזִ֔יק מְשֻׁלָּ֥ם בֶּן־בֶּרֶכְיָ֖ה בֶּן־מְשֵׁיזַבְאֵ֑ל <span class="pesamekh closed" title="封闭段（סתומה）：行内空开">ס</span> וְעַל־יָדָ֣ם הֶֽחֱזִ֔יק צָד֖וֹק בֶּֽן־בַּעֲנָֽא׃ <span class="pesamekh closed" title="封闭段（סתומה）：行内空开">ס</span> </div><div class="vzh trans">在他们身旁，哈哥斯的孙子、乌利亚的儿子米利末修造。在他们身旁，米示萨别的孙子、比利迦的儿子米书兰修造。在他们身旁，巴拿的儿子撒督修造。</div></div>
+<div class="vrow" id="v5" data-bcv="16003005"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16003005">5</span>וְעַל־יָדָ֖ם הֶחֱזִ֣יקוּ הַתְּקוֹעִ֑ים וְאַדִּֽירֵיהֶם֙ לֹא־הֵבִ֣יאוּ צַוָּרָ֔ם בַּעֲבֹדַ֖ת אֲדֹנֵיהֶֽם׃ <span class="pesamekh closed" title="封闭段（סתומה）：行内空开">ס</span> </div><div class="vzh trans">在他们身旁，提哥亚人修造；但他们的显贵没有把他们的脖子投入他们主人的劳役中。</div></div>
+<div class="vrow" id="v6" data-bcv="16003006"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16003006">6</span>וְאֵת֩ שַׁ֨עַר הַיְשָׁנָ֜ה הֶחֱזִ֗יקוּ יֽוֹיָדָע֙ בֶּן־פָּסֵ֔חַ וּמְשֻׁלָּ֖ם בֶּן־בְּסֽוֹדְיָ֑ה הֵ֣מָּה קֵר֔וּהוּ וֽ͏ַיַּעֲמִ֙ידוּ֙ דַּלְתֹתָ֔יו וּמַנְעֻלָ֖יו וּבְרִיחָֽיו׃ <span class="pesamekh closed" title="封闭段（סתומה）：行内空开">ס</span> </div><div class="vzh trans">古门，巴西亚的儿子耶何耶大和比所玳的儿子米书兰修造了。他们为他架设横梁，又安立了他的门扇、锁和门闩。</div></div>
+<div class="vrow" id="v7" data-bcv="16003007"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16003007">7</span>וְעַל־יָדָ֨ם הֶחֱזִ֜יק מְלַטְיָ֣ה הַגִּבְעֹנִ֗י וְיָדוֹן֙ הַמֵּרֹ֣נֹתִ֔י אַנְשֵׁ֥י גִבְע֖וֹן וְהַמִּצְפָּ֑ה לְכִסֵּ֕א פַּחַ֖ת עֵ֥בֶר הַנָּהָֽר׃ <span class="pesamekh closed" title="封闭段（סתומה）：行内空开">ס</span> </div><div class="vzh trans">在他们身旁，基遍人米拉提和米伦人雅顿——归大河那边省长管辖的基遍与米斯巴人——修造。</div></div>
+<div class="vrow" id="v8" data-bcv="16003008"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16003008">8</span>עַל־יָד֣וֹ הֶחֱזִ֗יק עֻזִּיאֵ֤ל בֶּֽן־חַרְהֲיָה֙ צֽוֹרְפִ֔ים <span class="pesamekh closed" title="封闭段（סתומה）：行内空开">ס</span> וְעַל־יָד֣וֹ הֶחֱזִ֔יק חֲנַנְיָ֖ה בֶּן־הָרַקָּחִ֑ים וַיַּֽעַזְבוּ֙ יְר֣וּשָׁלִַ֔ם עַ֖ד הַחוֹמָ֥ה הָרְחָבָֽה׃ <span class="pesamekh closed" title="封闭段（סתומה）：行内空开">ס</span> </div><div class="vzh trans">在他身旁，银匠、哈海雅的儿子乌薛修造。在他身旁，制香料者中的一员哈拿尼雅修造；他们修复耶路撒冷，直到宽墙。</div></div>
+<div class="vrow" id="v9" data-bcv="16003009"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16003009">9</span>וְעַל־יָדָ֤ם הֶחֱזִיק֙ רְפָיָ֣ה בֶן־ח֔וּר שַׂ֕ר חֲצִ֖י פֶּ֥לֶךְ יְרוּשָׁלָֽ͏ִם׃ <span class="pesamekh closed" title="封闭段（סתומה）：行内空开">ס</span> </div><div class="vzh trans">在他们身旁，耶路撒冷半区的官长、户珥的儿子利法雅修造。</div></div>
+<div class="vrow" id="v10" data-bcv="16003010"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16003010">10</span>וְעַל־יָדָ֧ם הֶחֱזִ֛יק יְדָיָ֥ה בֶן־חֲרוּמַ֖ף וְנֶ֣גֶד בֵּית֑וֹ <span class="pesamekh closed" title="封闭段（סתומה）：行内空开">ס</span> וְעַל־יָד֣וֹ הֶחֱזִ֔יק חַטּ֖וּשׁ בֶּן־חֲשַׁבְנְיָֽה׃ </div><div class="vzh trans">在他们身旁，哈路抹的儿子耶大雅修造，就在他房屋对面。在他身旁，哈沙尼的儿子哈突修造。</div></div>
+<div class="vrow" id="v11" data-bcv="16003011"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16003011">11</span>מִדָּ֣ה שֵׁנִ֗ית הֶחֱזִיק֙ מַלְכִּיָּ֣ה בֶן־חָרִ֔ם וְחַשּׁ֖וּב בֶּן־פַּחַ֣ת מוֹאָ֑ב וְאֵ֖ת מִגְדַּ֥ל הַתַּנּוּרִֽים׃ <span class="pesamekh closed" title="封闭段（סתומה）：行内空开">ס</span> </div><div class="vzh trans">第二段，哈琳的儿子玛基雅和巴哈·摩押的儿子哈述修造，还有炉楼。</div></div>
+<div class="vrow" id="v12" data-bcv="16003012"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16003012">12</span>וְעַל־יָד֣וֹ הֶחֱזִ֗יק שַׁלּוּם֙ בֶּן־הַלּוֹחֵ֔שׁ שַׂ֕ר חֲצִ֖י פֶּ֣לֶךְ יְרוּשָׁלָ֑͏ִם ה֖וּא וּבְנוֹתָֽיו׃ <span class="pesamekh closed" title="封闭段（סתומה）：行内空开">ס</span> </div><div class="vzh trans">在他身旁，哈罗黑的儿子、耶路撒冷半区的官长沙龙修造，他和他的女儿们。</div></div>
+<div class="vrow" id="v13" data-bcv="16003013"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16003013">13</span>אֵת֩ שַׁ֨עַר הַגַּ֜יְא הֶחֱזִ֣יק חָנוּן֮ וְיֹשְׁבֵ֣י זָנוֹחַ֒ הֵ֣מָּה בָנ֔וּהוּ וֽ͏ַיַּעֲמִ֙ידוּ֙ דַּלְתֹתָ֔יו מַנְעֻלָ֖יו וּבְרִיחָ֑יו וְאֶ֤לֶף אַמָּה֙ בַּחוֹמָ֔ה עַ֖ד שַׁ֥עַר הָשֲׁפֽוֹת׃ </div><div class="vzh trans">谷门，哈嫩和撒挪亚的居民修造了。他们建造了他，又安立了他的门扇、锁和门闩，以及城墙的一千肘，直到垃圾门。</div></div>
+<div class="vrow" id="v14" data-bcv="16003014"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16003014">14</span>וְאֵ֣ת׀ שַׁ֣עַר הָאַשְׁפּ֗וֹת הֶחֱזִיק֙ מַלְכִּיָּ֣ה בֶן־רֵכָ֔ב שַׂ֖ר פֶּ֣לֶךְ בֵּית־הַכָּ֑רֶם ה֣וּא יִבְנֶ֔נּוּ וְיַעֲמִיד֙ דַּלְתֹתָ֔יו מַנְעֻלָ֖יו וּבְרִיחָֽיו׃ <span class="pesamekh closed" title="封闭段（סתומה）：行内空开">ס</span> </div><div class="vzh trans">垃圾门，利甲的儿子、伯·哈基琳区的官长玛基雅修造了。他建造了他，又安立了他的门扇、锁和门闩。</div></div>
+<div class="vrow" id="v15" data-bcv="16003015"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16003015">15</span>וְאֵת֩ שַׁ֨עַר הָעַ֜יִן הֶ֠חֱזִיק שַׁלּ֣וּן בֶּן־כָּל־חֹזֶה֮ שַׂ֣ר פֶּ֣לֶךְ הַמִּצְפָּה֒ ה֤וּא יִבְנֶ֙נּוּ֙ וִיטַֽלְלֶ֔נּוּ וְיַעֲמִיד֙<span class="kt o">ויעמידו<span class="qb">写</span></span> דַּלְתֹתָ֔יו מַנְעֻלָ֖יו וּבְרִיחָ֑יו וְ֠אֵת חוֹמַ֞ת בְּרֵכַ֤ת הַשֶּׁ֙לַח֙ לְגַן־הַמֶּ֔לֶךְ וְעַד־הַֽמַּעֲל֔וֹת הַיּוֹרְד֖וֹת מֵעִ֥יר דָּוִֽיד׃ <span class="pesamekh closed" title="封闭段（סתומה）：行内空开">ס</span> </div><div class="vzh trans">泉门，各·荷西的儿子、米斯巴区的官长沙仑修造了。他建造了他，又给他盖顶，又安立了他的门扇、锁和门闩，以及靠近王的花园的西罗亚池城墙，直到那台阶，是从大卫城下来的。</div></div>
+<div class="vrow" id="v16" data-bcv="16003016"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16003016">16</span>אַחֲרָ֤יו הֶחֱזִיק֙ נְחֶמְיָ֣ה בֶן־עַזְבּ֔וּק שַׂ֕ר חֲצִ֖י פֶּ֣לֶךְ בֵּֽית־צ֑וּר עַד־נֶ֙גֶד֙ קִבְרֵ֣י דָוִ֔יד וְעַד־הַבְּרֵכָה֙ הָעֲשׂוּיָ֔ה וְעַ֖ד בֵּ֥ית הַגִּבֹּרִֽים׃ <span class="pesamekh closed" title="封闭段（סתומה）：行内空开">ס</span> </div><div class="vzh trans">接着他，押卜的儿子、伯·夙半区的官长尼希米修造，直到大卫坟地的对面，又到那人工池，又到勇士的房屋。</div></div>
+<div class="vrow" id="v17" data-bcv="16003017"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16003017">17</span>אַחֲרָ֛יו הֶחֱזִ֥יקוּ הַלְוִיִּ֖ם רְח֣וּם בֶּן־בָּנִ֑י עַל־יָד֣וֹ הֶחֱזִ֗יק חֲשַׁבְיָ֛ה שַׂר־חֲצִי־פֶ֥לֶךְ קְעִילָ֖ה לְפִלְכּֽוֹ׃ <span class="pesamekh closed" title="封闭段（סתומה）：行内空开">ס</span> </div><div class="vzh trans">接着他，利未人巴尼的儿子利宏修造；在他身旁，基伊拉半区的官长哈沙比雅为他的区修造。</div></div>
+<div class="vrow" id="v18" data-bcv="16003018"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16003018">18</span>אַחֲרָיו֙ הֶחֱזִ֣יקוּ אֲחֵיהֶ֔ם בַּוַּ֖י בֶּן־חֵנָדָ֑ד שַׂ֕ר חֲצִ֖י פֶּ֥לֶךְ קְעִילָֽה׃ <span class="pesamekh closed" title="封闭段（סתומה）：行内空开">ס</span> </div><div class="vzh trans">接着他，他们的弟兄、基伊拉半区的官长希拿达的儿子巴瓦伊修造。</div></div>
+<div class="vrow" id="v19" data-bcv="16003019"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16003019">19</span>וַיְחַזֵּ֨ק עַל־יָד֜וֹ עֵ֧זֶר בֶּן־יֵשׁ֛וּעַ שַׂ֥ר הַמִּצְפָּ֖ה מִדָּ֣ה שֵׁנִ֑ית מִנֶּ֕גֶד עֲלֹ֥ת הַנֶּ֖שֶׁק הַמִּקְצֹֽעַ׃ <span class="pesamekh closed" title="封闭段（סתומה）：行内空开">ס</span> </div><div class="vzh trans">在他身旁，米斯巴的官长、耶书亚的儿子以谢修造了另一段，在军械库上坡对面的拐角。</div></div>
+<div class="vrow" id="v20" data-bcv="16003020"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16003020">20</span>אַחֲרָ֨יו הֶחֱרָ֧ה הֶחֱזִ֛יק בָּר֥וּךְ בֶּן־זַכַּ֖י<span class="kt o">זבי<span class="qb">写</span></span> מִדָּ֣ה שֵׁנִ֑ית מִן־הַ֨מִּקְצ֔וֹעַ עַד־פֶּ֙תַח֙ בֵּ֣ית אֶלְיָשִׁ֔יב הַכֹּהֵ֖ן הַגָּדֽוֹל׃ <span class="pesamekh closed" title="封闭段（סתומה）：行内空开">ס</span> </div><div class="vzh trans">接着他，萨拜的儿子巴录竭力修造了另一段，从那拐角直到大祭司以利亚实家的门口。</div></div>
+<div class="vrow" id="v21" data-bcv="16003021"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16003021">21</span>אַחֲרָ֣יו הֶחֱזִ֗יק מְרֵמ֧וֹת בֶּן־אוּרִיָּ֛ה בֶּן־הַקּ֖וֹץ מִדָּ֣ה שֵׁנִ֑ית מִפֶּ֙תַח֙ בֵּ֣ית אֶלְיָשִׁ֔יב וְעַד־תַּכְלִ֖ית בֵּ֥ית אֶלְיָשִֽׁיב׃ <span class="pesamekh closed" title="封闭段（סתומה）：行内空开">ס</span> </div><div class="vzh trans">接着他，哈哥斯的孙子、乌利亚的儿子米利末修造了另一段，从以利亚实家的门口，直到以利亚实家的尽头。</div></div>
+<div class="vrow" id="v22" data-bcv="16003022"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16003022">22</span>וְאַחֲרָ֛יו הֶחֱזִ֥יקוּ הַכֹּהֲנִ֖ים אַנְשֵׁ֥י הַכִּכָּֽר׃ </div><div class="vzh trans">接着他，众祭司、平原的人修造。</div></div>
+<div class="vrow" id="v23" data-bcv="16003023"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16003023">23</span>אַחֲרָ֨יו הֶחֱזִ֧יק בִּנְיָמִ֛ן וְחַשּׁ֖וּב נֶ֣גֶד בֵּיתָ֑ם <span class="pesamekh closed" title="封闭段（סתומה）：行内空开">ס</span> אַחֲרָ֣יו הֶחֱזִ֗יק עֲזַרְיָ֧ה בֶן־מַעֲשֵׂיָ֛ה בֶּן־עֲנָֽנְיָ֖ה אֵ֥צֶל בֵּיתֽוֹ׃ <span class="pesamekh closed" title="封闭段（סתומה）：行内空开">ס</span> </div><div class="vzh trans">接着他，便雅悯和哈述在他们房屋的对面修造。接着他，亚难尼的孙子、玛西雅的儿子亚撒利雅在他的房屋旁边修造。</div></div>
+<div class="vrow" id="v24" data-bcv="16003024"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16003024">24</span>אַחֲרָ֣יו הֶחֱזִ֗יק בִּנּ֛וּי בֶּן־חֵנָדָ֖ד מִדָּ֣ה שֵׁנִ֑ית מִבֵּ֣ית עֲזַרְיָ֔ה עַד־הַמִּקְצ֖וֹעַ וְעַד־הַפִּנָּֽה׃ </div><div class="vzh trans">接着他，希拿达的儿子宾内修造了另一段，从亚撒利雅的房屋直到拐角，又到城角。</div></div>
+<div class="vrow" id="v25" data-bcv="16003025"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16003025">25</span>פָּלָ֣ל בֶּן־אוּזַי֮ מִנֶּ֣גֶד הַמִּקְצוֹעַ֒ וְהַמִּגְדָּ֗ל הַיּוֹצֵא֙ מִבֵּ֤ית הַמֶּ֙לֶךְ֙ הָֽעֶלְי֔וֹן אֲשֶׁ֖ר לַחֲצַ֣ר הַמַּטָּרָ֑ה אַחֲרָ֖יו פְּדָיָ֥ה בֶן־פַּרְעֹֽשׁ׃ <span class="pesamekh closed" title="封闭段（סתומה）：行内空开">ס</span> </div><div class="vzh trans">乌赛的儿子巴拉<span class="added">修造</span>，在那拐角和那塔的对面，是从上层王宫凸出来的，就是靠近护卫兵院子的。接着他，巴录的儿子毗大雅<span class="added">修造</span>。</div></div>
+<div class="vrow" id="v26" data-bcv="16003026"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16003026">26</span>וְהַ֨נְּתִינִ֔ים הָי֥וּ יֹשְׁבִ֖ים בָּעֹ֑פֶל עַ֠ד נֶ֜גֶד שַׁ֤עַר הַמַּ֙יִם֙ לַמִּזְרָ֔ח וְהַמִּגְדָּ֖ל הַיּוֹצֵֽא׃ <span class="pesamekh closed" title="封闭段（סתומה）：行内空开">ס</span> </div><div class="vzh trans">而那些住在俄斐勒的殿役<span class="added">修造</span>，直到朝东的水门对面，和那凸出来的塔。</div></div>
+<div class="vrow" id="v27" data-bcv="16003027"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16003027">27</span>אַחֲרָ֛יו הֶחֱזִ֥יקוּ הַתְּקֹעִ֖ים מִדָּ֣ה שֵׁנִ֑ית מִנֶּ֜גֶד הַמִּגְדָּ֤ל הַגָּדוֹל֙ הַיּוֹצֵ֔א וְעַ֖ד חוֹמַ֥ת הָעֹֽפֶל׃ </div><div class="vzh trans">接着他，提哥亚人修造了另一段，从那凸出来的大塔对面，直到俄斐勒的城墙。</div></div>
+<div class="vrow" id="v28" data-bcv="16003028"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16003028">28</span>מֵעַ֣ל׀ שַׁ֣עַר הַסּוּסִ֗ים הֶחֱזִ֙יקוּ֙ הַכֹּ֣הֲנִ֔ים אִ֖ישׁ לְנֶ֥גֶד בֵּיתֽוֹ׃ <span class="pesamekh closed" title="封闭段（סתומה）：行内空开">ס</span> </div><div class="vzh trans">从马门往上，众祭司各在他的房屋对面修造。</div></div>
+<div class="vrow" id="v29" data-bcv="16003029"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16003029">29</span>אַחֲרָ֧יו הֶחֱזִ֛יק צָד֥וֹק בֶּן־אִמֵּ֖ר נֶ֣גֶד בֵּית֑וֹ <span class="pesamekh closed" title="封闭段（סתומה）：行内空开">ס</span> וְאַחֲרָ֤יו הֶחֱזִיק֙ שְׁמַֽעְיָ֣ה בֶן־שְׁכַנְיָ֔ה שֹׁמֵ֖ר שַׁ֥עַר הַמִּזְרָֽח׃ <span class="pesamekh closed" title="封闭段（סתומה）：行内空开">ס</span> </div><div class="vzh trans">接着他，音麦的儿子撒督在他的房屋对面修造。接着他，看守东门的示迦尼的儿子示玛雅修造。</div></div>
+<div class="vrow" id="v30" data-bcv="16003030"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16003030">30</span>אַחֲרָ֨יו<span class="kt o">אחרי<span class="qb">写</span></span> הֶחֱזִ֜יק חֲנַנְיָ֣ה בֶן־שֶׁלֶמְיָ֗ה וְחָנ֧וּן בֶּן־צָלָ֛ף הַשִּׁשִּׁ֖י מִדָּ֣ה שֵׁנִ֑י <span class="pesamekh closed" title="封闭段（סתומה）：行内空开">ס</span> אַחֲרָ֣יו הֶחֱזִ֗יק מְשֻׁלָּם֙ בֶּן־בֶּ֣רֶכְיָ֔ה נֶ֖גֶד נִשְׁכָּתֽוֹ׃ <span class="pesamekh closed" title="封闭段（סתומה）：行内空开">ס</span> </div><div class="vzh trans">接着他，示利米雅的儿子哈拿尼雅和萨拉的第六个儿子哈嫩修造了另一段。接着他，比利迦的儿子米书兰在他的房间对面修造。</div></div>
+<div class="vrow" id="v31" data-bcv="16003031"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16003031">31</span>אַחֲרָ֣יו<span class="kt o">אחרי<span class="qb">写</span></span> הֶחֱזִ֗יק מַלְכִּיָּה֙ בֶּן־הַצֹּ֣רְפִ֔י עַד־בֵּ֥ית הַנְּתִינִ֖ים וְהָרֹכְלִ֑ים נֶ֚גֶד שַׁ֣עַר הַמִּפְקָ֔ד וְעַ֖ד עֲלִיַּ֥ת הַפִּנָּֽה׃ </div><div class="vzh trans">接着他，银匠中的一员玛基雅修造，直到殿役和商人的房屋，在哈米弗甲门的对面，直到城角的楼屋。</div></div>
+<div class="vrow" id="v32" data-bcv="16003032"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16003032">32</span>וּבֵ֨ין עֲלִיַּ֤ת הַפִּנָּה֙ לְשַׁ֣עַר הַצֹּ֔אן הֶחֱזִ֥יקוּ הַצֹּרְפִ֖ים וְהָרֹכְלִֽים׃ <span class="pesamekh" title="开放段（פתוחה）：另起一行">פ</span> </div><div class="vzh trans">在城角的楼屋和羊门之间，银匠和商人修造。</div></div>
+    </div></section>
+  </main>
+</div>
+<div id="feedback" data-feedback="none" data-chapter="nehemiah/3" data-version="1" hidden></div>
+
+<footer class="foot">译文与结构分析 © 圣经原文辅读，<a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hans">CC BY 4.0</a> · <a href="../../about/">关于、数据来源与许可</a> · <a href="../../changelog/">更新记录</a></footer>
+<script src="data.js?v=00bfb128" defer></script>
+<script src="../../assets/books.js?v=23d9fbca" defer></script>
+<script src="../../assets/site.js?v=838d3d51" defer></script>
+</body>
+</html>

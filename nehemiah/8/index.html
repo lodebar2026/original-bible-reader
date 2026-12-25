@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>尼希米记 8 · 圣经原文辅读</title>
+<meta name="description" content="尼希米记第 8 章：原文与中文对照、句子结构图">
+<link rel="icon" href="data:,">
+<script>try { document.documentElement.dataset.theme = localStorage.getItem('bs-theme') || ''; } catch (e) {}</script>
+<link rel="stylesheet" href="../../assets/diagram.css?v=e1739eba">
+<link rel="stylesheet" href="../../assets/site.css?v=edf19943">
+</head>
+<body class="mode-read read-rows" data-root="../../" data-book="nehemiah" data-chapter="8">
+<header id="top">
+  <div class="top-side top-left">
+    <a class="site-name" href="../../genesis/1/">圣经原文辅读</a>
+    <a href="../../about/">关于</a>
+    <a href="../../changelog/">更新记录</a>
+  </div>
+  <div class="top-center">
+    <div id="refPicker" class="ref-picker">
+      <a id="refPrev" href="../7/" aria-label="上一章" title="上一章 · 尼希米记 7"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></a>
+      <a id="refBtn" href="../" title="选择书卷与章"><span id="refBook">尼希米记</span><span id="refChapter">8</span></a>
+      <a id="refNext" href="../9/" aria-label="下一章" title="下一章 · 尼希米记 9"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a>
+      <div id="refPop" class="ref-pop" hidden></div>
+    </div>
+    <a class="state unreviewed" href="../../about/#review" data-review="unreviewed" title="AI 译稿，未经人工审校">未审校</a>
+    <div id="modeSwitch" class="seg" role="group" aria-label="界面模式" hidden>
+      <button type="button" data-mode="read" aria-pressed="true" title="只看原文与译文">对照阅读</button>
+      <button type="button" data-mode="diagram" aria-pressed="false" title="只看结构图">结构图</button>
+    </div>
+  </div>
+  <div class="top-side top-right">
+    <div id="layoutSwitch" class="seg" role="group" aria-label="对照排版" hidden>
+      <button type="button" data-layout="rows" aria-pressed="true" title="每节原文在上、译文在下">逐节</button>
+      <button type="button" data-layout="cols" aria-pressed="false" title="原文、译文左右两栏，各按段落排">左右</button>
+      <button type="button" data-layout="zh" aria-pressed="false" title="只看译文">译文</button>
+    </div>
+    <button type="button" id="themeToggle" class="icon-btn" title="切换到黑夜模式" aria-pressed="false" hidden></button>
+    <div class="settings" id="settings" hidden>
+      <button type="button" id="settingsBtn" class="icon-btn" title="设置" aria-haspopup="true" aria-expanded="false"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button>
+      <div id="settingsPop" class="settings-pop" hidden>
+        <div class="set-sect">结构图</div>
+        <div id="settingsDiagram" class="set-group"></div>
+      </div>
+    </div>
+  </div>
+</header>
+<h1 class="sr-only">尼希米记 第 8 章</h1>
+<div id="reader" class="bs-diagram ot">
+  <main>
+    <section class="card" id="textCard"><div id="rows" class="rows">
+<div class="ptitle">以斯拉向民众宣读律法</div>
+<div class="vrow" id="v1" data-bcv="16008001"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16008001">1</span>וַיֵּאָסְפ֤וּ כָל־הָעָם֙ כְּאִ֣ישׁ אֶחָ֔ד אֶל־הָ֣רְח֔וֹב אֲשֶׁ֖ר לִפְנֵ֣י שַֽׁעַר־הַמָּ֑יִם וַיֹּֽאמְרוּ֙ לְעֶזְרָ֣א הַסֹּפֵ֔ר לְהָבִ֗יא אֶת־סֵ֙פֶר֙ תּוֹרַ֣ת מֹשֶׁ֔ה אֲשֶׁר־צִוָּ֥ה יְהוָ֖ה אֶת־יִשְׂרָאֵֽל׃ </div><div class="vzh trans">全体民众如同一人齐集到广场，就是在水门前的。他们对文士以斯拉说要带来摩西的律法书卷，就是耶和华命令以色列的。</div></div>
+<div class="vrow" id="v2" data-bcv="16008002"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16008002">2</span>וַיָּבִ֣יא עֶזְרָ֣א הַ֠כֹּהֵן אֶֽת־הַתּוֹרָ֞ה לִפְנֵ֤י הַקָּהָל֙ מֵאִ֣ישׁ וְעַד־אִשָּׁ֔ה וְכֹ֖ל מֵבִ֣ין לִשְׁמֹ֑עַ בְּי֥וֹם אֶחָ֖ד לַחֹ֥דֶשׁ הַשְּׁבִיעִֽי׃ </div><div class="vzh trans">在七月一日，祭司以斯拉把律法带到会众面前，包括男人、女人和所有能明白去听的<span class="added">人</span>。</div></div>
+<div class="vrow" id="v3" data-bcv="16008003"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16008003">3</span>וַיִּקְרָא־בוֹ֩ לִפְנֵ֨י הָרְח֜וֹב אֲשֶׁ֣ר׀ לִפְנֵ֣י שַֽׁעַר־הַמַּ֗יִם מִן־הָאוֹר֙ עַד־מַחֲצִ֣ית הַיּ֔וֹם נֶ֛גֶד הָאֲנָשִׁ֥ים וְהַנָּשִׁ֖ים וְהַמְּבִינִ֑ים וְאָזְנֵ֥י כָל־הָעָ֖ם אֶל־סֵ֥פֶר הַתּוֹרָֽה׃ </div><div class="vzh trans">他从天亮直到正午，在水门前的广场前，在男人、女人和能明白的<span class="added">人</span>面前宣读那<span class="added">书卷</span>。全体民众的耳都<span class="added">倾听</span>律法书卷。</div></div>
+<div class="vrow" id="v4" data-bcv="16008004"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16008004">4</span>וֽ͏ַיַּעֲמֹ֞ד עֶזְרָ֣א הַסֹּפֵ֗ר עַֽל־מִגְדַּל־עֵץ֮ אֲשֶׁ֣ר עָשׂ֣וּ לַדָּבָר֒ וַיַּֽעֲמֹ֣ד אֶצְל֡וֹ מַתִּתְיָ֡ה וְשֶׁ֡מַע וַ֠עֲנָיָה וְאוּרִיָּ֧ה וְחִלְקִיָּ֛ה וּמַעֲשֵׂיָ֖ה עַל־יְמִינ֑וֹ וּמִשְּׂמֹאל֗וֹ פְּ֠דָיָה וּמִֽישָׁאֵ֧ל וּמַלְכִּיָּ֛ה וְחָשֻׁ֥ם וְחַשְׁבַּדָּ֖נָה זְכַרְיָ֥ה מְשֻׁלָּֽם׃ <span class="pesamekh" title="开放段（פתוחה）：另起一行">פ</span> </div><div class="vzh trans">文士以斯拉站在木高台上，就是<span class="added">人</span>为这事所制作的。玛他提雅、示玛、亚奈雅、乌利亚、希勒家和玛西雅站在他旁边的右边，在他左边<span class="added">站</span>着毗大雅、米沙利、玛基雅、哈顺、哈拔大拿、撒迦利亚和米书兰。</div></div>
+<div class="vrow pstart" id="v5" data-bcv="16008005"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16008005">5</span>וַיִּפְתַּ֨ח עֶזְרָ֤א הַסֵּ֙פֶר֙ לְעֵינֵ֣י כָל־הָעָ֔ם כִּֽי־מֵעַ֥ל כָּל־הָעָ֖ם הָיָ֑ה וּכְפִתְח֖וֹ עָֽמְד֥וּ כָל־הָעָֽם׃ </div><div class="vzh trans">以斯拉在全体民众眼前展开书卷，因为他是在全体民众之上；当他展开<span class="added">书卷</span>时，全体民众都站起来。</div></div>
+<div class="vrow" id="v6" data-bcv="16008006"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16008006">6</span>וַיְבָ֣רֶךְ עֶזְרָ֔א אֶת־יְהוָ֥ה הָאֱלֹהִ֖ים הַגָּד֑וֹל וַיַּֽעֲנ֨וּ כָל־הָעָ֜ם אָמֵ֤ן׀ אָמֵן֙ בְּמֹ֣עַל יְדֵיהֶ֔ם וַיִּקְּד֧וּ וַיִּֽשְׁתַּחֲוֻּ֛ לַיהוָ֖ה אַפַּ֥יִם אָֽרְצָה׃ </div><div class="vzh trans">以斯拉称颂那位至大的神耶和华，全体民众举起他们的手，应声<span class="added">说</span>：“阿们！阿们！”他们就跪下，面<span class="added">伏</span>于地敬拜耶和华。</div></div>
+<div class="vrow" id="v7" data-bcv="16008007"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16008007">7</span>וְיֵשׁ֡וּעַ וּבָנִ֡י וְשֵׁרֵ֥בְיָ֣ה׀ יָמִ֡ין עַקּ֡וּב שַׁבְּתַ֣י׀ הֽוֹדִיָּ֡ה מַעֲשֵׂיָ֡ה קְלִיטָ֣א עֲזַרְיָה֩ יוֹזָבָ֨ד חָנָ֤ן פְּלָאיָה֙ וְהַלְוִיִּ֔ם מְבִינִ֥ים אֶת־הָעָ֖ם לַתּוֹרָ֑ה וְהָעָ֖ם עַל־עָמְדָֽם׃ </div><div class="vzh trans">耶书亚、巴尼、示利比、雅悯、亚谷、沙比太、荷第雅、玛西雅、基利他、亚撒利雅、约撒拔、哈难、毗莱雅和利未人正使民众明白律法，民众都<span class="added">站</span>在他们的位置上。</div></div>
+<div class="vrow" id="v8" data-bcv="16008008"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16008008">8</span>וַֽיִּקְרְא֥וּ בַסֵּ֛פֶר בְּתוֹרַ֥ת הָאֱלֹהִ֖ים מְפֹרָ֑שׁ וְשׂ֣וֹם שֶׂ֔כֶל וַיָּבִ֖ינוּ בַּמִּקְרָֽא׃ <span class="pesamekh closed" title="封闭段（סתומה）：行内空开">ס</span> </div><div class="vzh trans">他们清清楚楚地宣读神律法的书卷，并讲明意义，<span class="added">民众</span>就明白所宣读的。</div></div>
+<div class="ptitle">民众明白律法而喜乐</div>
+<div class="vrow" id="v9" data-bcv="16008009"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16008009">9</span>וַיֹּ֣אמֶר נְחֶמְיָ֣ה ה֣וּא הַתִּרְשָׁ֡תָא וְעֶזְרָ֣א הַכֹּהֵ֣ן׀ הַסֹּפֵ֡ר וְהַלְוִיִּם֩ הַמְּבִינִ֨ים אֶת־הָעָ֜ם לְכָל־הָעָ֗ם הַיּ֤וֹם קָדֹֽשׁ־הוּא֙ לַיהוָ֣ה אֱלֹהֵיכֶ֔ם אַל־תִּֽתְאַבְּל֖וּ וְאַל־תִּבְכּ֑וּ כִּ֤י בוֹכִים֙ כָּל־הָעָ֔ם כְּשָׁמְעָ֖ם אֶת־דִּבְרֵ֥י הַתּוֹרָֽה׃ </div><div class="vzh trans">省长尼希米、祭司文士以斯拉，以及使民众明白的利未人对全体民众说：“今天归你们的神耶和华是圣洁的，你们不要悲哀，也不要哭泣。”因为当他们听见律法的话时，全体民众都在哭泣。</div></div>
+<div class="vrow" id="v10" data-bcv="16008010"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16008010">10</span>וַיֹּ֣אמֶר לָהֶ֡ם לְכוּ֩ אִכְל֨וּ מַשְׁמַנִּ֜ים וּשְׁת֣וּ מַֽמְתַקִּ֗ים וְשִׁלְח֤וּ מָנוֹת֙ לְאֵ֣ין נָכ֣וֹן ל֔וֹ כִּֽי־קָד֥וֹשׁ הַיּ֖וֹם לַאֲדֹנֵ֑ינוּ וְאַל־תֵּ֣עָצֵ֔בוּ כִּֽי־חֶדְוַ֥ת יְהוָ֖ה הִ֥יא מָֽעֻזְּכֶֽם׃ </div><div class="vzh trans">他又对他们说：“你们去，吃肥美的<span class="added">食物</span>，喝甘甜的<span class="added">饮品</span>，并把份儿分送给没有为自己备好的<span class="added">人</span>，因为今天对于我们的主是圣洁的，你们也不要忧愁，因为耶和华的喜乐是你们的力量。”</div></div>
+<div class="vrow" id="v11" data-bcv="16008011"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16008011">11</span>וְהַלְוִיִּ֞ם מַחְשִׁ֤ים לְכָל־הָעָם֙ לֵאמֹ֣ר הַ֔סּוּ כִּ֥י הַיּ֖וֹם קָדֹ֑שׁ וְאַל־תֵּעָצֵֽבוּ׃ </div><div class="vzh trans">利未人也正使全体民众安静，说：“安静吧，因为今天是圣洁的，不要忧愁。”</div></div>
+<div class="vrow" id="v12" data-bcv="16008012"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16008012">12</span>וַיֵּלְכ֨וּ כָל־הָעָ֜ם לֶאֱכֹ֤ל וְלִשְׁתּוֹת֙ וּלְשַׁלַּ֣ח מָנ֔וֹת וְלַעֲשׂ֖וֹת שִׂמְחָ֣ה גְדוֹלָ֑ה כִּ֤י הֵבִ֙ינוּ֙ בַּדְּבָרִ֔ים אֲשֶׁ֥ר הוֹדִ֖יעוּ לָהֶֽם׃ <span class="pesamekh closed" title="封闭段（סתומה）：行内空开">ס</span> </div><div class="vzh trans">于是全体民众都去吃、喝、分送份儿，并大享快乐，因为他们明白了那话，就是<span class="added">人</span>教导他们的。</div></div>
+<div class="ptitle">会众照律法住棚守节</div>
+<div class="vrow" id="v13" data-bcv="16008013"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16008013">13</span>וּבַיּ֣וֹם הַשֵּׁנִ֡י נֶאֶסְפוּ֩ רָאשֵׁ֨י הָאָב֜וֹת לְכָל־הָעָ֗ם הַכֹּֽהֲנִים֙ וְהַלְוִיִּ֔ם אֶל־עֶזְרָ֖א הַסֹּפֵ֑ר וּלְהַשְׂכִּ֖יל אֶל־דִּבְרֵ֥י הַתּוֹרָֽה׃ </div><div class="vzh trans">第二天，全体民众的父系族长、祭司和利未人，齐集到文士以斯拉那里，要研读律法的话。</div></div>
+<div class="vrow" id="v14" data-bcv="16008014"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16008014">14</span>וַֽיִּמְצְא֖וּ כָּת֣וּב בַּתּוֹרָ֑ה אֲשֶׁ֨ר צִוָּ֤ה יְהוָה֙ בְּיַד־מֹשֶׁ֔ה אֲשֶׁר֩ יֵשְׁב֨וּ בְנֵֽי־יִשְׂרָאֵ֧ל בַּסֻּכּ֛וֹת בֶּחָ֖ג בַּחֹ֥דֶשׁ הַשְּׁבִיעִֽי׃ </div><div class="vzh trans">他们发现耶和华借摩西的手所命令的律法上写着，以色列人要在七月的节期住在棚里，</div></div>
+<div class="vrow" id="v15" data-bcv="16008015"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16008015">15</span>וַאֲשֶׁ֣ר יַשְׁמִ֗יעוּ וְיַעֲבִ֨ירוּ ק֥וֹל בְּכָל־עָרֵיהֶם֮ וּבִירוּשָׁלַ֣͏ִם לֵאמֹר֒ צְא֣וּ הָהָ֗ר וְהָבִ֙יאוּ֙ עֲלֵי־זַ֙יִת֙ וַעֲלֵי־עֵ֣ץ שֶׁ֔מֶן וַעֲלֵ֤י הֲדַס֙ וַעֲלֵ֣י תְמָרִ֔ים וַעֲלֵ֖י עֵ֣ץ עָבֹ֑ת לַעֲשֹׂ֥ת סֻכֹּ֖ת כַּכָּתֽוּב׃ <span class="pesamekh" title="开放段（פתוחה）：另起一行">פ</span> </div><div class="vzh trans">并且要在他们所有的城里和耶路撒冷宣告并传遍布告，说：“出去到山上，带来橄榄树枝叶、野橄榄树枝叶、香桃木枝叶、棕树枝叶和茂密树的枝叶，来搭棚，照所写的。”</div></div>
+<div class="vrow pstart" id="v16" data-bcv="16008016"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16008016">16</span>וַיֵּצְא֣וּ הָעָם֮ וַיָּבִיאוּ֒ וַיַּעֲשׂוּ֩ לָהֶ֨ם סֻכּ֜וֹת אִ֤ישׁ עַל־גַּגּוֹ֙ וּבְחַצְרֹ֣תֵיהֶ֔ם וּבְחַצְר֖וֹת בֵּ֣ית הָאֱלֹהִ֑ים וּבִרְחוֹב֙ שַׁ֣עַר הַמַּ֔יִם וּבִרְח֖וֹב שַׁ֥עַר אֶפְרָֽיִם׃ </div><div class="vzh trans">于是民众出去，带来<span class="added">这些枝叶</span>，为自己搭棚，各人在他房顶上、在他们的院子里、在神殿的院子里、在水门广场上，也在以法莲门广场上。</div></div>
+<div class="vrow" id="v17" data-bcv="16008017"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16008017">17</span>וַיַּֽעֲשׂ֣וּ כָֽל־הַ֠קָּהָל הַשָּׁבִ֨ים מִן־הַשְּׁבִ֥י׀ סֻכּוֹת֮ וַיֵּשְׁב֣וּ בַסֻּכּוֹת֒ כִּ֣י לֹֽא־עָשׂ֡וּ מִימֵי֩ יֵשׁ֨וּעַ בִּן־נ֥וּן כֵּן֙ בְּנֵ֣י יִשְׂרָאֵ֔ל עַ֖ד הַיּ֣וֹם הַה֑וּא וַתְּהִ֥י שִׂמְחָ֖ה גְּדוֹלָ֥ה מְאֹֽד׃ </div><div class="vzh trans">从被掳回来的全体会众搭了棚，并住在棚里，因为从嫩的儿子约书亚的日子以来，以色列人没有这样做，直到那天。于是有非常大的快乐。</div></div>
+<div class="vrow" id="v18" data-bcv="16008018"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16008018">18</span>וַ֠יִּקְרָא בְּסֵ֨פֶר תּוֹרַ֤ת הָאֱלֹהִים֙ י֣וֹם׀ בְּי֔וֹם מִן־הַיּוֹם֙ הָֽרִאשׁ֔וֹן עַ֖ד הַיּ֣וֹם הָאַחֲר֑וֹן וַיַּֽעֲשׂוּ־חָג֙ שִׁבְעַ֣ת יָמִ֔ים וּבַיּ֧וֹם הַשְּׁמִינִ֛י עֲצֶ֖רֶת כַּמִּשְׁפָּֽט׃ <span class="pesamekh" title="开放段（פתוחה）：另起一行">פ</span> </div><div class="vzh trans"><span class="added">以</span><span class="added">斯拉</span>天天宣读神律法的书卷，从第一天直到最后一天。他们守节期七天，第八天照典章<span class="added">举行</span>严肃会。</div></div>
+    </div></section>
+  </main>
+</div>
+<div id="feedback" data-feedback="none" data-chapter="nehemiah/8" data-version="1" hidden></div>
+
+<footer class="foot">译文与结构分析 © 圣经原文辅读，<a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hans">CC BY 4.0</a> · <a href="../../about/">关于、数据来源与许可</a> · <a href="../../changelog/">更新记录</a></footer>
+<script src="data.js?v=58e8eef6" defer></script>
+<script src="../../assets/books.js?v=23d9fbca" defer></script>
+<script src="../../assets/site.js?v=838d3d51" defer></script>
+</body>
+</html>

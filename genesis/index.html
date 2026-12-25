@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>创世记 · 圣经原文辅读</title>
+<meta name="description" content="圣经原文辅读">
+<link rel="icon" href="data:,">
+<script>try { document.documentElement.dataset.theme = localStorage.getItem('bs-theme') || ''; } catch (e) {}</script>
+<link rel="stylesheet" href="../assets/site.css?v=edf19943">
+</head>
+<body class="plain" data-root="../" data-book="genesis" data-chapter="">
+<header id="top">
+  <div class="top-side top-left">
+    <a class="site-name" href="../genesis/1/">圣经原文辅读</a>
+    <a href="../about/">关于</a>
+    <a href="../changelog/">更新记录</a>
+  </div>
+  <div class="top-center">
+    <div id="refPicker" class="ref-picker">
+      <button type="button" id="refPrev" aria-label="上一章" disabled><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <a id="refBtn" href="../genesis/" title="选择书卷与章"><span id="refBook">创世记</span><span id="refChapter"></span></a>
+      <button type="button" id="refNext" aria-label="下一章" disabled><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+      <div id="refPop" class="ref-pop" hidden></div>
+    </div>
+    
+    <div id="modeSwitch" class="seg" role="group" aria-label="界面模式" hidden>
+      <button type="button" data-mode="read" aria-pressed="true" title="只看原文与译文">对照阅读</button>
+      <button type="button" data-mode="diagram" aria-pressed="false" title="只看结构图">结构图</button>
+    </div>
+  </div>
+  <div class="top-side top-right">
+    <div id="layoutSwitch" class="seg" role="group" aria-label="对照排版" hidden>
+      <button type="button" data-layout="rows" aria-pressed="true" title="每节原文在上、译文在下">逐节</button>
+      <button type="button" data-layout="cols" aria-pressed="false" title="原文、译文左右两栏，各按段落排">左右</button>
+      <button type="button" data-layout="zh" aria-pressed="false" title="只看译文">译文</button>
+    </div>
+    <button type="button" id="themeToggle" class="icon-btn" title="切换到黑夜模式" aria-pressed="false" hidden></button>
+    <div class="settings" id="settings" hidden>
+      <button type="button" id="settingsBtn" class="icon-btn" title="设置" aria-haspopup="true" aria-expanded="false"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button>
+      <div id="settingsPop" class="settings-pop" hidden>
+        <div class="set-sect">结构图</div>
+        <div id="settingsDiagram" class="set-group"></div>
+      </div>
+    </div>
+  </div>
+</header>
+<main class="page">
+  <h1>创世记</h1>
+  <div class="rpp-ch-grid rpp-inline"><a class="rpp-ch half" href="1/" title="AI 译稿，未经人工审校">1</a><a class="rpp-ch half" href="2/" title="AI 译稿，未经人工审校">2</a><a class="rpp-ch half" href="3/" title="AI 译稿，未经人工审校">3</a><a class="rpp-ch half" href="4/" title="AI 译稿，未经人工审校">4</a><a class="rpp-ch half" href="5/" title="AI 译稿，未经人工审校">5</a><a class="rpp-ch half" href="6/" title="AI 译稿，未经人工审校">6</a><a class="rpp-ch half" href="7/" title="AI 译稿，未经人工审校">7</a><a class="rpp-ch half" href="8/" title="AI 译稿，未经人工审校">8</a><a class="rpp-ch half" href="9/" title="AI 译稿，未经人工审校">9</a><a class="rpp-ch half" href="10/" title="AI 译稿，未经人工审校">10</a><a class="rpp-ch half" href="11/" title="AI 译稿，未经人工审校">11</a><a class="rpp-ch half" href="12/" title="AI 译稿，未经人工审校">12</a><a class="rpp-ch half" href="13/" title="AI 译稿，未经人工审校">13</a><a class="rpp-ch half" href="14/" title="AI 译稿，未经人工审校">14</a><a class="rpp-ch half" href="15/" title="AI 译稿，未经人工审校">15</a><a class="rpp-ch half" href="16/" title="AI 译稿，未经人工审校">16</a><a class="rpp-ch half" href="17/" title="AI 译稿，未经人工审校">17</a><a class="rpp-ch half" href="18/" title="AI 译稿，未经人工审校">18</a><a class="rpp-ch half" href="19/" title="AI 译稿，未经人工审校">19</a><a class="rpp-ch half" href="20/" title="AI 译稿，未经人工审校">20</a><a class="rpp-ch half" href="21/" title="AI 译稿，未经人工审校">21</a><a class="rpp-ch half" href="22/" title="AI 译稿，未经人工审校">22</a><a class="rpp-ch half" href="23/" title="AI 译稿，未经人工审校">23</a><a class="rpp-ch half" href="24/" title="AI 译稿，未经人工审校">24</a><a class="rpp-ch half" href="25/" title="AI 译稿，未经人工审校">25</a><a class="rpp-ch half" href="26/" title="AI 译稿，未经人工审校">26</a><a class="rpp-ch half" href="27/" title="AI 译稿，未经人工审校">27</a><a class="rpp-ch half" href="28/" title="AI 译稿，未经人工审校">28</a><a class="rpp-ch half" href="29/" title="AI 译稿，未经人工审校">29</a><a class="rpp-ch half" href="30/" title="AI 译稿，未经人工审校">30</a><span class="rpp-ch todo" title="尚未公开">31</span><span class="rpp-ch todo" title="尚未公开">32</span><span class="rpp-ch todo" title="尚未公开">33</span><span class="rpp-ch todo" title="尚未公开">34</span><span class="rpp-ch todo" title="尚未公开">35</span><span class="rpp-ch todo" title="尚未公开">36</span><a class="rpp-ch half" href="37/" title="AI 译稿，未经人工审校">37</a><a class="rpp-ch half" href="38/" title="AI 译稿，未经人工审校">38</a><a class="rpp-ch half" href="39/" title="AI 译稿，未经人工审校">39</a><a class="rpp-ch half" href="40/" title="AI 译稿，未经人工审校">40</a><a class="rpp-ch half" href="41/" title="AI 译稿，未经人工审校">41</a><a class="rpp-ch half" href="42/" title="AI 译稿，未经人工审校">42</a><span class="rpp-ch todo" title="尚未公开">43</span><span class="rpp-ch todo" title="尚未公开">44</span><span class="rpp-ch todo" title="尚未公开">45</span><span class="rpp-ch todo" title="尚未公开">46</span><span class="rpp-ch todo" title="尚未公开">47</span><span class="rpp-ch todo" title="尚未公开">48</span><span class="rpp-ch todo" title="尚未公开">49</span><span class="rpp-ch todo" title="尚未公开">50</span></div>
+  <div class="rpp-legend"><span><i class="done"></i>已审校</span><span><i class="half"></i>未审校</span><span><i class="todo"></i>尚未公开</span></div>
+  <h2>单元</h2>
+  <div class="unit"><strong><a href="1/">神创造天地</a></strong><span class="muted">神六天造齐天地万物，祝福人，要人遍满地面，第七天歇了工，这是后面一切事的起点。</span></div>
+  <div class="unit"><strong><a href="2/#v4">人离开伊甸，地受咒诅</a></strong><span class="muted">神把人安置在园中，人违背吩咐被赶出去，到下一代该隐又杀了弟弟；末了塞特出生，接续亚伯。</span></div>
+  <div class="unit"><strong><a href="5/">从亚当到挪亚</a></strong><span class="muted">亚当的后代经塞特一代代传到挪亚，人在地上增多，恶也增多，耶和华决意除灭人，只有挪亚蒙恩。</span></div>
+  <div class="unit"><strong><a href="6/#v9">洪水与挪亚</a></strong><span class="muted">洪水除灭地上的生物，神保全方舟里的挪亚一家，再次祝福，并立约不再用洪水毁灭全地。</span></div>
+  <div class="unit"><strong><a href="10/">从列国到亚伯兰</a></strong><span class="muted">挪亚的子孙在洪水后分为列国、散到全地，家谱随后单从闪往下数，直到亚伯兰。</span></div>
+  <div class="unit"><strong><a href="11/#v27">耶和华应许亚伯兰后裔和地</a></strong><span class="muted">经文从列国转到他拉一家：撒莱不生育，全家离开吾珥，停在哈兰；亚伯兰照耶和华的话进入迦南，撒莱被带走、罗得离开、诸王争战，应许仍一再重申，他也得了祝福。</span></div>
+  <div class="unit"><strong><a href="15/">神与亚伯兰立约</a></strong><span class="muted">亚伯兰还没有儿子，神以立约确认后裔和地的应许；夏甲生了以实玛利，神又给亚伯兰改名，以割礼为约的记号。</span></div>
+  <div class="unit"><strong><a href="17/#v15">撒拉生以撒</a></strong><span class="muted">神指明立约的儿子要由撒拉所生；其间所多玛倾覆、撒拉被亚比米勒取去，到了所定的日期以撒出生，以实玛利离开。</span></div>
+  <div class="unit"><strong><a href="22/">应许传到以撒</a></strong><span class="muted">神试验亚伯拉罕后起誓重申应许；撒拉葬在迦南，以撒娶了利百加，亚伯拉罕死后神祝福以撒，引出以撒的后代。</span></div>
+  <div class="unit"><strong><a href="25/#v19">祝福归给雅各</a></strong><span class="muted">承接神祝福以撒：以撒的两个儿子还未出生，耶和华就说大的要服事小的；应许先向以撒重申，随后长子名分和祝福都归了雅各。</span></div>
+  <div class="unit"><strong><a href="28/#v10">雅各在拉班家人口羊群增多</a></strong><span class="muted">雅各因以扫要杀他而往哈兰去，途中耶和华把后裔和地的应许给他，并应许领他回来；他在拉班家娶妻生子，羊群众多。</span></div>
+  <div class="unit"><strong><a href="37/">约瑟被卖到埃及</a></strong><span class="muted">经文从以扫转回住在迦南的雅各一家：约瑟因父亲偏爱和所做的梦遭哥哥们恨恶，被卖到埃及；犹大也离开弟兄，从她玛得了法勒斯和谢拉。</span></div>
+  <div class="unit"><strong><a href="39/">约瑟在埃及升高</a></strong><span class="muted">承接约瑟被卖：耶和华与他同在，他从仆人、囚犯成为治理埃及全地的人，并在丰年积存粮食，为后来各地的人来买粮作了预备。</span></div>
+  <div class="unit"><strong><a href="42/">约瑟与兄弟们重聚</a></strong><span class="muted">饥荒使哥哥们下埃及买粮，向约瑟下拜；约瑟试验他们，犹大愿意替下便雅悯，约瑟便与他们相认，说是神差他先来保全性命，并请父亲下来。</span></div>
+  <h2>其他书卷</h2>
+  <p><a href="../ruth/">路得记</a>、<a href="../1-samuel/">撒母耳记上</a>、<a href="../2-samuel/">撒母耳记下</a>、<a href="../nehemiah/">尼希米记</a>、<a href="../ecclesiastes/">传道书</a>、<a href="../hosea/">何西阿书</a>、<a href="../jonah/">约拿书</a></p>
+</main>
+
+<footer class="foot">译文与结构分析 © 圣经原文辅读，<a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hans">CC BY 4.0</a> · <a href="../about/">关于、数据来源与许可</a> · <a href="../changelog/">更新记录</a></footer>
+<script src="../assets/books.js?v=23d9fbca" defer></script>
+<script src="../assets/site.js?v=838d3d51" defer></script>
+</body>
+</html>

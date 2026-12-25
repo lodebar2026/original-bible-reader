@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>更新记录 · 圣经原文辅读</title>
+<meta name="description" content="圣经原文辅读">
+<link rel="icon" href="data:,">
+<script>try { document.documentElement.dataset.theme = localStorage.getItem('bs-theme') || ''; } catch (e) {}</script>
+<link rel="stylesheet" href="../assets/site.css?v=edf19943">
+</head>
+<body class="plain" data-root="../" data-book="" data-chapter="">
+<header id="top">
+  <div class="top-side top-left">
+    <a class="site-name" href="../genesis/1/">圣经原文辅读</a>
+    <a href="../about/">关于</a>
+    <a href="../changelog/">更新记录</a>
+  </div>
+  <div class="top-center">
+    <div id="refPicker" class="ref-picker">
+      <button type="button" id="refPrev" aria-label="上一章" disabled><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <a id="refBtn" href="../genesis/" title="选择书卷与章"><span id="refBook">选择书卷</span><span id="refChapter"></span></a>
+      <button type="button" id="refNext" aria-label="下一章" disabled><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+      <div id="refPop" class="ref-pop" hidden></div>
+    </div>
+    
+    <div id="modeSwitch" class="seg" role="group" aria-label="界面模式" hidden>
+      <button type="button" data-mode="read" aria-pressed="true" title="只看原文与译文">对照阅读</button>
+      <button type="button" data-mode="diagram" aria-pressed="false" title="只看结构图">结构图</button>
+    </div>
+  </div>
+  <div class="top-side top-right">
+    <div id="layoutSwitch" class="seg" role="group" aria-label="对照排版" hidden>
+      <button type="button" data-layout="rows" aria-pressed="true" title="每节原文在上、译文在下">逐节</button>
+      <button type="button" data-layout="cols" aria-pressed="false" title="原文、译文左右两栏，各按段落排">左右</button>
+      <button type="button" data-layout="zh" aria-pressed="false" title="只看译文">译文</button>
+    </div>
+    <button type="button" id="themeToggle" class="icon-btn" title="切换到黑夜模式" aria-pressed="false" hidden></button>
+    <div class="settings" id="settings" hidden>
+      <button type="button" id="settingsBtn" class="icon-btn" title="设置" aria-haspopup="true" aria-expanded="false"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button>
+      <div id="settingsPop" class="settings-pop" hidden>
+        <div class="set-sect">结构图</div>
+        <div id="settingsDiagram" class="set-group"></div>
+      </div>
+    </div>
+  </div>
+</header>
+<main class="page">
+  <h1>更新记录</h1>
+  <p class="muted">译文、分析、小标题或原文数据改动后，该章的版本号加一。</p>
+  <table class="log">
+    <thead><tr><th>日期</th><th>章</th><th>版本</th><th>说明</th></tr></thead>
+    <tbody>
+      <tr><td>2026-12-25</td><td><a href="../genesis/1/">创世记 1</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../genesis/2/">创世记 2</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../genesis/3/">创世记 3</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../genesis/4/">创世记 4</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../genesis/5/">创世记 5</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../genesis/6/">创世记 6</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../genesis/7/">创世记 7</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../genesis/8/">创世记 8</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../genesis/9/">创世记 9</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../genesis/10/">创世记 10</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../genesis/11/">创世记 11</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../genesis/12/">创世记 12</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../genesis/13/">创世记 13</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../genesis/14/">创世记 14</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../genesis/15/">创世记 15</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../genesis/16/">创世记 16</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../genesis/17/">创世记 17</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../genesis/18/">创世记 18</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../genesis/19/">创世记 19</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../genesis/20/">创世记 20</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../genesis/21/">创世记 21</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../genesis/22/">创世记 22</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../genesis/23/">创世记 23</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../genesis/24/">创世记 24</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../genesis/25/">创世记 25</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../genesis/26/">创世记 26</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../genesis/27/">创世记 27</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../genesis/28/">创世记 28</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../genesis/29/">创世记 29</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../genesis/30/">创世记 30</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../genesis/37/">创世记 37</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../genesis/38/">创世记 38</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../genesis/39/">创世记 39</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../genesis/40/">创世记 40</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../genesis/41/">创世记 41</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../genesis/42/">创世记 42</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../ruth/1/">路得记 1</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../ruth/2/">路得记 2</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../ruth/3/">路得记 3</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../ruth/4/">路得记 4</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../1-samuel/1/">撒母耳记上 1</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../1-samuel/2/">撒母耳记上 2</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../1-samuel/3/">撒母耳记上 3</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../1-samuel/4/">撒母耳记上 4</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../1-samuel/5/">撒母耳记上 5</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../1-samuel/6/">撒母耳记上 6</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../1-samuel/7/">撒母耳记上 7</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../1-samuel/8/">撒母耳记上 8</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../1-samuel/9/">撒母耳记上 9</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../1-samuel/10/">撒母耳记上 10</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../1-samuel/11/">撒母耳记上 11</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../1-samuel/12/">撒母耳记上 12</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../1-samuel/13/">撒母耳记上 13</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../1-samuel/14/">撒母耳记上 14</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../1-samuel/15/">撒母耳记上 15</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../1-samuel/16/">撒母耳记上 16</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../1-samuel/17/">撒母耳记上 17</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../1-samuel/18/">撒母耳记上 18</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../1-samuel/19/">撒母耳记上 19</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../1-samuel/20/">撒母耳记上 20</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../1-samuel/21/">撒母耳记上 21</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../1-samuel/22/">撒母耳记上 22</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../1-samuel/23/">撒母耳记上 23</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../1-samuel/24/">撒母耳记上 24</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../1-samuel/25/">撒母耳记上 25</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../1-samuel/26/">撒母耳记上 26</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../1-samuel/27/">撒母耳记上 27</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../1-samuel/28/">撒母耳记上 28</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../1-samuel/29/">撒母耳记上 29</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../1-samuel/30/">撒母耳记上 30</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../1-samuel/31/">撒母耳记上 31</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../2-samuel/1/">撒母耳记下 1</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../2-samuel/2/">撒母耳记下 2</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../2-samuel/3/">撒母耳记下 3</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../2-samuel/4/">撒母耳记下 4</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../2-samuel/5/">撒母耳记下 5</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../2-samuel/6/">撒母耳记下 6</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../2-samuel/7/">撒母耳记下 7</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../2-samuel/8/">撒母耳记下 8</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../2-samuel/9/">撒母耳记下 9</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../2-samuel/10/">撒母耳记下 10</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../2-samuel/11/">撒母耳记下 11</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../2-samuel/12/">撒母耳记下 12</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../2-samuel/13/">撒母耳记下 13</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../2-samuel/14/">撒母耳记下 14</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../2-samuel/15/">撒母耳记下 15</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../2-samuel/16/">撒母耳记下 16</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../2-samuel/17/">撒母耳记下 17</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../2-samuel/18/">撒母耳记下 18</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../2-samuel/19/">撒母耳记下 19</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../2-samuel/20/">撒母耳记下 20</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../2-samuel/21/">撒母耳记下 21</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../2-samuel/22/">撒母耳记下 22</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../2-samuel/23/">撒母耳记下 23</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../2-samuel/24/">撒母耳记下 24</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../nehemiah/1/">尼希米记 1</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../nehemiah/2/">尼希米记 2</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../nehemiah/3/">尼希米记 3</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../nehemiah/4/">尼希米记 4</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../nehemiah/5/">尼希米记 5</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../nehemiah/6/">尼希米记 6</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../nehemiah/7/">尼希米记 7</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../nehemiah/8/">尼希米记 8</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../nehemiah/9/">尼希米记 9</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../nehemiah/10/">尼希米记 10</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../nehemiah/11/">尼希米记 11</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../nehemiah/12/">尼希米记 12</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../nehemiah/13/">尼希米记 13</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../ecclesiastes/1/">传道书 1</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../ecclesiastes/2/">传道书 2</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../ecclesiastes/3/">传道书 3</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../ecclesiastes/4/">传道书 4</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../ecclesiastes/5/">传道书 5</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../ecclesiastes/6/">传道书 6</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../ecclesiastes/7/">传道书 7</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../ecclesiastes/8/">传道书 8</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../ecclesiastes/9/">传道书 9</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../ecclesiastes/10/">传道书 10</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../ecclesiastes/11/">传道书 11</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../ecclesiastes/12/">传道书 12</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../hosea/1/">何西阿书 1</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../hosea/2/">何西阿书 2</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../hosea/3/">何西阿书 3</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../hosea/4/">何西阿书 4</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../hosea/5/">何西阿书 5</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../hosea/6/">何西阿书 6</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../hosea/7/">何西阿书 7</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../hosea/8/">何西阿书 8</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../hosea/9/">何西阿书 9</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../hosea/10/">何西阿书 10</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../hosea/11/">何西阿书 11</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../hosea/12/">何西阿书 12</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../hosea/13/">何西阿书 13</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../hosea/14/">何西阿书 14</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../jonah/1/">约拿书 1</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../jonah/2/">约拿书 2</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../jonah/3/">约拿书 3</a></td><td>第 1 版</td><td>首次发布</td></tr>
+      <tr><td>2026-12-25</td><td><a href="../jonah/4/">约拿书 4</a></td><td>第 1 版</td><td>首次发布</td></tr>
+    </tbody>
+  </table>
+</main>
+
+<footer class="foot">译文与结构分析 © 圣经原文辅读，<a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hans">CC BY 4.0</a> · <a href="../about/">关于、数据来源与许可</a> · <a href="../changelog/">更新记录</a></footer>
+<script src="../assets/books.js?v=23d9fbca" defer></script>
+<script src="../assets/site.js?v=838d3d51" defer></script>
+</body>
+</html>

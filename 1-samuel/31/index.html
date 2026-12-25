@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>撒母耳记上 31 · 圣经原文辅读</title>
+<meta name="description" content="撒母耳记上第 31 章：原文与中文对照、句子结构图">
+<link rel="icon" href="data:,">
+<script>try { document.documentElement.dataset.theme = localStorage.getItem('bs-theme') || ''; } catch (e) {}</script>
+<link rel="stylesheet" href="../../assets/diagram.css?v=e1739eba">
+<link rel="stylesheet" href="../../assets/site.css?v=edf19943">
+</head>
+<body class="mode-read read-rows" data-root="../../" data-book="1-samuel" data-chapter="31">
+<header id="top">
+  <div class="top-side top-left">
+    <a class="site-name" href="../../genesis/1/">圣经原文辅读</a>
+    <a href="../../about/">关于</a>
+    <a href="../../changelog/">更新记录</a>
+  </div>
+  <div class="top-center">
+    <div id="refPicker" class="ref-picker">
+      <a id="refPrev" href="../30/" aria-label="上一章" title="上一章 · 撒母耳记上 30"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></a>
+      <a id="refBtn" href="../" title="选择书卷与章"><span id="refBook">撒母耳记上</span><span id="refChapter">31</span></a>
+      <button type="button" id="refNext" aria-label="下一章" disabled><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+      <div id="refPop" class="ref-pop" hidden></div>
+    </div>
+    <a class="state unreviewed" href="../../about/#review" data-review="unreviewed" title="AI 译稿，未经人工审校">未审校</a>
+    <div id="modeSwitch" class="seg" role="group" aria-label="界面模式" hidden>
+      <button type="button" data-mode="read" aria-pressed="true" title="只看原文与译文">对照阅读</button>
+      <button type="button" data-mode="diagram" aria-pressed="false" title="只看结构图">结构图</button>
+    </div>
+  </div>
+  <div class="top-side top-right">
+    <div id="layoutSwitch" class="seg" role="group" aria-label="对照排版" hidden>
+      <button type="button" data-layout="rows" aria-pressed="true" title="每节原文在上、译文在下">逐节</button>
+      <button type="button" data-layout="cols" aria-pressed="false" title="原文、译文左右两栏，各按段落排">左右</button>
+      <button type="button" data-layout="zh" aria-pressed="false" title="只看译文">译文</button>
+    </div>
+    <button type="button" id="themeToggle" class="icon-btn" title="切换到黑夜模式" aria-pressed="false" hidden></button>
+    <div class="settings" id="settings" hidden>
+      <button type="button" id="settingsBtn" class="icon-btn" title="设置" aria-haspopup="true" aria-expanded="false"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button>
+      <div id="settingsPop" class="settings-pop" hidden>
+        <div class="set-sect">结构图</div>
+        <div id="settingsDiagram" class="set-group"></div>
+      </div>
+    </div>
+  </div>
+</header>
+<h1 class="sr-only">撒母耳记上 第 31 章</h1>
+<div id="reader" class="bs-diagram ot">
+  <main>
+    <section class="card" id="textCard"><div id="rows" class="rows">
+<div class="ptitle">扫罗死在基利波山</div>
+<div class="vrow" id="v1" data-bcv="9031001"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="9031001">1</span>וּפְלִשְׁתִּ֖ים נִלְחָמִ֣ים בְּיִשְׂרָאֵ֑ל וַיָּנֻ֜סוּ אַנְשֵׁ֤י יִשְׂרָאֵל֙ מִפְּנֵ֣י פְלִשְׁתִּ֔ים וַיִּפְּל֥וּ חֲלָלִ֖ים בְּהַ֥ר הַגִּלְבֹּֽעַ׃ </div><div class="vzh trans">非利士人正与以色列战斗，以色列人从非利士人面前逃了，他们倒在基利波山上，是被刺死的。</div></div>
+<div class="vrow" id="v2" data-bcv="9031002"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="9031002">2</span>וַיַּדְבְּק֣וּ פְלִשְׁתִּ֔ים אֶת־שָׁא֖וּל וְאֶת־בָּנָ֑יו וַיַּכּ֣וּ פְלִשְׁתִּ֗ים אֶת־יְהוֹנָתָ֧ן וְאֶת־אֲבִינָדָ֛ב וְאֶת־מַלְכִּי־שׁ֖וּעַ בְּנֵ֥י שָׁאֽוּל׃ </div><div class="vzh trans">非利士人紧追扫罗和他儿子们，非利士人击杀了扫罗的儿子约拿单、亚比拿达和麦基舒亚。</div></div>
+<div class="vrow" id="v3" data-bcv="9031003"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="9031003">3</span>וַתִּכְבַּ֤ד הַמִּלְחָמָה֙ אֶל־שָׁא֔וּל וַיִּמְצָאֻ֥הוּ הַמּוֹרִ֖ים אֲנָשִׁ֣ים בַּקָּ֑שֶׁת וַיָּ֥חֶל מְאֹ֖ד מֵהַמּוֹרִֽים׃ </div><div class="vzh trans">战斗向扫罗加重，带弓的射手找到了他，他因这些射手扭动得非常厉害。</div></div>
+<div class="vrow" id="v4" data-bcv="9031004"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="9031004">4</span>וַיֹּ֣אמֶר שָׁאוּל֩ לְנֹשֵׂ֨א כֵלָ֜יו שְׁלֹ֥ף חַרְבְּךָ֣׀ וְדָקְרֵ֣נִי בָ֗הּ פֶּן־יָ֠בוֹאוּ הָעֲרֵלִ֨ים הָאֵ֤לֶּה וּדְקָרֻ֙נִי֙ וְהִתְעַלְּלוּ־בִ֔י וְלֹ֤א אָבָה֙ נֹשֵׂ֣א כֵלָ֔יו כִּ֥י יָרֵ֖א מְאֹ֑ד וַיִּקַּ֤ח שָׁאוּל֙ אֶת־הַחֶ֔רֶב וַיִּפֹּ֖ל עָלֶֽיהָ׃ </div><div class="vzh trans">扫罗对携带他器具的人说：“拔出你的刀剑，用她刺透我吧，免得这些未受割礼的人来，刺透我，严厉对待我。”携带他器具的人却不愿意，因为他非常畏惧。扫罗就拿了那刀剑，倒在她上面。</div></div>
+<div class="vrow" id="v5" data-bcv="9031005"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="9031005">5</span>וַיַּ֥רְא נֹשֵֽׂא־כֵלָ֖יו כִּ֣י מֵ֣ת שָׁא֑וּל וַיִּפֹּ֥ל גַּם־ה֛וּא עַל־חַרְבּ֖וֹ וַיָּ֥מָת עִמּֽוֹ׃ </div><div class="vzh trans">携带他器具的人看见扫罗死了，他也倒在他的刀剑上，和他一同死了。</div></div>
+<div class="vrow" id="v6" data-bcv="9031006"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="9031006">6</span>וַיָּ֣מָת שָׁא֡וּל וּשְׁלֹ֣שֶׁת בָּנָיו֩ וְנֹשֵׂ֨א כֵלָ֜יו גַּ֧ם כָּל־אֲנָשָׁ֛יו בַּיּ֥וֹם הַה֖וּא יַחְדָּֽו׃ </div><div class="vzh trans">就这样，扫罗和他三个儿子、携带他器具的人，还有他所有的人，在那一天一同死了。</div></div>
+<div class="vrow" id="v7" data-bcv="9031007"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="9031007">7</span>וַיִּרְא֣וּ אַנְשֵֽׁי־יִ֠שְׂרָאֵל אֲשֶׁר־בְּעֵ֨בֶר הָעֵ֜מֶק וַאֲשֶׁ֣ר׀ בְּעֵ֣בֶר הַיַּרְדֵּ֗ן כִּֽי־נָ֙סוּ֙ אַנְשֵׁ֣י יִשְׂרָאֵ֔ל וְכִי־מֵ֖תוּ שָׁא֣וּל וּבָנָ֑יו וַיַּעַזְב֤וּ אֶת־הֶֽעָרִים֙ וַיָּנֻ֔סוּ וַיָּבֹ֣אוּ פְלִשְׁתִּ֔ים וַיֵּֽשְׁב֖וּ בָּהֶֽן׃ <span class="pesamekh closed" title="封闭段（סתומה）：行内空开">ס</span> </div><div class="vzh trans">在谷地那一边的、在约旦河那一边的以色列人看见：以色列人逃了；扫罗和他儿子们死了。他们就撇下那些城，逃了。非利士人来了，住在那些城里。</div></div>
+<div class="vrow" id="v8" data-bcv="9031008"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="9031008">8</span>וַֽיְהִי֙ מִֽמָּחֳרָ֔ת וַיָּבֹ֣אוּ פְלִשְׁתִּ֔ים לְפַשֵּׁ֖ט אֶת־הַחֲלָלִ֑ים וֽ͏ַיִּמְצְא֤וּ אֶת־שָׁאוּל֙ וְאֶת־שְׁלֹ֣שֶׁת בָּנָ֔יו נֹפְלִ֖ים בְּהַ֥ר הַגִּלְבֹּֽעַ׃ </div><div class="vzh trans">到了次日，非利士人来剥掠被刺死的，就找到倒在基利波山上的扫罗和他三个儿子。</div></div>
+<div class="vrow" id="v9" data-bcv="9031009"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="9031009">9</span>וַֽיִּכְרְתוּ֙ אֶת־רֹאשׁ֔וֹ וַיַּפְשִׁ֖יטוּ אֶת־כֵּלָ֑יו וַיְשַׁלְּח֨וּ בְאֶֽרֶץ־פְּלִשְׁתִּ֜ים סָבִ֗יב לְבַשֵּׂ֛ר בֵּ֥ית עֲצַבֵּיהֶ֖ם וְאֶת־הָעָֽם׃ </div><div class="vzh trans">他们切断了他的头，剥下他的器具，又往非利士人的地四周送去，给他们偶像的殿和百姓报信。</div></div>
+<div class="vrow" id="v10" data-bcv="9031010"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="9031010">10</span>וַיָּשִׂ֙מוּ֙ אֶת־כֵּלָ֔יו בֵּ֖ית עַשְׁתָּר֑וֹת וְאֶת־גְּוִיָּתוֹ֙ תָּקְע֔וּ בְּחוֹמַ֖ת בֵּ֥ית שָֽׁן׃ </div><div class="vzh trans">他们把他的器具放在众亚斯她录的殿里，又把他的尸身钉在伯珊的城墙上。</div></div>
+<div class="vrow" id="v11" data-bcv="9031011"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="9031011">11</span>וַיִּשְׁמְע֣וּ אֵלָ֔יו יֹשְׁבֵ֖י יָבֵ֣ישׁ גִּלְעָ֑ד אֵ֛ת אֲשֶׁר־עָשׂ֥וּ פְלִשְׁתִּ֖ים לְשָׁאֽוּל׃ </div><div class="vzh trans">基列雅比的居民听见了关于他的<span class="added">事</span>，就是非利士人对扫罗所做的。</div></div>
+<div class="vrow" id="v12" data-bcv="9031012"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="9031012">12</span>וַיָּק֜וּמוּ כָּל־אִ֣ישׁ חַיִל֮ וַיֵּלְכ֣וּ כָל־הַלַּיְלָה֒ וַיִּקְח֞וּ אֶת־גְּוִיַּ֣ת שָׁא֗וּל וְאֵת֙ גְּוִיֹּ֣ת בָּנָ֔יו מֵחוֹמַ֖ת בֵּ֣ית שָׁ֑ן וַיָּבֹ֣אוּ יָבֵ֔שָׁה וַיִּשְׂרְפ֥וּ אֹתָ֖ם שָֽׁם׃ </div><div class="vzh trans">所有的勇士都起来，走了一整夜，从伯珊的城墙上取下扫罗的尸身和他儿子们的尸身，来到雅比，在那里焚烧了他们。</div></div>
+<div class="vrow" id="v13" data-bcv="9031013"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="9031013">13</span>וַיִּקְחוּ֙ אֶת־עַצְמֹ֣תֵיהֶ֔ם וַיִּקְבְּר֥וּ תַֽחַת־הָאֶ֖שֶׁל בְּיָבֵ֑שָׁה וַיָּצֻ֖מוּ שִׁבְעַ֥ת יָמִֽים׃ <span class="pesamekh" title="开放段（פתוחה）：另起一行">פ</span> </div><div class="vzh trans">他们取了他们的骨头，埋葬在雅比的那柽柳树下，禁食了七天。</div></div>
+    </div></section>
+  </main>
+</div>
+<div id="feedback" data-feedback="none" data-chapter="1-samuel/31" data-version="1" hidden></div>
+
+<footer class="foot">译文与结构分析 © 圣经原文辅读，<a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hans">CC BY 4.0</a> · <a href="../../about/">关于、数据来源与许可</a> · <a href="../../changelog/">更新记录</a></footer>
+<script src="data.js?v=91a7f19c" defer></script>
+<script src="../../assets/books.js?v=23d9fbca" defer></script>
+<script src="../../assets/site.js?v=838d3d51" defer></script>
+</body>
+</html>

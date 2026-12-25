@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>创世记 1 · 圣经原文辅读</title>
+<meta name="description" content="创世记第 1 章：原文与中文对照、句子结构图">
+<link rel="icon" href="data:,">
+<script>try { document.documentElement.dataset.theme = localStorage.getItem('bs-theme') || ''; } catch (e) {}</script>
+<link rel="stylesheet" href="../../assets/diagram.css?v=e1739eba">
+<link rel="stylesheet" href="../../assets/site.css?v=edf19943">
+</head>
+<body class="mode-read read-rows" data-root="../../" data-book="genesis" data-chapter="1">
+<header id="top">
+  <div class="top-side top-left">
+    <a class="site-name" href="../../genesis/1/">圣经原文辅读</a>
+    <a href="../../about/">关于</a>
+    <a href="../../changelog/">更新记录</a>
+  </div>
+  <div class="top-center">
+    <div id="refPicker" class="ref-picker">
+      <button type="button" id="refPrev" aria-label="上一章" disabled><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <a id="refBtn" href="../" title="选择书卷与章"><span id="refBook">创世记</span><span id="refChapter">1</span></a>
+      <a id="refNext" href="../2/" aria-label="下一章" title="下一章 · 创世记 2"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a>
+      <div id="refPop" class="ref-pop" hidden></div>
+    </div>
+    <a class="state unreviewed" href="../../about/#review" data-review="unreviewed" title="AI 译稿，未经人工审校">未审校</a>
+    <div id="modeSwitch" class="seg" role="group" aria-label="界面模式" hidden>
+      <button type="button" data-mode="read" aria-pressed="true" title="只看原文与译文">对照阅读</button>
+      <button type="button" data-mode="diagram" aria-pressed="false" title="只看结构图">结构图</button>
+    </div>
+  </div>
+  <div class="top-side top-right">
+    <div id="layoutSwitch" class="seg" role="group" aria-label="对照排版" hidden>
+      <button type="button" data-layout="rows" aria-pressed="true" title="每节原文在上、译文在下">逐节</button>
+      <button type="button" data-layout="cols" aria-pressed="false" title="原文、译文左右两栏，各按段落排">左右</button>
+      <button type="button" data-layout="zh" aria-pressed="false" title="只看译文">译文</button>
+    </div>
+    <button type="button" id="themeToggle" class="icon-btn" title="切换到黑夜模式" aria-pressed="false" hidden></button>
+    <div class="settings" id="settings" hidden>
+      <button type="button" id="settingsBtn" class="icon-btn" title="设置" aria-haspopup="true" aria-expanded="false"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button>
+      <div id="settingsPop" class="settings-pop" hidden>
+        <div class="set-sect">结构图</div>
+        <div id="settingsDiagram" class="set-group"></div>
+      </div>
+    </div>
+  </div>
+</header>
+<h1 class="sr-only">创世记 第 1 章</h1>
+<div id="reader" class="bs-diagram ot">
+  <main>
+    <section class="card" id="textCard"><div id="rows" class="rows">
+<div class="ptitle">神创造天和地</div>
+<div class="vrow" id="v1" data-bcv="1001001"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1001001">1</span>בְּרֵאשִׁ֖ית בָּרָ֣א אֱלֹהִ֑ים אֵ֥ת הַשָּׁמַ֖יִם וְאֵ֥ת הָאָֽרֶץ׃ </div><div class="vzh trans">起初，神创造了天和地。</div></div>
+<div class="vrow" id="v2" data-bcv="1001002"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1001002">2</span>וְהָאָ֗רֶץ הָיְתָ֥ה תֹ֙הוּ֙ וָבֹ֔הוּ וְחֹ֖שֶׁךְ עַל־פְּנֵ֣י תְה֑וֹם וְר֣וּחַ אֱלֹהִ֔ים מְרַחֶ֖פֶת עַל־פְּנֵ֥י הַמָּֽיִם׃ </div><div class="vzh trans">地是空虚混沌，黑暗在深渊面上，神的灵正在水面上盘旋。</div></div>
+<div class="vrow" id="v3" data-bcv="1001003"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1001003">3</span>וַיֹּ֥אמֶר אֱלֹהִ֖ים יְהִ֣י א֑וֹר וַֽיְהִי־אֽוֹר׃ </div><div class="vzh trans">神说：“有光吧！”就有了光。</div></div>
+<div class="vrow" id="v4" data-bcv="1001004"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1001004">4</span>וַיַּ֧רְא אֱלֹהִ֛ים אֶת־הָא֖וֹר כִּי־ט֑וֹב וַיַּבְדֵּ֣ל אֱלֹהִ֔ים בֵּ֥ין הָא֖וֹר וּבֵ֥ין הַחֹֽשֶׁךְ׃ </div><div class="vzh trans">神看见那光是好的。神把光与黑暗分开。</div></div>
+<div class="vrow" id="v5" data-bcv="1001005"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1001005">5</span>וַיִּקְרָ֨א אֱלֹהִ֤ים׀ לָאוֹר֙ י֔וֹם וְלַחֹ֖שֶׁךְ קָ֣רָא לָ֑יְלָה וַֽיְהִי־עֶ֥רֶב וַֽיְהִי־בֹ֖קֶר י֥וֹם אֶחָֽד׃ <span class="pesamekh" title="开放段（פתוחה）：另起一行">פ</span> </div><div class="vzh trans">神称那光为白天，而那黑暗，他称为黑夜。有晚上，有早晨，第一天。</div></div>
+<div class="vrow pstart" id="v6" data-bcv="1001006"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1001006">6</span>וַיֹּ֣אמֶר אֱלֹהִ֔ים יְהִ֥י רָקִ֖יעַ בְּת֣וֹךְ הַמָּ֑יִם וִיהִ֣י מַבְדִּ֔יל בֵּ֥ין מַ֖יִם לָמָֽיִם׃ </div><div class="vzh trans">神说：“水中间有穹苍吧，让<span class="added">他</span>将水与水分开！”</div></div>
+<div class="vrow" id="v7" data-bcv="1001007"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1001007">7</span>וַיַּ֣עַשׂ אֱלֹהִים֮ אֶת־הָרָקִיעַ֒ וַיַּבְדֵּ֗ל בֵּ֤ין הַמַּ֙יִם֙ אֲשֶׁר֙ מִתַּ֣חַת לָרָקִ֔יעַ וּבֵ֣ין הַמַּ֔יִם אֲשֶׁ֖ר מֵעַ֣ל לָרָקִ֑יעַ וֽ͏ַיְהִי־כֵֽן׃ </div><div class="vzh trans">神造了那穹苍，并将穹苍以下的水与穹苍以上的水分开。就这样成了。</div></div>
+<div class="vrow" id="v8" data-bcv="1001008"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1001008">8</span>וַיִּקְרָ֧א אֱלֹהִ֛ים לָֽרָקִ֖יעַ שָׁמָ֑יִם וַֽיְהִי־עֶ֥רֶב וַֽיְהִי־בֹ֖קֶר י֥וֹם שֵׁנִֽי׃ <span class="pesamekh" title="开放段（פתוחה）：另起一行">פ</span> </div><div class="vzh trans">神称那穹苍为天。有晚上，有早晨，第二天。</div></div>
+<div class="vrow pstart" id="v9" data-bcv="1001009"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1001009">9</span>וַיֹּ֣אמֶר אֱלֹהִ֗ים יִקָּו֨וּ הַמַּ֜יִם מִתַּ֤חַת הַשָּׁמַ֙יִם֙ אֶל־מָק֣וֹם אֶחָ֔ד וְתֵרָאֶ֖ה הַיַּבָּשָׁ֑ה וַֽיְהִי־כֵֽן׃ </div><div class="vzh trans">神说：“让天以下的水聚集到一个地方，让旱地露出来！”就这样成了。</div></div>
+<div class="vrow" id="v10" data-bcv="1001010"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1001010">10</span>וַיִּקְרָ֨א אֱלֹהִ֤ים׀ לַיַּבָּשָׁה֙ אֶ֔רֶץ וּלְמִקְוֵ֥ה הַמַּ֖יִם קָרָ֣א יַמִּ֑ים וַיַּ֥רְא אֱלֹהִ֖ים כִּי־טֽוֹב׃ </div><div class="vzh trans">神称那旱地为地，而水的汇集处，他称为诸海。神看见<span class="added">这</span>是好的。</div></div>
+<div class="vrow" id="v11" data-bcv="1001011"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1001011">11</span>וַיֹּ֣אמֶר אֱלֹהִ֗ים תַּֽדְשֵׁ֤א הָאָ֙רֶץ֙ דֶּ֗שֶׁא עֵ֚שֶׂב מַזְרִ֣יעַ זֶ֔רַע עֵ֣ץ פְּרִ֞י עֹ֤שֶׂה פְּרִי֙ לְמִינ֔וֹ אֲשֶׁ֥ר זַרְעוֹ־ב֖וֹ עַל־הָאָ֑רֶץ וַֽיְהִי־כֵֽן׃ </div><div class="vzh trans">神说：“让地在地上长出青草、生出种子的菜蔬，以及各按其类结果子、里面有种子的果树。”就这样成了。</div></div>
+<div class="vrow" id="v12" data-bcv="1001012"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1001012">12</span>וַתּוֹצֵ֨א הָאָ֜רֶץ דֶּ֠שֶׁא עֵ֣שֶׂב מַזְרִ֤יעַ זֶ֙רַע֙ לְמִינֵ֔הוּ וְעֵ֧ץ עֹֽשֶׂה־פְּרִ֛י אֲשֶׁ֥ר זַרְעוֹ־ב֖וֹ לְמִינֵ֑הוּ וַיַּ֥רְא אֱלֹהִ֖ים כִּי־טֽוֹב׃ </div><div class="vzh trans">于是地长出青草、各按其类生出种子的菜蔬，以及各按其类结果子的树，果子里面有种子。神看见<span class="added">这</span>是好的。</div></div>
+<div class="vrow" id="v13" data-bcv="1001013"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1001013">13</span>וֽ͏ַיְהִי־עֶ֥רֶב וֽ͏ַיְהִי־בֹ֖קֶר י֥וֹם שְׁלִישִֽׁי׃ <span class="pesamekh" title="开放段（פתוחה）：另起一行">פ</span> </div><div class="vzh trans">有晚上，有早晨，第三天。</div></div>
+<div class="vrow pstart" id="v14" data-bcv="1001014"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1001014">14</span>וַיֹּ֣אמֶר אֱלֹהִ֗ים יְהִ֤י מְאֹרֹת֙ בִּרְקִ֣יעַ הַשָּׁמַ֔יִם לְהַבְדִּ֕יל בֵּ֥ין הַיּ֖וֹם וּבֵ֣ין הַלָּ֑יְלָה וְהָי֤וּ לְאֹתֹת֙ וּלְמ֣וֹעֲדִ֔ים וּלְיָמִ֖ים וְשָׁנִֽים׃ </div><div class="vzh trans">神说：“让天的穹苍中有光体，来分开白天和黑夜，他们就作记号、节令、日子和年岁，</div></div>
+<div class="vrow" id="v15" data-bcv="1001015"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1001015">15</span>וְהָי֤וּ לִמְאוֹרֹת֙ בִּרְקִ֣יעַ הַשָּׁמַ֔יִם לְהָאִ֖יר עַל־הָאָ֑רֶץ וֽ͏ַיְהִי־כֵֽן׃ </div><div class="vzh trans">并在天的穹苍中作光体，来照亮地上。”就这样成了。</div></div>
+<div class="vrow" id="v16" data-bcv="1001016"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1001016">16</span>וַיַּ֣עַשׂ אֱלֹהִ֔ים אֶת־שְׁנֵ֥י הַמְּאֹרֹ֖ת הַגְּדֹלִ֑ים אֶת־הַמָּא֤וֹר הַגָּדֹל֙ לְמֶמְשֶׁ֣לֶת הַיּ֔וֹם וְאֶת־הַמָּא֤וֹר הַקָּטֹן֙ לְמֶמְשֶׁ֣לֶת הַלַּ֔יְלָה וְאֵ֖ת הַכּוֹכָבִֽים׃ </div><div class="vzh trans">于是神造了两个大光体：大的光体管白天，小的光体管黑夜，又<span class="added">造了</span>众星。</div></div>
+<div class="vrow" id="v17" data-bcv="1001017"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1001017">17</span>וַיִּתֵּ֥ן אֹתָ֛ם אֱלֹהִ֖ים בִּרְקִ֣יעַ הַשָּׁמָ֑יִם לְהָאִ֖יר עַל־הָאָֽרֶץ׃ </div><div class="vzh trans">神把他们安置在天的穹苍中，好照亮地上，</div></div>
+<div class="vrow" id="v18" data-bcv="1001018"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1001018">18</span>וְלִמְשֹׁל֙ בַּיּ֣וֹם וּבַלַּ֔יְלָה וּֽלֲהַבְדִּ֔יל בֵּ֥ין הָא֖וֹר וּבֵ֣ין הַחֹ֑שֶׁךְ וַיַּ֥רְא אֱלֹהִ֖ים כִּי־טֽוֹב׃ </div><div class="vzh trans">并管辖白天和黑夜，又把光和黑暗分开。神看见<span class="added">这</span>是好的。</div></div>
+<div class="vrow" id="v19" data-bcv="1001019"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1001019">19</span>וַֽיְהִי־עֶ֥רֶב וַֽיְהִי־בֹ֖קֶר י֥וֹם רְבִיעִֽי׃ <span class="pesamekh" title="开放段（פתוחה）：另起一行">פ</span> </div><div class="vzh trans">有晚上，有早晨，第四天。</div></div>
+<div class="vrow pstart" id="v20" data-bcv="1001020"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1001020">20</span>וַיֹּ֣אמֶר אֱלֹהִ֔ים יִשְׁרְצ֣וּ הַמַּ֔יִם שֶׁ֖רֶץ נֶ֣פֶשׁ חַיָּ֑ה וְעוֹף֙ יְעוֹפֵ֣ף עַל־הָאָ֔רֶץ עַל־פְּנֵ֖י רְקִ֥יעַ הַשָּׁמָֽיִם׃ </div><div class="vzh trans">神说：“让水滋生群聚的活生物，也让飞鸟在地上、在天空穹苍的表面飞翔。”</div></div>
+<div class="vrow" id="v21" data-bcv="1001021"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1001021">21</span>וַיִּבְרָ֣א אֱלֹהִ֔ים אֶת־הַתַּנִּינִ֖ם הַגְּדֹלִ֑ים וְאֵ֣ת כָּל־נֶ֣פֶשׁ הֽ͏ַחַיָּ֣ה׀ הָֽרֹמֶ֡שֶׂת אֲשֶׁר֩ שָׁרְצ֨וּ הַמַּ֜יִם לְמִֽינֵהֶ֗ם וְאֵ֨ת כָּל־ע֤וֹף כָּנָף֙ לְמִינֵ֔הוּ וַיַּ֥רְא אֱלֹהִ֖ים כִּי־טֽוֹב׃ </div><div class="vzh trans">神创造了大海怪、水所滋生并游动的所有活生物——各按其类，以及所有有翅膀的飞鸟——各按其类。神看见<span class="added">这</span>是好的。</div></div>
+<div class="vrow" id="v22" data-bcv="1001022"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1001022">22</span>וַיְבָ֧רֶךְ אֹתָ֛ם אֱלֹהִ֖ים לֵאמֹ֑ר פְּר֣וּ וּרְב֗וּ וּמִלְא֤וּ אֶת־הַמַּ֙יִם֙ בַּיַּמִּ֔ים וְהָע֖וֹף יִ֥רֶב בָּאָֽרֶץ׃ </div><div class="vzh trans">神祝福他们，说：“你们繁殖，增多，充满诸海中的水；也让飞鸟在地上增多。”</div></div>
+<div class="vrow" id="v23" data-bcv="1001023"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1001023">23</span>וַֽיְהִי־עֶ֥רֶב וַֽיְהִי־בֹ֖קֶר י֥וֹם חֲמִישִֽׁי׃ <span class="pesamekh" title="开放段（פתוחה）：另起一行">פ</span> </div><div class="vzh trans">有晚上，有早晨，第五天。</div></div>
+<div class="vrow pstart" id="v24" data-bcv="1001024"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1001024">24</span>וַיֹּ֣אמֶר אֱלֹהִ֗ים תּוֹצֵ֨א הָאָ֜רֶץ נֶ֤פֶשׁ חַיָּה֙ לְמִינָ֔הּ בְּהֵמָ֥ה וָרֶ֛מֶשׂ וְחַֽיְתוֹ־אֶ֖רֶץ לְמִינָ֑הּ וַֽיְהִי־כֵֽן׃ </div><div class="vzh trans">神说：“让地生出活生物，各按其类：牲畜、爬行动物和地上的野兽，各按其类。”就这样成了。</div></div>
+<div class="vrow" id="v25" data-bcv="1001025"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1001025">25</span>וַיַּ֣עַשׂ אֱלֹהִים֩ אֶת־חַיַּ֨ת הָאָ֜רֶץ לְמִינָ֗הּ וְאֶת־הַבְּהֵמָה֙ לְמִינָ֔הּ וְאֵ֛ת כָּל־רֶ֥מֶשׂ הָֽאֲדָמָ֖ה לְמִינֵ֑הוּ וַיַּ֥רְא אֱלֹהִ֖ים כִּי־טֽוֹב׃ </div><div class="vzh trans">神造了地上的野兽，各按其类；牲畜，各按其类；以及地面上所有的爬行动物，各按其类。神看见<span class="added">这</span>是好的。</div></div>
+<div class="vrow" id="v26" data-bcv="1001026"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1001026">26</span>וַיֹּ֣אמֶר אֱלֹהִ֔ים נַֽעֲשֶׂ֥ה אָדָ֛ם בְּצַלְמֵ֖נוּ כִּדְמוּתֵ֑נוּ וְיִרְדּוּ֩ בִדְגַ֨ת הַיָּ֜ם וּבְע֣וֹף הַשָּׁמַ֗יִם וּבַבְּהֵמָה֙ וּבְכָל־הָאָ֔רֶץ וּבְכָל־הָרֶ֖מֶשׂ הֽ͏ָרֹמֵ֥שׂ עַל־הָאָֽרֶץ׃ </div><div class="vzh trans">神说：“让我们造人，照着我们的形像，按着我们的样式，让他们管理海里的鱼、天上的飞鸟、牲畜、全地和所有的爬行动物，就是在地上爬行的。”</div></div>
+<div class="vrow" id="v27" data-bcv="1001027"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1001027">27</span>וַיִּבְרָ֨א אֱלֹהִ֤ים׀ אֶת־הֽ͏ָאָדָם֙ בְּצַלְמ֔וֹ בְּצֶ֥לֶם אֱלֹהִ֖ים בָּרָ֣א אֹת֑וֹ זָכָ֥ר וּנְקֵבָ֖ה בָּרָ֥א אֹתָֽם׃ </div><div class="vzh trans">神照着他的形像创造了人，照着神的形像创造了他；有男有女地创造了他们。</div></div>
+<div class="vrow" id="v28" data-bcv="1001028"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1001028">28</span>וַיְבָ֣רֶךְ אֹתָם֮ אֱלֹהִים֒ וַיֹּ֨אמֶר לָהֶ֜ם אֱלֹהִ֗ים פְּר֥וּ וּרְב֛וּ וּמִלְא֥וּ אֶת־הָאָ֖רֶץ וְכִבְשֻׁ֑הָ וּרְד֞וּ בִּדְגַ֤ת הַיָּם֙ וּבְע֣וֹף הַשָּׁמַ֔יִם וּבְכָל־חַיָּ֖ה הֽ͏ָרֹמֶ֥שֶׂת עַל־הָאָֽרֶץ׃ </div><div class="vzh trans">神祝福他们，神对他们说：“你们繁殖，增多，充满大地，并征服她；又管理海里的鱼、天上的飞鸟和所有在地上爬行的活物。”</div></div>
+<div class="vrow" id="v29" data-bcv="1001029"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1001029">29</span>וַיֹּ֣אמֶר אֱלֹהִ֗ים הִנֵּה֩ נָתַ֨תִּי לָכֶ֜ם אֶת־כָּל־עֵ֣שֶׂב׀ זֹרֵ֣עַ זֶ֗רַע אֲשֶׁר֙ עַל־פְּנֵ֣י כָל־הָאָ֔רֶץ וְאֶת־כָּל־הָעֵ֛ץ אֲשֶׁר־בּ֥וֹ פְרִי־עֵ֖ץ זֹרֵ֣עַ זָ֑רַע לָכֶ֥ם יִֽהְיֶ֖ה לְאָכְלָֽה׃ </div><div class="vzh trans">神说：“看哪，我将全地面上所有结种子的菜蔬，以及所有长着结种子果子的树，都给你们；这些要作你们的食物。</div></div>
+<div class="vrow" id="v30" data-bcv="1001030"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1001030">30</span>וּֽלְכָל־חַיַּ֣ת הָ֠אָרֶץ וּלְכָל־ע֨וֹף הַשָּׁמַ֜יִם וּלְכֹ֣ל׀ רוֹמֵ֣שׂ עַל־הָאָ֗רֶץ אֲשֶׁר־בּוֹ֙ נֶ֣פֶשׁ חַיָּ֔ה אֶת־כָּל־יֶ֥רֶק עֵ֖שֶׂב לְאָכְלָ֑ה וַֽיְהִי־כֵֽן׃ </div><div class="vzh trans">至于地上所有的野兽、天上所有的飞鸟，以及地上爬行的、里面有活生命的一切<span class="added">活物</span>，<span class="added">我给</span>一切青绿的菜蔬作为食物。”就这样成了。</div></div>
+<div class="vrow" id="v31" data-bcv="1001031"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1001031">31</span>וַיַּ֤רְא אֱלֹהִים֙ אֶת־כָּל־אֲשֶׁ֣ר עָשָׂ֔ה וְהִנֵּה־ט֖וֹב מְאֹ֑ד וֽ͏ַיְהִי־עֶ֥רֶב וֽ͏ַיְהִי־בֹ֖קֶר י֥וֹם הַשִּׁשִּֽׁי׃ <span class="pesamekh" title="开放段（פתוחה）：另起一行">פ</span> </div><div class="vzh trans">神看见他所造的一切，看哪，非常好。有晚上，有早晨，第六天。</div></div>
+    </div></section>
+  </main>
+</div>
+<div id="feedback" data-feedback="none" data-chapter="genesis/1" data-version="1" hidden></div>
+
+<footer class="foot">译文与结构分析 © 圣经原文辅读，<a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hans">CC BY 4.0</a> · <a href="../../about/">关于、数据来源与许可</a> · <a href="../../changelog/">更新记录</a></footer>
+<script src="data.js?v=40341c7f" defer></script>
+<script src="../../assets/books.js?v=23d9fbca" defer></script>
+<script src="../../assets/site.js?v=838d3d51" defer></script>
+</body>
+</html>

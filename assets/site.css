@@ -1,0 +1,856 @@
+/* ../../apps/studio/web/styles/shell.css */
+[hidden] {
+  display: none !important;
+}
+:root {
+  --bg: #f6f7f9;
+  --panel: #ffffff;
+  --line: #dde1e6;
+  --text: #1f2328;
+  --muted: #6b737c;
+  --accent: #2f6fde;
+  --accent-bg: #e8f0fd;
+  --ok: #2e7d4f;
+  --warn: #b26a00;
+  --err: #c0392b;
+  --ins: #e3f4e8;
+  --del: #fbe6e3;
+  --pick-bg: #fff3d6;
+  --pick-fg: #6b4a00;
+  --pick-line: #f0d58a;
+  --o-font:
+    "SBL BibLit",
+    "SBL Greek",
+    "SBL Hebrew",
+    "Times New Roman",
+    serif;
+  --mono-font:
+    "BS Greek",
+    "BS Hebrew",
+    ui-monospace,
+    Menlo,
+    monospace;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme=light]) {
+    --bg: #16181c;
+    --panel: #1e2126;
+    --line: #343a42;
+    --text: #e6e8eb;
+    --muted: #9aa1a9;
+    --accent: #6ea0f5;
+    --accent-bg: #263449;
+    --ins: #1f3a29;
+    --del: #43231f;
+    --pick-bg: #3d3216;
+    --pick-fg: #f3dca0;
+    --pick-line: #6b5524;
+    color-scheme: dark;
+  }
+}
+:root[data-theme=dark] {
+  --bg: #16181c;
+  --panel: #1e2126;
+  --line: #343a42;
+  --text: #e6e8eb;
+  --muted: #9aa1a9;
+  --accent: #6ea0f5;
+  --accent-bg: #263449;
+  --ins: #1f3a29;
+  --del: #43231f;
+  --pick-bg: #3d3216;
+  --pick-fg: #f3dca0;
+  --pick-line: #6b5524;
+  color-scheme: dark;
+}
+* {
+  box-sizing: border-box;
+}
+button:where(:not(.bs-diagram *)),
+input:where(:not(.bs-diagram *)),
+select:where(:not(.bs-diagram *)),
+textarea:where(:not(.bs-diagram *)) {
+  font: inherit;
+  color: inherit;
+}
+button:where(:not(.bs-diagram *)) {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 3px 10px;
+  cursor: pointer;
+}
+button:hover:where(:not(.bs-diagram *)) {
+  border-color: var(--accent);
+}
+button:disabled:where(:not(.bs-diagram *)) {
+  opacity: .5;
+  cursor: default;
+}
+button.primary:where(:not(.bs-diagram *)) {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+button.ghost:where(:not(.bs-diagram *)) {
+  border-color: transparent;
+  background: none;
+  font-weight: 600;
+}
+button.link:where(:not(.bs-diagram *)) {
+  border: none;
+  background: none;
+  padding: 0;
+  color: var(--accent);
+}
+.muted:where(:not(.bs-diagram *)) {
+  color: var(--muted);
+}
+#top {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: 10px;
+  padding: 6px 12px;
+  border-bottom: 1px solid var(--line);
+  background: var(--panel);
+}
+.top-center,
+.top-side {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.top-right {
+  justify-content: flex-end;
+}
+#top .icon-btn {
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  color: var(--muted);
+  transition: background .2s, color .2s;
+}
+#top .icon-btn:hover {
+  background: var(--accent-bg);
+  color: var(--text);
+  border-color: var(--line);
+}
+#top .icon-btn svg {
+  transition: transform .3s;
+}
+#top .icon-btn:not(#sideToggle):hover svg {
+  transform: rotate(-15deg);
+}
+
+/* ../../apps/studio/web/styles/ref-picker.css */
+.ref-picker {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  height: 32px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+.ref-picker:has(#refBtn[aria-expanded=true]) {
+  border-color: var(--accent);
+}
+.ref-picker > :is(button, a) {
+  background: none;
+  border: 0;
+  border-radius: 0;
+  color: var(--muted);
+}
+.ref-picker > :is(button, a):hover:not(:disabled) {
+  background: var(--accent-bg);
+  color: var(--text);
+}
+.ref-picker > button:disabled {
+  opacity: .4;
+}
+#refBtn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 12px;
+  color: var(--text);
+  border-inline: 1px solid var(--line);
+}
+#refBook {
+  font-size: 15px;
+  font-weight: 600;
+}
+#refChapter {
+  font-size: 15px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+#refChapter:empty {
+  display: none;
+}
+#refPrev,
+#refNext {
+  width: 30px;
+  padding: 0;
+  display: grid;
+  place-items: center;
+}
+#refPrev {
+  border-radius: 7px 0 0 7px;
+}
+#refNext {
+  border-radius: 0 7px 7px 0;
+}
+.ref-pop {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  z-index: 40;
+  width: 600px;
+  max-width: calc(100vw - 32px);
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  box-shadow: 0 18px 48px rgba(0, 0, 0, .18);
+  overflow: hidden;
+}
+.rpp-cols {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  height: 440px;
+}
+.rpp-books-pane {
+  overflow-y: auto;
+  border-right: 1px solid var(--line);
+}
+.rpp-section {
+  padding: 10px 8px 6px;
+}
+.rpp-section + .rpp-section {
+  border-top: 1px solid var(--line);
+}
+.rpp-sec-title {
+  padding: 0 8px 6px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: .12em;
+  color: var(--accent);
+}
+.rpp-books {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 3px;
+}
+.ref-pop .rpp-book {
+  position: relative;
+  min-height: 34px;
+  padding: 4px;
+  border: 0;
+  border-radius: 5px;
+  background: none;
+  font-size: 15px;
+}
+.ref-pop .rpp-book:hover {
+  background: var(--accent-bg);
+}
+.ref-pop .rpp-book.active {
+  background: var(--accent-bg);
+}
+.ref-pop .rpp-book.cur {
+  color: var(--accent);
+  font-weight: 600;
+}
+.rpp-book.has::after {
+  content: "";
+  position: absolute;
+  top: 4px;
+  right: 5px;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--ok);
+}
+.rpp-chapters {
+  padding: 14px 16px;
+  overflow-y: auto;
+}
+.rpp-ch-title {
+  margin-bottom: 10px;
+  font-size: 18px;
+  font-weight: 600;
+}
+.rpp-ch-grid {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  gap: 4px;
+}
+.rpp-ch-grid .rpp-ch {
+  position: relative;
+  aspect-ratio: 1;
+  padding: 0;
+  border-radius: 6px;
+  font-variant-numeric: tabular-nums;
+}
+.rpp-ch-grid .rpp-ch.todo {
+  color: var(--muted);
+}
+.rpp-ch-grid .rpp-ch.half {
+  border-color: var(--warn);
+  color: var(--warn);
+  background: color-mix(in srgb, var(--warn) 8%, transparent);
+}
+.rpp-ch-grid .rpp-ch.done {
+  border-color: color-mix(in srgb, var(--ok) 55%, transparent);
+  color: var(--ok);
+  background: color-mix(in srgb, var(--ok) 12%, transparent);
+}
+.rpp-ch-grid .rpp-ch.cur {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: #fff;
+}
+.rpp-badge {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  min-width: 14px;
+  padding: 0 3px;
+  border-radius: 7px;
+  background: var(--warn);
+  color: #fff;
+  font-size: 10px;
+  font-style: normal;
+  line-height: 14px;
+}
+.rpp-legend {
+  display: flex;
+  gap: 12px;
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px dashed var(--line);
+  font-size: 11px;
+  color: var(--muted);
+}
+.rpp-legend span {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.rpp-legend i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+}
+.rpp-legend i.done {
+  background: var(--ok);
+  border-color: var(--ok);
+}
+.rpp-legend i.half {
+  background: var(--warn);
+  border-color: var(--warn);
+}
+
+/* ../../apps/studio/web/styles/view-mode.css */
+.seg {
+  display: inline-flex;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  overflow: hidden;
+}
+.seg[hidden] {
+  display: none;
+}
+.seg button {
+  border: 0;
+  border-radius: 0;
+  padding: 3px 12px;
+  background: none;
+  color: var(--muted);
+}
+.seg button + button {
+  border-left: 1px solid var(--line);
+}
+.seg button[aria-pressed=true] {
+  background: var(--accent-bg);
+  color: var(--accent);
+  font-weight: 600;
+}
+#layoutSwitch button {
+  padding: 3px 9px;
+  font-size: 12px;
+}
+body.mode-read #diagramCard {
+  display: none;
+}
+#textCard > h2 {
+  display: none;
+}
+#diagramCard > h2 {
+  display: none;
+}
+body.mode-diagram #textCard {
+  display: none;
+}
+body.mode-read.read-rows #textCard {
+  max-width: 980px;
+  margin-inline: auto;
+}
+body.mode-read.read-rows #text,
+body.mode-read.read-rows #trans {
+  display: none;
+}
+body.mode-read.read-rows #rows {
+  display: block;
+}
+body.mode-read.read-cols #textCard {
+  position: relative;
+  display: grid;
+  grid-template-columns: var(--cols, minmax(0, 1fr) minmax(0, 1fr));
+  column-gap: 40px;
+}
+body.mode-read.read-cols #textCard.measuring {
+  align-items: start;
+}
+body.mode-read.read-cols #trans {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: 0;
+}
+.col-split {
+  display: none;
+}
+body.mode-read.read-cols .col-split {
+  display: block;
+  position: absolute;
+  width: 14px;
+  transform: translateX(-50%);
+  cursor: col-resize;
+  touch-action: none;
+}
+.col-split::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  border-left: 1px dashed var(--line);
+}
+.col-split:hover::before,
+.col-split.dragging::before {
+  border-left: 2px solid var(--accent);
+}
+#textCard .tok.bs-sel:not(.hl):not(.hlg) {
+  background: var(--accent-bg) !important;
+}
+#rows .vrow,
+body.mode-read.read-cols #trans .para {
+  cursor: pointer;
+}
+body.mode-read #textCard {
+  --o-size: 22px;
+  --zh-size: 20px;
+  --line-height: 36px;
+}
+body.mode-read .bs-diagram.ot #textCard {
+  --o-size: 26px;
+  --line-height: 42px;
+}
+body.mode-read #textCard .text-line {
+  font-size: var(--o-size);
+  line-height: var(--line-height);
+}
+body.mode-read #textCard .trans {
+  font-size: var(--zh-size);
+  line-height: var(--line-height);
+}
+body.mode-read #textCard .text-line,
+body.mode-read #textCard .trans {
+  text-align: justify;
+}
+body.mode-read #textCard .vn {
+  font-size: 12px;
+  line-height: 0;
+}
+body.mode-read #rows .vzh.trans {
+  margin-top: 4px;
+}
+
+/* ../../apps/studio/web/styles/settings.css */
+.settings {
+  position: relative;
+  display: flex;
+}
+#top .icon-btn[aria-expanded=true] {
+  background: var(--accent-bg);
+  color: var(--text);
+}
+.settings-pop {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  z-index: 40;
+  width: 260px;
+  max-height: calc(100vh - 80px);
+  overflow-y: auto;
+  padding: 12px 14px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, .18);
+  font-size: 13px;
+}
+.set-sect {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: .06em;
+  color: var(--muted);
+}
+.set-group {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.set-note {
+  margin: 2px 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+.set-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 4px 0;
+  cursor: pointer;
+}
+.settings-pop .set-switch {
+  position: relative;
+  flex-shrink: 0;
+  width: 32px;
+  height: 18px;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: var(--line);
+  transition: background .15s;
+}
+.settings-pop .set-switch[aria-pressed=true] {
+  background: var(--accent);
+}
+.settings-pop .set-switch:hover {
+  border: 0;
+}
+.set-switch i {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, .25);
+  transition: transform .15s;
+}
+.set-switch[aria-pressed=true] i {
+  transform: translateX(14px);
+}
+.set-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  margin-top: 6px;
+  padding-top: 10px;
+  border-top: 1px solid var(--line);
+}
+.set-actions:empty {
+  display: none;
+}
+.set-actions button {
+  font-size: 12px;
+  padding: 4px 6px;
+}
+.set-workdir {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+#workdirName {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--text);
+  font-weight: 600;
+}
+.set-workdir button {
+  flex-shrink: 0;
+  font-size: 12px;
+}
+.set-sep {
+  border: 0;
+  border-top: 1px solid var(--line);
+  margin: 6px 0 4px;
+  width: 100%;
+}
+
+/* assets/site.css */
+@font-face {
+  font-family: "SBL BibLit";
+  src:
+    local("SBL BibLit"),
+    local("SBLBibLit"),
+    url(../fonts/SBL_BLit.ttf) format("truetype");
+  font-display: swap;
+  unicode-range:
+    U+0300-036F,
+    U+0370-03FF,
+    U+1F00-1FFF,
+    U+2019,
+    U+0590-05FF,
+    U+FB1D-FB4F;
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font:
+    14px/1.5 -apple-system,
+    "PingFang SC",
+    "Hiragino Sans GB",
+    "Noto Sans SC",
+    "Microsoft YaHei",
+    system-ui,
+    sans-serif;
+}
+a:where(:not(.bs-diagram *)) {
+  color: var(--accent);
+  text-underline-offset: 3px;
+}
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+#top {
+  position: sticky;
+  top: 0;
+  z-index: 35;
+}
+.top-left {
+  gap: 14px;
+  min-width: 0;
+  white-space: nowrap;
+}
+.top-left a {
+  color: var(--muted);
+  font-size: 12px;
+  text-decoration: none;
+}
+.top-left a:hover {
+  color: var(--accent);
+}
+.top-left .site-name {
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 600;
+}
+.ref-picker a {
+  text-decoration: none;
+}
+.ref-picker > button:disabled {
+  cursor: default;
+}
+.settings-pop {
+  font-size: 13px;
+}
+:is(a, span).rpp-ch {
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  text-decoration: none;
+}
+.rpp-inline {
+  grid-template-columns: repeat(auto-fill, minmax(38px, 1fr));
+}
+.page {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 24px 16px 48px;
+  font-size: 15px;
+  line-height: 1.75;
+}
+.page h1 {
+  font-size: 24px;
+  line-height: 1.4;
+  margin: 0 0 12px;
+}
+.page h2 {
+  font-size: 18px;
+  margin: 28px 0 10px;
+}
+.page .muted {
+  font-size: 13px;
+}
+.unit {
+  margin: 0 0 14px;
+}
+.unit strong {
+  display: block;
+}
+.log {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+.log th,
+.log td {
+  text-align: left;
+  padding: 6px 12px 6px 0;
+  border-bottom: 1px solid var(--line);
+}
+.foot {
+  padding: 14px 16px 28px;
+  color: var(--muted);
+  font-size: 12px;
+  text-align: center;
+}
+.state {
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  padding: 1px 9px;
+  color: var(--muted);
+  font-size: 12px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.state:hover {
+  background: var(--accent-bg);
+}
+.state.reviewed {
+  color: var(--ok);
+}
+.state.unreviewed,
+.state.changed {
+  color: var(--warn);
+}
+#reader .vrow {
+  cursor: auto;
+}
+#reader #trans .para {
+  cursor: auto !important;
+}
+#reader #textCard .vn[data-bcv] {
+  cursor: pointer;
+}
+body.mode-read.read-zh #textCard {
+  max-width: 980px;
+  margin-inline: auto;
+}
+body.mode-read.read-zh #text {
+  display: none;
+}
+body.mode-read.read-zh #trans {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: 0;
+}
+@media (max-width: 899px) {
+  #layoutSwitch [data-layout=cols] {
+    display: none;
+  }
+}
+@media (max-width: 960px) {
+  #top {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 10px;
+  }
+  .top-left {
+    flex: 1;
+  }
+  .top-center {
+    order: 1;
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+@media (max-width: 640px) {
+  .ref-picker {
+    position: static;
+  }
+  .ref-pop {
+    left: 8px;
+    right: 8px;
+    width: auto;
+    max-width: none;
+    top: 100%;
+  }
+  .rpp-cols {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    height: min(70vh, 440px);
+  }
+  .rpp-books {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .rpp-chapters {
+    padding: 12px 10px;
+  }
+  .rpp-chapters .rpp-ch-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .rpp-chapters .rpp-legend {
+    flex-direction: column;
+    gap: 4px;
+  }
+  .top-left a:not(.site-name) {
+    display: none;
+  }
+  .top-center {
+    gap: 6px;
+  }
+  .state {
+    padding-inline: 7px;
+  }
+  .seg button {
+    padding-inline: 9px;
+  }
+  #refBtn {
+    padding: 0 9px;
+  }
+  body.mode-read #textCard {
+    --zh-size: 19px;
+    --line-height: 34px;
+  }
+  #reader main {
+    padding-inline: 6px;
+  }
+  #reader section.card {
+    padding: 12px;
+  }
+}
+@media print {
+  #top,
+  .foot {
+    display: none;
+  }
+}

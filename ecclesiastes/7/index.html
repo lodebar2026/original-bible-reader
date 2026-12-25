@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>传道书 7 · 圣经原文辅读</title>
+<meta name="description" content="传道书第 7 章：原文与中文对照、句子结构图">
+<link rel="icon" href="data:,">
+<script>try { document.documentElement.dataset.theme = localStorage.getItem('bs-theme') || ''; } catch (e) {}</script>
+<link rel="stylesheet" href="../../assets/diagram.css?v=e1739eba">
+<link rel="stylesheet" href="../../assets/site.css?v=edf19943">
+</head>
+<body class="mode-read read-rows" data-root="../../" data-book="ecclesiastes" data-chapter="7">
+<header id="top">
+  <div class="top-side top-left">
+    <a class="site-name" href="../../genesis/1/">圣经原文辅读</a>
+    <a href="../../about/">关于</a>
+    <a href="../../changelog/">更新记录</a>
+  </div>
+  <div class="top-center">
+    <div id="refPicker" class="ref-picker">
+      <a id="refPrev" href="../6/" aria-label="上一章" title="上一章 · 传道书 6"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></a>
+      <a id="refBtn" href="../" title="选择书卷与章"><span id="refBook">传道书</span><span id="refChapter">7</span></a>
+      <a id="refNext" href="../8/" aria-label="下一章" title="下一章 · 传道书 8"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a>
+      <div id="refPop" class="ref-pop" hidden></div>
+    </div>
+    <a class="state unreviewed" href="../../about/#review" data-review="unreviewed" title="AI 译稿，未经人工审校">未审校</a>
+    <div id="modeSwitch" class="seg" role="group" aria-label="界面模式" hidden>
+      <button type="button" data-mode="read" aria-pressed="true" title="只看原文与译文">对照阅读</button>
+      <button type="button" data-mode="diagram" aria-pressed="false" title="只看结构图">结构图</button>
+    </div>
+  </div>
+  <div class="top-side top-right">
+    <div id="layoutSwitch" class="seg" role="group" aria-label="对照排版" hidden>
+      <button type="button" data-layout="rows" aria-pressed="true" title="每节原文在上、译文在下">逐节</button>
+      <button type="button" data-layout="cols" aria-pressed="false" title="原文、译文左右两栏，各按段落排">左右</button>
+      <button type="button" data-layout="zh" aria-pressed="false" title="只看译文">译文</button>
+    </div>
+    <button type="button" id="themeToggle" class="icon-btn" title="切换到黑夜模式" aria-pressed="false" hidden></button>
+    <div class="settings" id="settings" hidden>
+      <button type="button" id="settingsBtn" class="icon-btn" title="设置" aria-haspopup="true" aria-expanded="false"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button>
+      <div id="settingsPop" class="settings-pop" hidden>
+        <div class="set-sect">结构图</div>
+        <div id="settingsDiagram" class="set-group"></div>
+      </div>
+    </div>
+  </div>
+</header>
+<h1 class="sr-only">传道书 第 7 章</h1>
+<div id="reader" class="bs-diagram ot">
+  <main>
+    <section class="card" id="textCard"><div id="rows" class="rows">
+<div class="ptitle">智慧虽好却离人很远</div>
+<div class="vrow" id="v1" data-bcv="21007001"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="21007001">1</span>ט֥וֹב שֵׁ֖ם מִשֶּׁ֣מֶן ט֑וֹב <br><span class="cl"></span>וְי֣וֹם הַמָּ֔וֶת מִיּ֖וֹם הִוָּלְדֽוֹ׃ </div><div class="vzh trans">名声比好膏油更好，<br><span class="cl"></span><span class="added">人</span>死亡的日子比他出生的日子<span class="added">更好</span>。</div></div>
+<div class="vrow" id="v2" data-bcv="21007002"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="21007002">2</span>ט֞וֹב לָלֶ֣כֶת אֶל־בֵּֽית־אֵ֗בֶל <br><span class="cl"></span>מִלֶּ֙כֶת֙ אֶל־בֵּ֣ית מִשְׁתֶּ֔ה <br><span class="cl"></span>בַּאֲשֶׁ֕ר ה֖וּא ס֣וֹף כָּל־הָאָדָ֑ם <br><span class="cl"></span>וְהַחַ֖י יִתֵּ֥ן אֶל־לִבּֽוֹ׃ </div><div class="vzh trans">去居丧的家，<br><span class="cl"></span>比去宴饮的家更好，<br><span class="cl"></span>因为这是所有人的末了，<br><span class="cl"></span>活人会把<span class="added">这</span><span class="added">事</span>放在心上。</div></div>
+<div class="vrow" id="v3" data-bcv="21007003"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="21007003">3</span>ט֥וֹב כַּ֖עַס מִשְּׂחֹ֑ק <br><span class="cl"></span>כִּֽי־בְרֹ֥עַ פָּנִ֖ים יִ֥יטַב לֵֽב׃ </div><div class="vzh trans">烦恼比嬉笑更好，<br><span class="cl"></span>因为脸上愁苦的时候，心却会畅快。</div></div>
+<div class="vrow" id="v4" data-bcv="21007004"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="21007004">4</span>לֵ֤ב חֲכָמִים֙ בְּבֵ֣ית אֵ֔בֶל <br><span class="cl"></span>וְלֵ֥ב כְּסִילִ֖ים בְּבֵ֥ית שִׂמְחָֽה׃ </div><div class="vzh trans">智慧人的心在居丧的家，<br><span class="cl"></span>愚昧人的心在喜乐的家。</div></div>
+<div class="vrow" id="v5" data-bcv="21007005"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="21007005">5</span>ט֕וֹב לִשְׁמֹ֖עַ גַּעֲרַ֣ת חָכָ֑ם <br><span class="cl"></span>מֵאִ֕ישׁ שֹׁמֵ֖עַ שִׁ֥יר כְּסִילִֽים׃ </div><div class="vzh trans">听智慧人的责备，<br><span class="cl"></span>好过有人听愚昧人的歌。</div></div>
+<div class="vrow" id="v6" data-bcv="21007006"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="21007006">6</span>כִּ֣י כְק֤וֹל הַסִּירִים֙ תַּ֣חַת הַסִּ֔יר <br><span class="cl"></span>כֵּ֖ן שְׂחֹ֣ק הַכְּסִ֑יל <br><span class="cl"></span>וְגַם־זֶ֖ה הָֽבֶל׃ </div><div class="vzh trans">因为就像锅底下荆棘的声音，<br><span class="cl"></span>愚昧人的嬉笑也是这样；<br><span class="cl"></span>这也是虚空。</div></div>
+<div class="vrow" id="v7" data-bcv="21007007"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="21007007">7</span>כִּ֥י הָעֹ֖שֶׁק יְהוֹלֵ֣ל חָכָ֑ם <br><span class="cl"></span>וִֽיאַבֵּ֥ד אֶת־לֵ֖ב מַתָּנָֽה׃ </div><div class="vzh trans">欺压的确使智慧人变得愚蠢，<br><span class="cl"></span>礼物会败坏<span class="added">人的</span>心。</div></div>
+<div class="vrow" id="v8" data-bcv="21007008"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="21007008">8</span>ט֛וֹב אַחֲרִ֥ית דָּבָ֖ר מֽ͏ֵרֵאשִׁית֑וֹ <br><span class="cl"></span>ט֥וֹב אֶֽרֶךְ־ר֖וּחַ מִגְּבַהּ־רֽוּחַ׃ </div><div class="vzh trans">事的结局比他的开端更好，<br><span class="cl"></span>灵里忍耐的比灵里高傲的更好。</div></div>
+<div class="vrow" id="v9" data-bcv="21007009"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="21007009">9</span>אַל־תְּבַהֵ֥ל בְּרֽוּחֲךָ֖ לִכְע֑וֹס <br><span class="cl"></span>כִּ֣י כַ֔עַס בְּחֵ֥יק כְּסִילִ֖ים יָנֽוּחַ׃ </div><div class="vzh trans">不要在你的灵里仓促烦恼，<br><span class="cl"></span>因为烦恼栖息在愚昧人的怀里。</div></div>
+<div class="vrow" id="v10" data-bcv="21007010"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="21007010">10</span>אַל־תֹּאמַר֙ מֶ֣ה הָיָ֔ה שֶׁ֤הַיָּמִים֙ הָרִ֣אשֹׁנִ֔ים הָי֥וּ טוֹבִ֖ים מֵאֵ֑לֶּה כִּ֛י לֹ֥א מֵחָכְמָ֖ה שָׁאַ֥לְתָּ עַל־זֶֽה׃ </div><div class="vzh trans">你不要说：“为什么是这样：先前的日子比这些<span class="added">日子</span>更好呢？”因为你问这事不是出于智慧。</div></div>
+<div class="vrow" id="v11" data-bcv="21007011"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="21007011">11</span>טוֹבָ֥ה חָכְמָ֖ה עִֽם־נַחֲלָ֑ה <br><span class="cl"></span>וְיֹתֵ֖ר לְרֹאֵ֥י הַשָּֽׁמֶשׁ׃ </div><div class="vzh trans">智慧和产业一样好，<br><span class="cl"></span>对看见太阳的人有益处。</div></div>
+<div class="vrow" id="v12" data-bcv="21007012"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="21007012">12</span>כִּ֛י בְּצֵ֥ל הַֽחָכְמָ֖ה בְּצֵ֣ל הַכָּ֑סֶף <br><span class="cl"></span>וְיִתְר֣וֹן דַּ֔עַת הַֽחָכְמָ֖ה תְּחַיֶּ֥ה בְעָלֶֽיהָ׃ </div><div class="vzh trans">因为在智慧的荫庇中，<span class="added">如同</span>在银子的荫庇中；<br><span class="cl"></span>而知识的益处是：智慧使拥有她的人存活。</div></div>
+<div class="vrow" id="v13" data-bcv="21007013"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="21007013">13</span>רְאֵ֖ה אֶת־מַעֲשֵׂ֣ה הָאֱלֹהִ֑ים כִּ֣י מִ֤י יוּכַל֙ לְתַקֵּ֔ן אֵ֖ת אֲשֶׁ֥ר עִוְּתֽוֹ׃ </div><div class="vzh trans">你看那位神的作为吧！因为他弄弯的，谁能弄直呢？</div></div>
+<div class="vrow" id="v14" data-bcv="21007014"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="21007014">14</span>בְּי֤וֹם טוֹבָה֙ הֱיֵ֣ה בְט֔וֹב <br><span class="cl"></span>וּבְי֥וֹם רָעָ֖ה רְאֵ֑ה גַּ֣ם אֶת־זֶ֤ה לְעֻמַּת־זֶה֙ עָשָׂ֣ה הָֽאֱלֹהִ֔ים עַל־דִּבְרַ֗ת שֶׁלֹּ֨א יִמְצָ֧א הָֽאָדָ֛ם אַחֲרָ֖יו מְאֽוּמָה׃ </div><div class="vzh trans">在福乐的日子，你处在美好中吧；<br><span class="cl"></span>在患难的日子，你看吧：</div></div>
+<div class="vrow" id="v15" data-bcv="21007015"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="21007015">15</span>אֶת־הַכֹּ֥ל רָאִ֖יתִי בִּימֵ֣י הֶבְלִ֑י יֵ֤שׁ צַדִּיק֙ אֹבֵ֣ד בְּצִדְק֔וֹ וְיֵ֣שׁ רָשָׁ֔ע מַאֲרִ֖יךְ בְּרָעָתֽוֹ׃ </div><div class="vzh trans">在我虚空的日子里，这一切我都看见了：有公义的人在他的公义中灭亡，也有邪恶的人在他的恶中延长<span class="added">年日</span>。</div></div>
+<div class="vrow" id="v16" data-bcv="21007016"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="21007016">16</span>אַל־תְּהִ֤י צַדִּיק֙ הַרְבֵּ֔ה וְאַל־תִּתְחַכַּ֖ם יוֹתֵ֑ר לָ֖מָּה תִּשּׁוֹמֵֽם׃ </div><div class="vzh trans">你不要作过于公义的人，也不要格外自显智慧；为什么要自取败亡呢？</div></div>
+<div class="vrow" id="v17" data-bcv="21007017"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="21007017">17</span>אַל־תִּרְשַׁ֥ע הַרְבֵּ֖ה וְאַל־תְּהִ֣י סָכָ֑ל לָ֥מָּה תָמ֖וּת בְּלֹ֥א עִתֶּֽךָ׃ </div><div class="vzh trans">你不要过于邪恶，也不要作愚拙人；为什么要在不是你的时候死去呢？</div></div>
+<div class="vrow" id="v18" data-bcv="21007018"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="21007018">18</span>ט֚וֹב אֲשֶׁ֣ר תֶּאֱחֹ֣ז בָּזֶ֔ה וְגַם־מִזֶּ֖ה אַל־תַּנַּ֣ח אֶת־יָדֶ֑ךָ כִּֽי־יְרֵ֥א אֱלֹהִ֖ים יֵצֵ֥א אֶת־כֻּלָּֽם׃ </div><div class="vzh trans">你抓住这个，也不要让你的手放开那个，这是好的；因为畏惧神的人必从这一切中走出来。</div></div>
+<div class="vrow" id="v19" data-bcv="21007019"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="21007019">19</span>הַֽחָכְמָ֖ה תָּעֹ֣ז לֶחָכָ֑ם מֵֽעֲשָׂרָה֙ שַׁלִּיטִ֔ים אֲשֶׁ֥ר הָי֖וּ בָּעִֽיר׃ </div><div class="vzh trans">智慧为智慧人显出力量，胜过城里的十个掌权者。</div></div>
+<div class="vrow" id="v20" data-bcv="21007020"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="21007020">20</span>כִּ֣י אָדָ֔ם אֵ֥ין צַדִּ֖יק בָּאָ֑רֶץ אֲשֶׁ֥ר יַעֲשֶׂה־טּ֖וֹב וְלֹ֥א יֶחֱטָֽא׃ </div><div class="vzh trans">因为地上没有公义的人做美好的<span class="added">事</span>而不犯罪。</div></div>
+<div class="vrow" id="v21" data-bcv="21007021"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="21007021">21</span>גַּ֤ם לְכָל־הַדְּבָרִים֙ אֲשֶׁ֣ר יְדַבֵּ֔רוּ אַל־תִּתֵּ֖ן לִבֶּ֑ךָ אֲשֶׁ֛ר לֹֽא־תִשְׁמַ֥ע אֶֽת־עַבְדְּךָ֖ מְקַלְלֶֽךָ׃ </div><div class="vzh trans">你也不要把<span class="added">人</span>所讲的一切话放在你心上，免得你听见你的仆人咒骂你。</div></div>
+<div class="vrow" id="v22" data-bcv="21007022"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="21007022">22</span>כִּ֛י גַּם־פְּעָמִ֥ים רַבּ֖וֹת יָדַ֣ע לִבֶּ֑ךָ אֲשֶׁ֥ר גַּם־אַתָּ֖ה<span class="kt o">את<span class="qb">写</span></span> קִלַּ֥לְתָּ אֲחֵרִֽים׃ </div><div class="vzh trans">因为你的心也知道你也曾多次咒骂别人。</div></div>
+<div class="vrow" id="v23" data-bcv="21007023"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="21007023">23</span>כָּל־זֹ֖ה נִסִּ֣יתִי בַֽחָכְמָ֑ה אָמַ֣רְתִּי אֶחְכָּ֔מָה וְהִ֖יא רְחוֹקָ֥ה מִמֶּֽנִּי׃ </div><div class="vzh trans">这一切我都用智慧试验过。我说：“我要有智慧。”智慧却离我遥远。</div></div>
+<div class="vrow" id="v24" data-bcv="21007024"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="21007024">24</span>רָח֖וֹק מַה־שֶּׁהָיָ֑ה וְעָמֹ֥ק׀ עָמֹ֖ק מִ֥י יִמְצָאֶֽנּוּ׃ </div><div class="vzh trans">已有的是遥远的，而且深而又深，谁能查出他呢？</div></div>
+<div class="vrow" id="v25" data-bcv="21007025"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="21007025">25</span>סַבּ֨וֹתִֽי אֲנִ֤י וְלִבִּי֙ לָדַ֣עַת וְלָת֔וּר וּבַקֵּ֥שׁ חָכְמָ֖ה וְחֶשְׁבּ֑וֹן וְלָדַ֙עַת֙ רֶ֣שַׁע כֶּ֔סֶל וְהַסִּכְל֖וּת הוֹלֵלֽוֹת׃ </div><div class="vzh trans">我和我的心转过来，要认识，要探察，要寻找智慧和结论，要认识到邪恶是愚蠢，愚昧是狂妄。</div></div>
+<div class="vrow" id="v26" data-bcv="21007026"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="21007026">26</span>וּמוֹצֶ֨א אֲנִ֜י מַ֣ר מִמָּ֗וֶת אֶת־הָֽאִשָּׁה֙ אֲשֶׁר־הִ֨יא מְצוֹדִ֧ים וַחֲרָמִ֛ים לִבָּ֖הּ אֲסוּרִ֣ים יָדֶ֑יהָ ט֞וֹב לִפְנֵ֤י הָאֱלֹהִים֙ יִמָּלֵ֣ט מִמֶּ֔נָּה וְחוֹטֵ֖א יִלָּ֥כֶד בָּֽהּ׃ </div><div class="vzh trans">我查出那女人比死亡更苦：她是陷阱，她的心是网罗，她的手是锁链。在那位神面前美好的人必从她那里逃脱，犯罪的人却必被她捕获。</div></div>
+<div class="vrow" id="v27" data-bcv="21007027"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="21007027">27</span>רְאֵה֙ זֶ֣ה מָצָ֔אתִי אָמְרָ֖ה קֹהֶ֑לֶת אַחַ֥ת לְאַחַ֖ת לִמְצֹ֥א חֶשְׁבּֽוֹן׃ </div><div class="vzh trans">“你看吧，这是我查出的，”传道者说，“一个加一个，要查出结论，</div></div>
+<div class="vrow" id="v28" data-bcv="21007028"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="21007028">28</span>אֲשֶׁ֛ר עוֹד־בִּקְשָׁ֥ה נַפְשִׁ֖י וְלֹ֣א מָצָ֑אתִי אָדָ֞ם אֶחָ֤ד מֵאֶ֙לֶף֙ מָצָ֔אתִי וְאִשָּׁ֥ה בְכָל־אֵ֖לֶּה לֹ֥א מָצָֽאתִי׃ </div><div class="vzh trans">就是我的灵魂仍在寻找、却没有找到的。一千个中，我找到一个人；但在这一切中，我没有找到女人。</div></div>
+<div class="vrow" id="v29" data-bcv="21007029"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="21007029">29</span>לְבַד֙ רְאֵה־זֶ֣ה מָצָ֔אתִי אֲשֶׁ֨ר עָשָׂ֧ה הָאֱלֹהִ֛ים אֶת־הָאָדָ֖ם יָשָׁ֑ר וְהֵ֥מָּה בִקְשׁ֖וּ חִשְּׁבֹנ֥וֹת רַּבִּֽים׃ </div><div class="vzh trans">唯独这一点，你看吧：我查出那位神造的人是正直的，他们却寻找许多计谋。”</div></div>
+    </div></section>
+  </main>
+</div>
+<div id="feedback" data-feedback="none" data-chapter="ecclesiastes/7" data-version="1" hidden></div>
+
+<footer class="foot">译文与结构分析 © 圣经原文辅读，<a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hans">CC BY 4.0</a> · <a href="../../about/">关于、数据来源与许可</a> · <a href="../../changelog/">更新记录</a></footer>
+<script src="data.js?v=4684771d" defer></script>
+<script src="../../assets/books.js?v=23d9fbca" defer></script>
+<script src="../../assets/site.js?v=838d3d51" defer></script>
+</body>
+</html>

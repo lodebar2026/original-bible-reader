@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>创世记 30 · 圣经原文辅读</title>
+<meta name="description" content="创世记第 30 章：原文与中文对照、句子结构图">
+<link rel="icon" href="data:,">
+<script>try { document.documentElement.dataset.theme = localStorage.getItem('bs-theme') || ''; } catch (e) {}</script>
+<link rel="stylesheet" href="../../assets/diagram.css?v=e1739eba">
+<link rel="stylesheet" href="../../assets/site.css?v=edf19943">
+</head>
+<body class="mode-read read-rows" data-root="../../" data-book="genesis" data-chapter="30">
+<header id="top">
+  <div class="top-side top-left">
+    <a class="site-name" href="../../genesis/1/">圣经原文辅读</a>
+    <a href="../../about/">关于</a>
+    <a href="../../changelog/">更新记录</a>
+  </div>
+  <div class="top-center">
+    <div id="refPicker" class="ref-picker">
+      <a id="refPrev" href="../29/" aria-label="上一章" title="上一章 · 创世记 29"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></a>
+      <a id="refBtn" href="../" title="选择书卷与章"><span id="refBook">创世记</span><span id="refChapter">30</span></a>
+      <a id="refNext" href="../37/" aria-label="下一章" title="下一章 · 创世记 37"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a>
+      <div id="refPop" class="ref-pop" hidden></div>
+    </div>
+    <a class="state unreviewed" href="../../about/#review" data-review="unreviewed" title="AI 译稿，未经人工审校">未审校</a>
+    <div id="modeSwitch" class="seg" role="group" aria-label="界面模式" hidden>
+      <button type="button" data-mode="read" aria-pressed="true" title="只看原文与译文">对照阅读</button>
+      <button type="button" data-mode="diagram" aria-pressed="false" title="只看结构图">结构图</button>
+    </div>
+  </div>
+  <div class="top-side top-right">
+    <div id="layoutSwitch" class="seg" role="group" aria-label="对照排版" hidden>
+      <button type="button" data-layout="rows" aria-pressed="true" title="每节原文在上、译文在下">逐节</button>
+      <button type="button" data-layout="cols" aria-pressed="false" title="原文、译文左右两栏，各按段落排">左右</button>
+      <button type="button" data-layout="zh" aria-pressed="false" title="只看译文">译文</button>
+    </div>
+    <button type="button" id="themeToggle" class="icon-btn" title="切换到黑夜模式" aria-pressed="false" hidden></button>
+    <div class="settings" id="settings" hidden>
+      <button type="button" id="settingsBtn" class="icon-btn" title="设置" aria-haspopup="true" aria-expanded="false"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button>
+      <div id="settingsPop" class="settings-pop" hidden>
+        <div class="set-sect">结构图</div>
+        <div id="settingsDiagram" class="set-group"></div>
+      </div>
+    </div>
+  </div>
+</header>
+<h1 class="sr-only">创世记 第 30 章</h1>
+<div id="reader" class="bs-diagram ot">
+  <main>
+    <section class="card" id="textCard"><div id="rows" class="rows">
+<div class="vrow" id="v1" data-bcv="1030001"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1030001">1</span>וַתֵּ֣רֶא רָחֵ֗ל כִּ֣י לֹ֤א יָֽלְדָה֙ לְיַעֲקֹ֔ב וַתְּקַנֵּ֥א רָחֵ֖ל בַּאֲחֹתָ֑הּ וַתֹּ֤אמֶר אֶֽל־יַעֲקֹב֙ הָֽבָה־לִּ֣י בָנִ֔ים וְאִם־אַ֖יִן מֵתָ֥ה אָנֹֽכִי׃ </div><div class="vzh trans">拉结看见她没有给雅各生育，拉结就嫉妒她姐姐，对雅各说：“给我儿女吧，若没有，我就要死了。”</div></div>
+<div class="vrow" id="v2" data-bcv="1030002"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1030002">2</span>וַיִּֽחַר־אַ֥ף יַעֲקֹ֖ב בְּרָחֵ֑ל וַיֹּ֗אמֶר הֲתַ֤חַת אֱלֹהִים֙ אָנֹ֔כִי אֲשֶׁר־מָנַ֥ע מִמֵּ֖ךְ פְּרִי־בָֽטֶן׃ </div><div class="vzh trans">雅各向拉结生气，说：“难道我能代替那扣留妳腹中果子的神吗？”</div></div>
+<div class="vrow" id="v3" data-bcv="1030003"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1030003">3</span>וַתֹּ֕אמֶר הִנֵּ֛ה אֲמָתִ֥י בִלְהָ֖ה בֹּ֣א אֵלֶ֑יהָ וְתֵלֵד֙ עַל־בִּרְכַּ֔י וְאִבָּנֶ֥ה גַם־אָנֹכִ֖י מִמֶּֽנָּה׃ </div><div class="vzh trans">她说：“看哪，我女仆辟拉<span class="added">在这里</span>，你与她同房吧，好让她生在我膝上，我也可以借着她被建立。”</div></div>
+<div class="vrow" id="v4" data-bcv="1030004"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1030004">4</span>וַתִּתֶּן־ל֛וֹ אֶת־בִּלְהָ֥ה שִׁפְחָתָ֖הּ לְאִשָּׁ֑ה וַיָּבֹ֥א אֵלֶ֖יהָ יַעֲקֹֽב׃ </div><div class="vzh trans">于是她把她婢女辟拉给他作妻子，雅各就与她同房。</div></div>
+<div class="vrow" id="v5" data-bcv="1030005"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1030005">5</span>וַתַּ֣הַר בִּלְהָ֔ה וַתֵּ֥לֶד לְיַעֲקֹ֖ב בֵּֽן׃ </div><div class="vzh trans">辟拉怀孕，给雅各生了儿子。</div></div>
+<div class="vrow" id="v6" data-bcv="1030006"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1030006">6</span>וַתֹּ֤אמֶר רָחֵל֙ דָּנַ֣נִּי אֱלֹהִ֔ים וְגַם֙ שָׁמַ֣ע בְּקֹלִ֔י וַיִּתֶּן־לִ֖י בֵּ֑ן עַל־כֵּ֛ן קָרְאָ֥ה שְׁמ֖וֹ דָּֽן׃ </div><div class="vzh trans">拉结说：“神为我伸了冤，也听见了我的声音，给了我儿子。”因此她称他的名为但。</div></div>
+<div class="vrow" id="v7" data-bcv="1030007"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1030007">7</span>וַתַּ֣הַר ע֔וֹד וַתֵּ֕לֶד בִּלְהָ֖ה שִׁפְחַ֣ת רָחֵ֑ל בֵּ֥ן שֵׁנִ֖י לְיַעֲקֹֽב׃ </div><div class="vzh trans">拉结的婢女辟拉又怀孕，给雅各生了第二个儿子。</div></div>
+<div class="vrow" id="v8" data-bcv="1030008"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1030008">8</span>וַתֹּ֣אמֶר רָחֵ֗ל נַפְתּוּלֵ֨י אֱלֹהִ֧ים׀ נִפְתַּ֛לְתִּי עִם־אֲחֹתִ֖י גַּם־יָכֹ֑לְתִּי וַתִּקְרָ֥א שְׁמ֖וֹ נַפְתָּלִֽי׃ </div><div class="vzh trans">拉结说：“我以神的角力与我姐姐角力，并且得胜了。”于是她称他的名为拿弗他利。</div></div>
+<div class="vrow" id="v9" data-bcv="1030009"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1030009">9</span>וַתֵּ֣רֶא לֵאָ֔ה כִּ֥י עָמְדָ֖ה מִלֶּ֑דֶת וַתִּקַּח֙ אֶת־זִלְפָּ֣ה שִׁפְחָתָ֔הּ וַתִּתֵּ֥ן אֹתָ֛הּ לְיַעֲקֹ֖ב לְאִשָּֽׁה׃ </div><div class="vzh trans">利亚看见她停了生育，就带了她的婢女悉帕，把她给雅各作妻子。</div></div>
+<div class="vrow" id="v10" data-bcv="1030010"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1030010">10</span>וַתֵּ֗לֶד זִלְפָּ֛ה שִׁפְחַ֥ת לֵאָ֖ה לְיַעֲקֹ֥ב בֵּֽן׃ </div><div class="vzh trans">利亚的婢女悉帕给雅各生了儿子。</div></div>
+<div class="vrow" id="v11" data-bcv="1030011"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1030011">11</span>וַתֹּ֥אמֶר לֵאָ֖ה בָּ֣א גָ֑ד<span class="kt o">בגד<span class="qb">写</span></span> וַתִּקְרָ֥א אֶת־שְׁמ֖וֹ גָּֽד׃ </div><div class="vzh trans">利亚说：“幸运来了！”于是她称他的名为迦得。</div></div>
+<div class="vrow" id="v12" data-bcv="1030012"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1030012">12</span>וַתֵּ֗לֶד זִלְפָּה֙ שִׁפְחַ֣ת לֵאָ֔ה בֵּ֥ן שֵׁנִ֖י לְיַעֲקֹֽב׃ </div><div class="vzh trans">利亚的婢女悉帕给雅各生了第二个儿子。</div></div>
+<div class="vrow" id="v13" data-bcv="1030013"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1030013">13</span>וַתֹּ֣אמֶר לֵאָ֔ה בְּאָשְׁרִ֕י כִּ֥י אִשְּׁר֖וּנִי בָּנ֑וֹת וַתִּקְרָ֥א אֶת־שְׁמ֖וֹ אָשֵֽׁר׃ </div><div class="vzh trans">利亚说：“我有福了！因为女子们称我有福。”于是她称他的名为亚设。</div></div>
+<div class="vrow" id="v14" data-bcv="1030014"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1030014">14</span>וַיֵּ֨לֶךְ רְאוּבֵ֜ן בִּימֵ֣י קְצִיר־חִטִּ֗ים וַיִּמְצָ֤א דֽוּדָאִים֙ בַּשָּׂדֶ֔ה וַיָּבֵ֣א אֹתָ֔ם אֶל־לֵאָ֖ה אִמּ֑וֹ וַתֹּ֤אמֶר רָחֵל֙ אֶל־לֵאָ֔ה תְּנִי־נָ֣א לִ֔י מִדּוּדָאֵ֖י בְּנֵֽךְ׃ </div><div class="vzh trans">在收割麦子的日子，吕便去了，在田野里发现了风茄，就把他们带给他母亲利亚。拉结对利亚说：“把妳儿子的风茄给我一些吧。”</div></div>
+<div class="vrow" id="v15" data-bcv="1030015"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1030015">15</span>וַתֹּ֣אמֶר לָ֗הּ הַמְעַט֙ קַחְתֵּ֣ךְ אֶת־אִישִׁ֔י וְלָקַ֕חַת גַּ֥ם אֶת־דּוּדָאֵ֖י בְּנִ֑י וַתֹּ֣אמֶר רָחֵ֗ל לָכֵן֙ יִשְׁכַּ֤ב עִמָּךְ֙ הַלַּ֔יְלָה תַּ֖חַת דּוּדָאֵ֥י בְנֵֽךְ׃ </div><div class="vzh trans"><span class="added">利亚</span>对她说：“妳夺走我丈夫难道算小事，还要连我儿子的风茄也夺走吗？”拉结说：“那么今夜他与妳同睡，交换妳儿子的风茄。”</div></div>
+<div class="vrow" id="v16" data-bcv="1030016"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1030016">16</span>וַיָּבֹ֨א יַעֲקֹ֣ב מִן־הַשָּׂדֶה֮ בָּעֶרֶב֒ וַתֵּצֵ֨א לֵאָ֜ה לִקְרָאת֗וֹ וַתֹּ֙אמֶר֙ אֵלַ֣י תָּב֔וֹא כִּ֚י שָׂכֹ֣ר שְׂכַרְתִּ֔יךָ בְּדוּדָאֵ֖י בְּנִ֑י וַיִּשְׁכַּ֥ב עִמָּ֖הּ בַּלַּ֥יְלָה הֽוּא׃ </div><div class="vzh trans">晚上雅各从田野回来，利亚出来迎接他，说：“你要与我同房，因为我确实用我儿子的风茄雇了你。”那一夜他就与她同睡。</div></div>
+<div class="vrow" id="v17" data-bcv="1030017"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1030017">17</span>וַיִּשְׁמַ֥ע אֱלֹהִ֖ים אֶל־לֵאָ֑ה וַתַּ֛הַר וַתֵּ֥לֶד לְיַעֲקֹ֖ב בֵּ֥ן חֲמִישִֽׁי׃ </div><div class="vzh trans">神听见了利亚，她怀孕，给雅各生了第五个儿子。</div></div>
+<div class="vrow" id="v18" data-bcv="1030018"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1030018">18</span>וַתֹּ֣אמֶר לֵאָ֗ה נָתַ֤ן אֱלֹהִים֙ שְׂכָרִ֔י אֲשֶׁר־נָתַ֥תִּי שִׁפְחָתִ֖י לְאִישִׁ֑י וַתִּקְרָ֥א שְׁמ֖וֹ יִשָׂשכָֽר׃ </div><div class="vzh trans">利亚说：“神给了我工钱，因为我把我婢女给了我丈夫。”于是她称他的名为以萨迦。</div></div>
+<div class="vrow" id="v19" data-bcv="1030019"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1030019">19</span>וַתַּ֤הַר עוֹד֙ לֵאָ֔ה וַתֵּ֥לֶד בֵּן־שִׁשִּׁ֖י לְּיַעֲקֹֽב׃ </div><div class="vzh trans">利亚又怀孕，给雅各生了第六个儿子。</div></div>
+<div class="vrow" id="v20" data-bcv="1030020"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1030020">20</span>וַתֹּ֣אמֶר לֵאָ֗ה זְבָדַ֨נִי אֱלֹהִ֥ים׀ אֹתִי֮ זֵ֣בֶד טוֹב֒ הַפַּ֙עַם֙ יִזְבְּלֵ֣נִי אִישִׁ֔י כִּֽי־יָלַ֥דְתִּי ל֖וֹ שִׁשָּׁ֣ה בָנִ֑ים וַתִּקְרָ֥א אֶת־שְׁמ֖וֹ זְבֻלֽוּן׃ </div><div class="vzh trans">利亚说：“神赠给我美好的赠礼，这一次我丈夫要看重我，因为我给他生了六个儿子。”于是她称他的名为西布伦。</div></div>
+<div class="vrow" id="v21" data-bcv="1030021"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1030021">21</span>וְאַחַ֖ר יָ֣לְדָה בַּ֑ת וַתִּקְרָ֥א אֶת־שְׁמָ֖הּ דִּינָֽה׃ </div><div class="vzh trans">后来她生了女儿，称她的名为底拿。</div></div>
+<div class="vrow" id="v22" data-bcv="1030022"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1030022">22</span>וַיִּזְכֹּ֥ר אֱלֹהִ֖ים אֶת־רָחֵ֑ל וַיִּשְׁמַ֤ע אֵלֶ֙יהָ֙ אֱלֹהִ֔ים וַיִּפְתַּ֖ח אֶת־רַחְמָֽהּ׃ </div><div class="vzh trans">神记念拉结，神听见了她，开了她的子宫。</div></div>
+<div class="vrow" id="v23" data-bcv="1030023"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1030023">23</span>וַתַּ֖הַר וַתֵּ֣לֶד בֵּ֑ן וַתֹּ֕אמֶר אָסַ֥ף אֱלֹהִ֖ים אֶת־חֶרְפָּתִֽי׃ </div><div class="vzh trans">她怀孕，生了儿子，说：“神除去了我的耻辱。”</div></div>
+<div class="vrow" id="v24" data-bcv="1030024"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1030024">24</span>וַתִּקְרָ֧א אֶת־שְׁמ֛וֹ יוֹסֵ֖ף לֵאמֹ֑ר יֹסֵ֧ף יְהוָ֛ה לִ֖י בֵּ֥ן אַחֵֽר׃ </div><div class="vzh trans">于是她称他的名为约瑟，说：“愿耶和华给我增添另一个儿子。”</div></div>
+<div class="ptitle">雅各的羊群大大增多</div>
+<div class="vrow" id="v25" data-bcv="1030025"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1030025">25</span>וַיְהִ֕י כַּאֲשֶׁ֛ר יָלְדָ֥ה רָחֵ֖ל אֶת־יוֹסֵ֑ף וַיֹּ֤אמֶר יַעֲקֹב֙ אֶל־לָבָ֔ן שַׁלְּחֵ֙נִי֙ וְאֵ֣לְכָ֔ה אֶל־מְקוֹמִ֖י וּלְאַרְצִֽי׃ </div><div class="vzh trans">到了拉结生约瑟的时候，雅各就对拉班说：“打发我走吧，我好回我的地方、我的本地去。</div></div>
+<div class="vrow" id="v26" data-bcv="1030026"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1030026">26</span>תְּנָ֞ה אֶת־נָשַׁ֣י וְאֶת־יְלָדַ֗י אֲשֶׁ֨ר עָבַ֧דְתִּי אֹֽתְךָ֛ בָּהֵ֖ן וְאֵלֵ֑כָה כִּ֚י אַתָּ֣ה יָדַ֔עְתָּ אֶת־עֲבֹדָתִ֖י אֲשֶׁ֥ר עֲבַדְתִּֽיךָ׃ </div><div class="vzh trans">把我的妻子们和孩子们给我，就是我为她们服事你的，我好回去。因为你知道我的服事，就是我服事你的。”</div></div>
+<div class="vrow" id="v27" data-bcv="1030027"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1030027">27</span>וַיֹּ֤אמֶר אֵלָיו֙ לָבָ֔ן אִם־נָ֛א מָצָ֥אתִי חֵ֖ן בְּעֵינֶ֑יךָ נִחַ֕שְׁתִּי וַיְבָרֲכֵ֥נִי יְהוָ֖ה בִּגְלָלֶֽךָ׃ </div><div class="vzh trans">拉班对他说：“我若在你眼中蒙恩——我占卜得知，耶和华因你的缘故祝福了我。”</div></div>
+<div class="vrow" id="v28" data-bcv="1030028"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1030028">28</span>וַיֹּאמַ֑ר נָקְבָ֧ה שְׂכָרְךָ֛ עָלַ֖י וְאֶתֵּֽנָה׃ </div><div class="vzh trans">他又说：“你向我定下你的工钱吧，我就给。”</div></div>
+<div class="vrow" id="v29" data-bcv="1030029"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1030029">29</span>וַיֹּ֣אמֶר אֵלָ֔יו אַתָּ֣ה יָדַ֔עְתָּ אֵ֖ת אֲשֶׁ֣ר עֲבַדְתִּ֑יךָ וְאֵ֛ת אֲשֶׁר־הָיָ֥ה מִקְנְךָ֖ אִתִּֽי׃ </div><div class="vzh trans"><span class="added">雅各</span>对他说：“你知道我怎样服事了你，你的牲口在我这里是怎样的。</div></div>
+<div class="vrow" id="v30" data-bcv="1030030"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1030030">30</span>כִּ֡י מְעַט֩ אֲשֶׁר־הָיָ֨ה לְךָ֤ לְפָנַי֙ וַיִּפְרֹ֣ץ לָרֹ֔ב וַיְבָ֧רֶךְ יְהוָ֛ה אֹתְךָ֖ לְרַגְלִ֑י וְעַתָּ֗ה מָתַ֛י אֽ͏ֶעֱשֶׂ֥ה גַם־אָנֹכִ֖י לְבֵיתִֽי׃ </div><div class="vzh trans">因为在我<span class="added">来</span>以前，你所有的很少，却兴旺以至众多，耶和华随着我的脚步祝福了你。现在，我什么时候也为我的家做些什么呢？”</div></div>
+<div class="vrow" id="v31" data-bcv="1030031"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1030031">31</span>וַיֹּ֖אמֶר מָ֣ה אֶתֶּן־לָ֑ךְ וַיֹּ֤אמֶר יַעֲקֹב֙ לֹא־תִתֶּן־לִ֣י מְא֔וּמָה אִם־תּֽ͏ַעֲשֶׂה־לִּי֙ הַדָּבָ֣ר הַזֶּ֔ה אָשׁ֛וּבָה אֶרְעֶ֥ה צֹֽאנְךָ֖ אֶשְׁמֹֽר׃ </div><div class="vzh trans"><span class="added">拉班</span>说：“我要给你什么呢？”雅各说：“你什么也不要给我。只要你为我做这件事，我就再牧放你的羊群，看守<span class="added">羊群</span>。”</div></div>
+<div class="vrow" id="v32" data-bcv="1030032"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1030032">32</span>אֽ͏ֶעֱבֹ֨ר בְּכָל־צֹֽאנְךָ֜ הַיּ֗וֹם הָסֵ֨ר מִשָּׁ֜ם כָּל־שֶׂ֣ה׀ נָקֹ֣ד וְטָל֗וּא וְכָל־שֶׂה־חוּם֙ בַּכְּשָׂבִ֔ים וְטָל֥וּא וְנָקֹ֖ד בָּעִזִּ֑ים וְהָיָ֖ה שְׂכָרִֽי׃ </div><div class="vzh trans">我今天要走遍你所有的羊群，你从那里把凡有点的、有斑的羊，和绵羊中凡黑色的羊，以及山羊中有斑的、有点的，都挑出来，仍会有我的工钱。</div></div>
+<div class="vrow" id="v33" data-bcv="1030033"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1030033">33</span>וְעָֽנְתָה־בִּ֤י צִדְקָתִי֙ בְּי֣וֹם מָחָ֔ר כִּֽי־תָב֥וֹא עַל־שְׂכָרִ֖י לְפָנֶ֑יךָ כֹּ֣ל אֲשֶׁר־אֵינֶנּוּ֩ נָקֹ֨ד וְטָל֜וּא בָּֽעִזִּ֗ים וְחוּם֙ בַּכְּשָׂבִ֔ים גָּנ֥וּב ה֖וּא אִתִּֽי׃ </div><div class="vzh trans">将来有一天，我的公义就要作证告我：当你来当面查看我的工钱的时候，凡在山羊中不是有点的、有斑的，在绵羊中不是黑色的，那在我这里就算是偷来的。”</div></div>
+<div class="vrow" id="v34" data-bcv="1030034"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1030034">34</span>וַיֹּ֥אמֶר לָבָ֖ן הֵ֑ן ל֖וּ יְהִ֥י כִדְבָרֶֽךָ׃ </div><div class="vzh trans">拉班说：“好，愿照你的话成就。”</div></div>
+<div class="vrow" id="v35" data-bcv="1030035"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1030035">35</span>וַיָּ֣סַר בַּיּוֹם֩ הַה֨וּא אֶת־הַתְּיָשִׁ֜ים הָֽעֲקֻדִּ֣ים וְהַטְּלֻאִ֗ים וְאֵ֤ת כָּל־הֽ͏ָעִזִּים֙ הַנְּקֻדּ֣וֹת וְהַטְּלֻאֹ֔ת כֹּ֤ל אֲשֶׁר־לָבָן֙ בּ֔וֹ וְכָל־ח֖וּם בַּכְּשָׂבִ֑ים וַיִּתֵּ֖ן בְּיַד־בָּנָֽיו׃ </div><div class="vzh trans">在那一天，他把有条纹的、有斑的公山羊，和凡有点的、有斑的母山羊，就是凡身上有白色的，以及绵羊中凡黑色的，都挑出来，就交在他儿子们的手里。</div></div>
+<div class="vrow" id="v36" data-bcv="1030036"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1030036">36</span>וַיָּ֗שֶׂם דֶּ֚רֶךְ שְׁלֹ֣שֶׁת יָמִ֔ים בֵּינ֖וֹ וּבֵ֣ין יַעֲקֹ֑ב וְיַעֲקֹ֗ב רֹעֶ֛ה אֶת־צֹ֥אן לָבָ֖ן הַנּוֹתָרֹֽת׃ </div><div class="vzh trans">他又在他和雅各之间定下三天的路程，而雅各正牧放拉班剩下的羊群。</div></div>
+<div class="vrow" id="v37" data-bcv="1030037"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1030037">37</span>וַיִּֽקַּֽח־ל֣וֹ יַעֲקֹ֗ב מַקַּ֥ל לִבְנֶ֛ה לַ֖ח וְל֣וּז וְעֶרְמ֑וֹן וַיְפַצֵּ֤ל בָּהֵן֙ פְּצָל֣וֹת לְבָנ֔וֹת מַחְשֹׂף֙ הַלָּבָ֔ן אֲשֶׁ֖ר עַל־הַמַּקְלֽוֹת׃ </div><div class="vzh trans">雅各为自己取了白杨树、杏树和悬铃木的新鲜枝子，又在其上剥出白色的剥痕，露出枝子上的白木。</div></div>
+<div class="vrow" id="v38" data-bcv="1030038"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1030038">38</span>וַיַּצֵּ֗ג אֶת־הַמַּקְלוֹת֙ אֲשֶׁ֣ר פִּצֵּ֔ל בָּרֳהָטִ֖ים בְּשִֽׁקֲת֣וֹת הַמָּ֑יִם אֲשֶׁר֩ תָּבֹ֨אןָ הַצֹּ֤אן לִשְׁתּוֹת֙ לְנֹ֣כַח הַצֹּ֔אן וַיֵּחַ֖מְנָה בְּבֹאָ֥ן לִשְׁתּֽוֹת׃ </div><div class="vzh trans">他把剥过的枝子立在水沟里，就是羊群来喝水的饮水槽，正对着羊群。她们来喝水的时候，就交配。</div></div>
+<div class="vrow" id="v39" data-bcv="1030039"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1030039">39</span>וַיֶּחֱמ֥וּ הַצֹּ֖אן אֶל־הַמַּקְל֑וֹת וַתֵּלַ֣דְןָ הַצֹּ֔אן עֲקֻדִּ֥ים נְקֻדִּ֖ים וּטְלֻאִֽים׃ </div><div class="vzh trans">羊群对着枝子交配，羊群就生下有条纹的、有点的和有斑的<span class="added">羊羔</span>。</div></div>
+<div class="vrow" id="v40" data-bcv="1030040"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1030040">40</span>וְהַכְּשָׂבִים֮ הִפְרִ֣יד יַעֲקֹב֒ וַ֠יִּתֵּן פְּנֵ֨י הַצֹּ֧אן אֶל־עָקֹ֛ד וְכָל־ח֖וּם בְּצֹ֣אן לָבָ֑ן וַיָּֽשֶׁת־ל֤וֹ עֲדָרִים֙ לְבַדּ֔וֹ וְלֹ֥א שָׁתָ֖ם עַל־צֹ֥אן לָבָֽן׃ </div><div class="vzh trans">至于绵羊，雅各把他们分开，又使羊群的脸朝着拉班羊群中有条纹的和凡黑色的，他为自己单独设立畜群，却不把他们放在拉班的羊群中。</div></div>
+<div class="vrow" id="v41" data-bcv="1030041"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1030041">41</span>וְהָיָ֗ה בְּכָל־יַחֵם֮ הַצֹּ֣אן הַמְקֻשָּׁרוֹת֒ וְשָׂ֨ם יַעֲקֹ֧ב אֶת־הַמַּקְל֛וֹת לְעֵינֵ֥י הַצֹּ֖אן בָּרֳהָטִ֑ים לְיַחְמֵ֖נָּה בַּמַּקְלֽוֹת׃ </div><div class="vzh trans">每逢使羊群中健壮的交配的时候，雅各就把那些枝子放在羊群眼前的水沟里，使她们在枝子旁交配。</div></div>
+<div class="vrow" id="v42" data-bcv="1030042"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1030042">42</span>וּבְהַעֲטִ֥יף הַצֹּ֖אן לֹ֣א יָשִׂ֑ים וְהָיָ֤ה הָעֲטֻפִים֙ לְלָבָ֔ן וְהַקְּשֻׁרִ֖ים לְיַעֲקֹֽב׃ </div><div class="vzh trans">但羊群显得瘦弱的时候，他就不放。这样，瘦弱的就归了拉班，而肥壮的归了雅各。</div></div>
+<div class="vrow" id="v43" data-bcv="1030043"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1030043">43</span>וַיִּפְרֹ֥ץ הָאִ֖ישׁ מְאֹ֣ד מְאֹ֑ד וֽ͏ַיְהִי־לוֹ֙ צֹ֣אן רַבּ֔וֹת וּשְׁפָחוֹת֙ וַעֲבָדִ֔ים וּגְמַלִּ֖ים וַחֲמֹרִֽים׃ </div><div class="vzh trans">那人就非常非常兴旺，他有了许多羊群、婢女、仆人、骆驼和驴。</div></div>
+    </div></section>
+  </main>
+</div>
+<div id="feedback" data-feedback="none" data-chapter="genesis/30" data-version="1" hidden></div>
+
+<footer class="foot">译文与结构分析 © 圣经原文辅读，<a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hans">CC BY 4.0</a> · <a href="../../about/">关于、数据来源与许可</a> · <a href="../../changelog/">更新记录</a></footer>
+<script src="data.js?v=7388e8f6" defer></script>
+<script src="../../assets/books.js?v=23d9fbca" defer></script>
+<script src="../../assets/site.js?v=838d3d51" defer></script>
+</body>
+</html>

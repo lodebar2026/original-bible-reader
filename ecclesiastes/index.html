@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>传道书 · 圣经原文辅读</title>
+<meta name="description" content="圣经原文辅读">
+<link rel="icon" href="data:,">
+<script>try { document.documentElement.dataset.theme = localStorage.getItem('bs-theme') || ''; } catch (e) {}</script>
+<link rel="stylesheet" href="../assets/site.css?v=edf19943">
+</head>
+<body class="plain" data-root="../" data-book="ecclesiastes" data-chapter="">
+<header id="top">
+  <div class="top-side top-left">
+    <a class="site-name" href="../genesis/1/">圣经原文辅读</a>
+    <a href="../about/">关于</a>
+    <a href="../changelog/">更新记录</a>
+  </div>
+  <div class="top-center">
+    <div id="refPicker" class="ref-picker">
+      <button type="button" id="refPrev" aria-label="上一章" disabled><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <a id="refBtn" href="../ecclesiastes/" title="选择书卷与章"><span id="refBook">传道书</span><span id="refChapter"></span></a>
+      <button type="button" id="refNext" aria-label="下一章" disabled><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+      <div id="refPop" class="ref-pop" hidden></div>
+    </div>
+    
+    <div id="modeSwitch" class="seg" role="group" aria-label="界面模式" hidden>
+      <button type="button" data-mode="read" aria-pressed="true" title="只看原文与译文">对照阅读</button>
+      <button type="button" data-mode="diagram" aria-pressed="false" title="只看结构图">结构图</button>
+    </div>
+  </div>
+  <div class="top-side top-right">
+    <div id="layoutSwitch" class="seg" role="group" aria-label="对照排版" hidden>
+      <button type="button" data-layout="rows" aria-pressed="true" title="每节原文在上、译文在下">逐节</button>
+      <button type="button" data-layout="cols" aria-pressed="false" title="原文、译文左右两栏，各按段落排">左右</button>
+      <button type="button" data-layout="zh" aria-pressed="false" title="只看译文">译文</button>
+    </div>
+    <button type="button" id="themeToggle" class="icon-btn" title="切换到黑夜模式" aria-pressed="false" hidden></button>
+    <div class="settings" id="settings" hidden>
+      <button type="button" id="settingsBtn" class="icon-btn" title="设置" aria-haspopup="true" aria-expanded="false"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button>
+      <div id="settingsPop" class="settings-pop" hidden>
+        <div class="set-sect">结构图</div>
+        <div id="settingsDiagram" class="set-group"></div>
+      </div>
+    </div>
+  </div>
+</header>
+<main class="page">
+  <h1>传道书</h1>
+  <div class="rpp-ch-grid rpp-inline"><a class="rpp-ch half" href="1/" title="AI 译稿，未经人工审校">1</a><a class="rpp-ch half" href="2/" title="AI 译稿，未经人工审校">2</a><a class="rpp-ch half" href="3/" title="AI 译稿，未经人工审校">3</a><a class="rpp-ch half" href="4/" title="AI 译稿，未经人工审校">4</a><a class="rpp-ch half" href="5/" title="AI 译稿，未经人工审校">5</a><a class="rpp-ch half" href="6/" title="AI 译稿，未经人工审校">6</a><a class="rpp-ch half" href="7/" title="AI 译稿，未经人工审校">7</a><a class="rpp-ch half" href="8/" title="AI 译稿，未经人工审校">8</a><a class="rpp-ch half" href="9/" title="AI 译稿，未经人工审校">9</a><a class="rpp-ch half" href="10/" title="AI 译稿，未经人工审校">10</a><a class="rpp-ch half" href="11/" title="AI 译稿，未经人工审校">11</a><a class="rpp-ch half" href="12/" title="AI 译稿，未经人工审校">12</a></div>
+  <div class="rpp-legend"><span><i class="done"></i>已审校</span><span><i class="half"></i>未审校</span><span><i class="todo"></i>尚未公开</span></div>
+  <h2>单元</h2>
+  <div class="unit"><strong><a href="1/">提问：劳碌有什么益处</a></strong><span class="muted">以“虚空的虚空”开场，问人的劳碌有什么益处，并指出万事循环、没有新事，引出下面的察验。</span></div>
+  <div class="unit"><strong><a href="1/#v12">传道者亲身察验</a></strong><span class="muted">传道者以王的身份试过智慧、享乐和劳碌，都是虚空，最后首次说吃喝享福出于神的手。</span></div>
+  <div class="unit"><strong><a href="3/">万事的时候在神手中</a></strong><span class="muted">从自己的经历转到神所定的时候：人查不出神的作为，也和兽一样归于尘土，只能在自己所做的事上喜乐。</span></div>
+  <div class="unit"><strong><a href="4/">再看人间的劳碌和财富</a></strong><span class="muted">传道者转看众人的欺压、嫉妒、敬拜和钱财，看见劳碌不能使人满足，末了问有谁知道什么对人有益。</span></div>
+  <div class="unit"><strong><a href="7/">寻求智慧而查不透</a></strong><span class="muted">接着上文“什么对人有益”的问题，列出智慧的好处，又从恶人和义人的遭遇看到，智慧人也查不透。</span></div>
+  <div class="unit"><strong><a href="9/">面对人人相同的结局</a></strong><span class="muted">既然查不透，又人人都有一死，就劝人趁活着喜乐、尽力做事，并看到智慧虽好，却敌不过时机和愚昧。</span></div>
+  <div class="unit"><strong><a href="11/">趁着还有日子去行</a></strong><span class="muted">由不知道将来转为劝勉：照样撒种，趁年少喜乐并记念造他的主，直到尘土归地，以“虚空的虚空”收束。</span></div>
+  <div class="unit"><strong><a href="12/#v9">总结：敬畏神</a></strong><span class="muted">回顾传道者的教导，把全卷所说的归结为敬畏神、遵守他的诫命，因为神要审判一切的事。</span></div>
+  <h2>其他书卷</h2>
+  <p><a href="../genesis/">创世记</a>、<a href="../ruth/">路得记</a>、<a href="../1-samuel/">撒母耳记上</a>、<a href="../2-samuel/">撒母耳记下</a>、<a href="../nehemiah/">尼希米记</a>、<a href="../hosea/">何西阿书</a>、<a href="../jonah/">约拿书</a></p>
+</main>
+
+<footer class="foot">译文与结构分析 © 圣经原文辅读，<a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hans">CC BY 4.0</a> · <a href="../about/">关于、数据来源与许可</a> · <a href="../changelog/">更新记录</a></footer>
+<script src="../assets/books.js?v=23d9fbca" defer></script>
+<script src="../assets/site.js?v=838d3d51" defer></script>
+</body>
+</html>

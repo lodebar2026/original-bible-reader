@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>尼希米记 12 · 圣经原文辅读</title>
+<meta name="description" content="尼希米记第 12 章：原文与中文对照、句子结构图">
+<link rel="icon" href="data:,">
+<script>try { document.documentElement.dataset.theme = localStorage.getItem('bs-theme') || ''; } catch (e) {}</script>
+<link rel="stylesheet" href="../../assets/diagram.css?v=e1739eba">
+<link rel="stylesheet" href="../../assets/site.css?v=edf19943">
+</head>
+<body class="mode-read read-rows" data-root="../../" data-book="nehemiah" data-chapter="12">
+<header id="top">
+  <div class="top-side top-left">
+    <a class="site-name" href="../../genesis/1/">圣经原文辅读</a>
+    <a href="../../about/">关于</a>
+    <a href="../../changelog/">更新记录</a>
+  </div>
+  <div class="top-center">
+    <div id="refPicker" class="ref-picker">
+      <a id="refPrev" href="../11/" aria-label="上一章" title="上一章 · 尼希米记 11"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></a>
+      <a id="refBtn" href="../" title="选择书卷与章"><span id="refBook">尼希米记</span><span id="refChapter">12</span></a>
+      <a id="refNext" href="../13/" aria-label="下一章" title="下一章 · 尼希米记 13"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a>
+      <div id="refPop" class="ref-pop" hidden></div>
+    </div>
+    <a class="state unreviewed" href="../../about/#review" data-review="unreviewed" title="AI 译稿，未经人工审校">未审校</a>
+    <div id="modeSwitch" class="seg" role="group" aria-label="界面模式" hidden>
+      <button type="button" data-mode="read" aria-pressed="true" title="只看原文与译文">对照阅读</button>
+      <button type="button" data-mode="diagram" aria-pressed="false" title="只看结构图">结构图</button>
+    </div>
+  </div>
+  <div class="top-side top-right">
+    <div id="layoutSwitch" class="seg" role="group" aria-label="对照排版" hidden>
+      <button type="button" data-layout="rows" aria-pressed="true" title="每节原文在上、译文在下">逐节</button>
+      <button type="button" data-layout="cols" aria-pressed="false" title="原文、译文左右两栏，各按段落排">左右</button>
+      <button type="button" data-layout="zh" aria-pressed="false" title="只看译文">译文</button>
+    </div>
+    <button type="button" id="themeToggle" class="icon-btn" title="切换到黑夜模式" aria-pressed="false" hidden></button>
+    <div class="settings" id="settings" hidden>
+      <button type="button" id="settingsBtn" class="icon-btn" title="设置" aria-haspopup="true" aria-expanded="false"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button>
+      <div id="settingsPop" class="settings-pop" hidden>
+        <div class="set-sect">结构图</div>
+        <div id="settingsDiagram" class="set-group"></div>
+      </div>
+    </div>
+  </div>
+</header>
+<h1 class="sr-only">尼希米记 第 12 章</h1>
+<div id="reader" class="bs-diagram ot">
+  <main>
+    <section class="card" id="textCard"><div id="rows" class="rows">
+<div class="ptitle">历代祭司和利未人的名单</div>
+<div class="vrow" id="v1" data-bcv="16012001"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16012001">1</span>וְאֵ֙לֶּה֙ הַכֹּהֲנִ֣ים וְהַלְוִיִּ֔ם אֲשֶׁ֥ר עָל֛וּ עִם־זְרֻבָּבֶ֥ל בֶּן־שְׁאַלְתִּיאֵ֖ל וְיֵשׁ֑וּעַ שְׂרָיָ֥ה יִרְמְיָ֖ה עֶזְרָֽא׃ </div><div class="vzh trans">这些是祭司和利未人，就是与撒拉铁的儿子所罗巴伯和耶书亚一同上来的：西莱雅、耶利米、以斯拉，</div></div>
+<div class="vrow" id="v2" data-bcv="16012002"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16012002">2</span>אֲמַרְיָ֥ה מַלּ֖וּךְ חַטּֽוּשׁ׃ </div><div class="vzh trans">亚玛利雅、玛鹿、哈突，</div></div>
+<div class="vrow" id="v3" data-bcv="16012003"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16012003">3</span>שְׁכַנְיָ֥ה רְחֻ֖ם מְרֵמֹֽת׃ </div><div class="vzh trans">示迦尼、利宏、米利末，</div></div>
+<div class="vrow" id="v4" data-bcv="16012004"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16012004">4</span>עִדּ֥וֹא גִנְּת֖וֹי אֲבִיָּֽה׃ </div><div class="vzh trans">易多、近顿、亚比雅，</div></div>
+<div class="vrow" id="v5" data-bcv="16012005"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16012005">5</span>מִיָּמִ֥ין מַֽעַדְיָ֖ה בִּלְגָּֽה׃ </div><div class="vzh trans">米雅民、玛底雅、璧迦，</div></div>
+<div class="vrow" id="v6" data-bcv="16012006"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16012006">6</span>שְׁמַֽעְיָ֥ה וְיוֹיָרִ֖יב יְדַֽעְיָֽה׃ </div><div class="vzh trans">示玛雅、约雅立、耶大雅，</div></div>
+<div class="vrow" id="v7" data-bcv="16012007"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16012007">7</span>סַלּ֣וּ עָמ֔וֹק חִלְקִיָּ֖ה יְדַֽעְיָ֑ה אֵ֣לֶּה רָאשֵׁ֧י הַכֹּהֲנִ֛ים וַאֲחֵיהֶ֖ם בִּימֵ֥י יֵשֽׁוּעַ׃ <span class="pesamekh" title="开放段（פתוחה）：另起一行">פ</span> </div><div class="vzh trans">撒路、亚木、希勒家、耶大雅。这些是耶书亚时代祭司的首领和他们的弟兄。</div></div>
+<div class="vrow pstart" id="v8" data-bcv="16012008"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16012008">8</span>וְהַלְוִיִּ֗ם יֵשׁ֧וּעַ בִּנּ֛וּי קַדְמִיאֵ֥ל שֵׁרֵבְיָ֖ה יְהוּדָ֣ה מַתַּנְיָ֑ה עַֽל־הֻיְּד֖וֹת ה֥וּא וְאֶחָֽיו׃ </div><div class="vzh trans">至于利未人：耶书亚、宾内、甲篾、示利比、犹大、玛他尼，他和他的弟兄负责称谢的歌。</div></div>
+<div class="vrow" id="v9" data-bcv="16012009"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16012009">9</span>וּבַקְבֻּֽקְיָ֨ה וְעֻנִּ֧י<span class="kt o">וענו<span class="qb">写</span></span> אֲחֵיהֶ֛ם לְנֶגְדָּ֖ם לְמִשְׁמָרֽוֹת׃ </div><div class="vzh trans">他们的弟兄八布迦和乌尼按班次在他们对面。</div></div>
+<div class="vrow" id="v10" data-bcv="16012010"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16012010">10</span>וְיֵשׁ֖וּעַ הוֹלִ֣יד אֶת־יֽוֹיָקִ֑ים וְיֽוֹיָקִים֙ הוֹלִ֣יד אֶת־אֶלְיָשִׁ֔יב וְאֶלְיָשִׁ֖יב אֶת־יוֹיָדָֽע׃ </div><div class="vzh trans">耶书亚生了约雅金，约雅金生了以利亚实，以利亚实<span class="added">生了</span>耶何耶大，</div></div>
+<div class="vrow" id="v11" data-bcv="16012011"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16012011">11</span>וְיוֹיָדָע֙ הוֹלִ֣יד אֶת־יוֹנָתָ֔ן וְיוֹנָתָ֖ן הוֹלִ֥יד אֶת־יַדּֽוּעַ׃ </div><div class="vzh trans">耶何耶大生了约拿单，约拿单生了押杜亚。</div></div>
+<div class="vrow" id="v12" data-bcv="16012012"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16012012">12</span>וּבִימֵי֙ יֽוֹיָקִ֔ים הָי֥וּ כֹהֲנִ֖ים רָאשֵׁ֣י הָאָב֑וֹת לִשְׂרָיָ֣ה מְרָיָ֔ה לְיִרְמְיָ֖ה חֲנַנְיָֽה׃ </div><div class="vzh trans">在约雅金的时代，作父系族长的祭司有：属西莱雅的是米拉雅，属耶利米的是哈拿尼雅；</div></div>
+<div class="vrow" id="v13" data-bcv="16012013"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16012013">13</span>לְעֶזְרָ֣א מְשֻׁלָּ֔ם לַאֲמַרְיָ֖ה יְהוֹחָנָֽן׃ </div><div class="vzh trans">属以斯拉的是米书兰，属亚玛利雅的是约哈难；</div></div>
+<div class="vrow" id="v14" data-bcv="16012014"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16012014">14</span>לִמְלִ֙יכוּ֙<span class="kt o">למלוכי<span class="qb">写</span></span> יֽוֹנָתָ֔ן לִשְׁבַנְיָ֖ה יוֹסֵֽף׃ </div><div class="vzh trans">属米利古的是约拿单，属示巴尼的是约瑟；</div></div>
+<div class="vrow" id="v15" data-bcv="16012015"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16012015">15</span>לְחָרִ֣ם עַדְנָ֔א לִמְרָי֖וֹת חֶלְקָֽי׃ </div><div class="vzh trans">属哈琳的是押拿，属米拉约的是希勒恺；</div></div>
+<div class="vrow" id="v16" data-bcv="16012016"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16012016">16</span>לְעִדּ֥וֹא<span class="kt o">לעדיא<span class="qb">写</span></span> זְכַרְיָ֖ה לְגִנְּת֥וֹן מְשֻׁלָּֽם׃ </div><div class="vzh trans">属易多的是撒迦利亚，属近顿的是米书兰；</div></div>
+<div class="vrow" id="v17" data-bcv="16012017"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16012017">17</span>לַאֲבִיָּ֖ה זִכְרִ֑י לְמִ֨נְיָמִ֔ין לְמוֹעַדְיָ֖ה פִּלְטָֽי׃ </div><div class="vzh trans">属亚比雅的是细基利，属米拿民的，属摩亚底的是毗勒太；</div></div>
+<div class="vrow" id="v18" data-bcv="16012018"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16012018">18</span>לְבִלְגָּ֣ה שַׁמּ֔וּעַ לִֽשְׁמַעְיָ֖ה יְהוֹנָתָֽן׃ </div><div class="vzh trans">属璧迦的是沙母亚，属示玛雅的是约拿单；</div></div>
+<div class="vrow" id="v19" data-bcv="16012019"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16012019">19</span>וּלְיוֹיָרִ֣יב מַתְּנַ֔י לִֽידַֽעְיָ֖ה עֻזִּֽי׃ </div><div class="vzh trans">属约雅立的是玛特乃，属耶大雅的是乌西；</div></div>
+<div class="vrow" id="v20" data-bcv="16012020"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16012020">20</span>לְסַלַּ֥י קַלָּ֖י לְעָמ֥וֹק עֵֽבֶר׃ </div><div class="vzh trans">属撒来的是加莱，属亚木的是希伯；</div></div>
+<div class="vrow" id="v21" data-bcv="16012021"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16012021">21</span>לְחִלְקִיָּ֣ה חֲשַׁבְיָ֔ה לִֽידַֽעְיָ֖ה נְתַנְאֵֽל׃ </div><div class="vzh trans">属希勒家的是哈沙比雅，属耶大雅的是拿坦业。</div></div>
+<div class="vrow" id="v22" data-bcv="16012022"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16012022">22</span>הַלְוִיִּם֩ בִּימֵ֨י אֶלְיָשִׁ֜יב יוֹיָדָ֤ע וְיוֹחָנָן֙ וְיַדּ֔וּעַ כְּתוּבִ֖ים רָאשֵׁ֣י אָב֑וֹת וְהַכֹּ֣הֲנִ֔ים עַל־מַלְכ֖וּת דָּרְיָ֥וֶשׁ הַפָּֽרְסִֽי׃ <span class="pesamekh" title="开放段（פתוחה）：另起一行">פ</span> </div><div class="vzh trans">利未人在以利亚实、耶何耶大、约哈难和押杜亚的时代，被登记为父系族长，祭司也是在波斯人大流士在位期间。</div></div>
+<div class="vrow pstart" id="v23" data-bcv="16012023"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16012023">23</span>בְּנֵ֤י לֵוִי֙ רָאשֵׁ֣י הָֽאָב֔וֹת כְּתוּבִ֕ים עַל־סֵ֖פֶר דִּבְרֵ֣י הַיָּמִ֑ים וְעַד־יְמֵ֖י יֽוֹחָנָ֥ן בֶּן־אֶלְיָשִֽׁיב׃ </div><div class="vzh trans">利未的子孙、父系的族长被写在历代记事的书卷上，直到以利亚实的儿子约哈难的时代。</div></div>
+<div class="vrow" id="v24" data-bcv="16012024"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16012024">24</span>וְרָאשֵׁ֣י הַ֠לְוִיִּם חֲשַׁבְיָ֨ה שֵֽׁרֵבְיָ֜ה וְיֵשׁ֤וּעַ בֶּן־קַדְמִיאֵל֙ וַאֲחֵיהֶ֣ם לְנֶגְדָּ֔ם לְהַלֵּ֣ל לְהוֹד֔וֹת בְּמִצְוַ֖ת דָּוִ֣יד אִישׁ־הָאֱלֹהִ֑ים מִשְׁמָ֖ר לְעֻמַּ֥ת מִשְׁמָֽר׃ </div><div class="vzh trans">利未人的首领是哈沙比雅、示利比和甲篾的儿子耶书亚，他们的弟兄在他们对面，去赞美、去称谢，按神人大卫的命令，一班对着一班。</div></div>
+<div class="vrow" id="v25" data-bcv="16012025"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16012025">25</span>מַתַּנְיָ֧ה וּבַקְבֻּֽקְיָ֛ה עֹבַדְיָ֥ה מְשֻׁלָּ֖ם טַלְמ֣וֹן עַקּ֑וּב שֹׁמְרִ֤ים שֽׁוֹעֲרִים֙ מִשְׁמָ֔ר בַּאֲסֻפֵּ֖י הַשְּׁעָרִֽים׃ </div><div class="vzh trans">玛他尼、八布迦、俄巴底亚、米书兰、达们和亚谷是守门的，在城门的储藏室看守岗位。</div></div>
+<div class="vrow" id="v26" data-bcv="16012026"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16012026">26</span>אֵ֕לֶּה בִּימֵ֛י יוֹיָקִ֥ים בֶּן־יֵשׁ֖וּעַ בֶּן־יוֹצָדָ֑ק וּבִימֵי֙ נְחֶמְיָ֣ה הַפֶּחָ֔ה וְעֶזְרָ֥א הַכֹּהֵ֖ן הַסּוֹפֵֽר׃ <span class="pesamekh" title="开放段（פתוחה）：另起一行">פ</span> </div><div class="vzh trans">这些<span class="added">人</span>是在约撒达的孙子、耶书亚的儿子约雅金的时代，以及省长尼希米和祭司、文士以斯拉的时代。</div></div>
+<div class="ptitle">众人快乐地奉献城墙</div>
+<div class="vrow pstart" id="v27" data-bcv="16012027"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16012027">27</span>וּבַחֲנֻכַּ֞ת חוֹמַ֣ת יְרוּשָׁלִַ֗ם בִּקְשׁ֤וּ אֶת־הַלְוִיִּם֙ מִכָּל־מְק֣וֹמֹתָ֔ם לַהֲבִיאָ֖ם לִֽירוּשָׁלָ֑͏ִם לַעֲשֹׂ֨ת חֲנֻכָּ֤ה וְשִׂמְחָה֙ וּבְתוֹד֣וֹת וּבְשִׁ֔יר מְצִלְתַּ֖יִם נְבָלִ֥ים וּבְכִנֹּרֽוֹת׃ </div><div class="vzh trans">在耶路撒冷城墙奉献礼时，<span class="added">人</span>从他们所有的地方寻找利未人，要带他们到耶路撒冷，要举行奉献礼，又有快乐，并用感谢、歌唱、钹、瑟和琴。</div></div>
+<div class="vrow" id="v28" data-bcv="16012028"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16012028">28</span>וַיֵּאָ֣סְפ֔וּ בְּנֵ֖י הַמְשֹׁרְרִ֑ים וּמִן־הַכִּכָּר֙ סְבִיב֣וֹת יְרוּשָׁלִַ֔ם וּמִן־חַצְרֵ֖י נְטֹפָתִֽי׃ </div><div class="vzh trans">于是歌唱者的子孙齐集，从耶路撒冷四围的平原，并从尼陀法人的村庄，</div></div>
+<div class="vrow" id="v29" data-bcv="16012029"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16012029">29</span>וּמִבֵּית֙ הַגִּלְגָּ֔ל וּמִשְּׂד֥וֹת גֶּ֖בַע וְעַזְמָ֑וֶת כִּ֣י חֲצֵרִ֗ים בָּנ֤וּ לָהֶם֙ הַמְשֹׁ֣רֲרִ֔ים סְבִיב֖וֹת יְרוּשָׁלָֽ͏ִם׃ </div><div class="vzh trans">又从伯·吉甲，并从迦巴和押斯玛弗的田地，因为歌唱者在耶路撒冷四围为自己建造了村庄。</div></div>
+<div class="vrow" id="v30" data-bcv="16012030"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16012030">30</span>וַיִּֽטַּהֲר֔וּ הַכֹּהֲנִ֖ים וְהַלְוִיִּ֑ם וַֽיְטַהֲרוּ֙ אֶת־הָעָ֔ם וְאֶת־הַשְּׁעָרִ֖ים וְאֶֽת־הַחוֹמָֽה׃ </div><div class="vzh trans">祭司和利未人洁净了自己，又洁净民众、城门和城墙。</div></div>
+<div class="vrow" id="v31" data-bcv="16012031"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16012031">31</span>וָאַעֲלֶה֙ אֶת־שָׂרֵ֣י יְהוּדָ֔ה מֵעַ֖ל לַחוֹמָ֑ה וָאַעֲמִ֡ידָה שְׁתֵּ֣י תוֹדֹת֩ גְּדוֹלֹ֨ת וְתַהֲלֻכֹ֤ת לַיָּמִין֙ מֵעַ֣ל לַחוֹמָ֔ה לְשַׁ֖עַר הָאַשְׁפֹּֽת׃ </div><div class="vzh trans">我带犹大的官长上到城墙上，又派了两支大感谢队，列队在城墙上往右边，向着垃圾门。</div></div>
+<div class="vrow" id="v32" data-bcv="16012032"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16012032">32</span>וַיֵּ֤לֶךְ אַחֲרֵיהֶם֙ הוֹשַׁ֣עְיָ֔ה וַחֲצִ֖י שָׂרֵ֥י יְהוּדָֽה׃ </div><div class="vzh trans">何沙雅和一半犹大的官长走在他们后面，</div></div>
+<div class="vrow" id="v33" data-bcv="16012033"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16012033">33</span>וַעֲזַרְיָ֥ה עֶזְרָ֖א וּמְשֻׁלָּֽם׃ </div><div class="vzh trans">以及亚撒利雅、以斯拉、米书兰、</div></div>
+<div class="vrow" id="v34" data-bcv="16012034"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16012034">34</span>יְהוּדָה֙ וּבִנְיָמִ֔ן וּֽשְׁמַֽעְיָ֖ה וְיִרְמְיָֽה׃ <span class="pesamekh closed" title="封闭段（סתומה）：行内空开">ס</span> </div><div class="vzh trans">犹大、便雅悯、示玛雅和耶利米。</div></div>
+<div class="vrow" id="v35" data-bcv="16012035"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16012035">35</span>וּמִבְּנֵ֥י הַכֹּהֲנִ֖ים בַּחֲצֹצְר֑וֹת זְכַרְיָ֨ה בֶן־יֽוֹנָתָ֜ן בֶּן־שְׁמַֽעְיָ֗ה בֶּן־מַתַּנְיָה֙ בֶּן־מִ֣יכָיָ֔ה בֶּן־זַכּ֖וּר בֶּן־אָסָֽף׃ </div><div class="vzh trans">还有些祭司的子孙拿着号筒：撒迦利亚，约拿单的儿子、示玛雅的儿子、玛他尼的儿子、米该亚的儿子、撒刻的儿子、亚萨的儿子，</div></div>
+<div class="vrow" id="v36" data-bcv="16012036"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16012036">36</span>וְֽאֶחָ֡יו שְֽׁמַעְיָ֡ה וַעֲזַרְאֵ֡ל מִֽלֲלַ֡י גִּֽלֲלַ֡י מָעַ֞י נְתַנְאֵ֤ל וִֽיהוּדָה֙ חֲנָ֔נִי בִּכְלֵי־שִׁ֥יר דָּוִ֖יד אִ֣ישׁ הָאֱלֹהִ֑ים וְעֶזְרָ֥א הַסּוֹפֵ֖ר לִפְנֵיהֶֽם׃ </div><div class="vzh trans">和他的弟兄示玛雅、亚撒利、米拉莱、基拉莱、玛艾、拿坦业、犹大、哈拿尼，拿着神人大卫的乐器，文士以斯拉在他们前面。</div></div>
+<div class="vrow" id="v37" data-bcv="16012037"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16012037">37</span>וְעַל֩ שַׁ֨עַר הָעַ֜יִן וְנֶגְדָּ֗ם עָלוּ֙ עַֽל־מַעֲלוֹת֙ עִ֣יר דָּוִ֔יד בַּֽמַּעֲלֶ֖ה לַחוֹמָ֑ה מֵעַל֙ לְבֵ֣ית דָּוִ֔יד וְעַ֛ד שַׁ֥עַר הַמַּ֖יִם מִזְרָֽח׃ </div><div class="vzh trans">在泉门那里，在他们对面，他们走上大卫城的台阶，沿着城墙的斜坡，高过大卫宫，直到东边的水门。</div></div>
+<div class="vrow" id="v38" data-bcv="16012038"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16012038">38</span>וְהַתּוֹדָ֧ה הַשֵּׁנִ֛ית הַהוֹלֶ֥כֶת לְמ֖וֹאל וַאֲנִ֣י אַחֲרֶ֑יהָ וַחֲצִ֨י הָעָ֜ם מֵעַ֣ל לְהַחוֹמָ֗ה מֵעַל֙ לְמִגְדַּ֣ל הַתַּנּוּרִ֔ים וְעַ֖ד הַחוֹמָ֥ה הָרְחָבָֽה׃ </div><div class="vzh trans">第二支感谢队往反方向走，我在她后面，还有一半民众在城墙上，从炉楼上方直到宽墙，</div></div>
+<div class="vrow" id="v39" data-bcv="16012039"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16012039">39</span>וּמֵעַ֣ל לְשַֽׁעַר־אֶ֠פְרַיִם וְעַל־שַׁ֨עַר הַיְשָׁנָ֜ה וְעַל־שַׁ֣עַר הַדָּגִ֗ים וּמִגְדַּ֤ל חֲנַנְאֵל֙ וּמִגְדַּ֣ל הַמֵּאָ֔ה וְעַ֖ד שַׁ֣עַר הַצֹּ֑אן וְעָ֣מְד֔וּ בְּשַׁ֖עַר הַמַּטָּרָֽה׃ </div><div class="vzh trans">又经过以法莲门上方、耶沙拿门、鱼门、哈楠业楼和哈米亚楼，直到羊门，就在护卫门站住。</div></div>
+<div class="vrow" id="v40" data-bcv="16012040"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16012040">40</span>וַֽתַּעֲמֹ֛דְנָה שְׁתֵּ֥י הַתּוֹדֹ֖ת בְּבֵ֣ית הָאֱלֹהִ֑ים וַאֲנִ֕י וַחֲצִ֥י הַסְּגָנִ֖ים עִמִּֽי׃ </div><div class="vzh trans">于是两支感谢队站在神的殿里，还有我，以及与我在一起的一半官员，</div></div>
+<div class="vrow" id="v41" data-bcv="16012041"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16012041">41</span>וְהַכֹּהֲנִ֡ים אֶלְיָקִ֡ים מַעֲשֵׂיָ֡ה מִ֠נְיָמִין מִיכָיָ֧ה אֶלְיוֹעֵינַ֛י זְכַרְיָ֥ה חֲנַנְיָ֖ה בַּחֲצֹצְרֽוֹת׃ </div><div class="vzh trans">还有祭司以利亚金、玛西雅、米拿民、米该雅、以利约乃、撒迦利亚、哈拿尼雅拿着号筒，</div></div>
+<div class="vrow" id="v42" data-bcv="16012042"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16012042">42</span>וּמַעֲשֵׂיָ֨ה וּֽשְׁמַֽעְיָ֜ה וְאֶלְעָזָ֧ר וְעֻזִּ֛י וִֽיהוֹחָנָ֥ן וּמַלְכִּיָּ֖ה וְעֵילָ֣ם וָעָ֑זֶר וַיַּשְׁמִ֙יעוּ֙ הַמְשֹׁ֣רְרִ֔ים וְיִֽזְרַחְיָ֖ה הַפָּקִֽיד׃ </div><div class="vzh trans">以及玛西雅、示玛雅、以利亚撒、乌西、约哈难、玛基雅、以拦和以谢。歌唱者就高声唱，伊斯拉希雅作指挥。</div></div>
+<div class="vrow" id="v43" data-bcv="16012043"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16012043">43</span>וַיִּזְבְּח֣וּ בַיּוֹם־הַ֠הוּא זְבָחִ֨ים גְּדוֹלִ֜ים וַיִּשְׂמָ֗חוּ כִּ֤י הָאֱלֹהִים֙ שִׂמְּחָם֙ שִׂמְחָ֣ה גְדוֹלָ֔ה וְגַ֧ם הַנָּשִׁ֛ים וְהַיְלָדִ֖ים שָׂמֵ֑חוּ וַתִּשָּׁמַ֛ע שִׂמְחַ֥ת יְרוּשָׁלַ֖͏ִם מֵרָחֽוֹק׃ </div><div class="vzh trans">那日他们献了大祭，并且欢乐，因为那位神使他们大大快乐，连女人和孩童也欢乐，耶路撒冷快乐<span class="added">的声音</span>从远处被听见。</div></div>
+<div class="ptitle">以色列人供给祭司和利未人</div>
+<div class="vrow" id="v44" data-bcv="16012044"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16012044">44</span>וַיִּפָּקְד֣וּ בַיּוֹם֩ הַה֨וּא אֲנָשִׁ֜ים עַל־הַנְּשָׁכ֗וֹת לָא֨וֹצָר֥וֹת לַתְּרוּמוֹת֮ לָרֵאשִׁ֣ית וְלַמַּֽעַשְׂרוֹת֒ לִכְנ֨וֹס בָּהֶ֜ם לִשְׂדֵ֤י הֶעָרִים֙ מְנָא֣וֹת הַתּוֹרָ֔ה לַכֹּהֲנִ֖ים וְלַלְוִיִּ֑ם כִּ֚י שִׂמְחַ֣ת יְהוּדָ֔ה עַל־הַכֹּהֲנִ֥ים וְעַל־הַלְוִיִּ֖ם הָעֹמְדִֽים׃ </div><div class="vzh trans">那天有人被派定管理作库房的房间，<span class="added">存放</span>举祭、初熟之物和十分之一，要在其中从各城的田地收集律法<span class="added">规定</span>给祭司和利未人的份额，因为犹大的快乐在于祭司和供职的利未人。</div></div>
+<div class="vrow" id="v45" data-bcv="16012045"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16012045">45</span>וַֽיִּשְׁמְר֞וּ מִשְׁמֶ֤רֶת אֱלֹֽהֵיהֶם֙ וּמִשְׁמֶ֣רֶת הַֽטָּהֳרָ֔ה וְהַמְשֹׁרְרִ֖ים וְהַשֹּׁעֲרִ֑ים כְּמִצְוַ֥ת דָּוִ֖יד שְׁלֹמֹ֥ה בְנֽוֹ׃ </div><div class="vzh trans">他们遵守他们神的职责和洁净的职责，以及歌唱者和守门的，都是照着大卫和他儿子所罗门的命令。</div></div>
+<div class="vrow" id="v46" data-bcv="16012046"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16012046">46</span>כִּֽי־בִימֵ֥י דָוִ֛יד וְאָסָ֖ף מִקֶּ֑דֶם רָאשֵׁי֙<span class="kt o">ראש<span class="qb">写</span></span> הַמְשֹׁ֣רְרִ֔ים וְשִׁיר־תְּהִלָּ֥ה וְהֹד֖וֹת לֵֽאלֹהִֽים׃ </div><div class="vzh trans">因为从古时在大卫和亚萨的时代，<span class="added">就已经有</span>歌唱者的首领，以及向神赞美和称谢的诗歌。</div></div>
+<div class="vrow" id="v47" data-bcv="16012047"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16012047">47</span>וְכָל־יִשְׂרָאֵל֩ בִּימֵ֨י זְרֻבָּבֶ֜ל וּבִימֵ֣י נְחֶמְיָ֗ה נֹֽתְנִ֛ים מְנָי֛וֹת הַמְשֹׁרְרִ֥ים וְהַשֹּׁעֲרִ֖ים דְּבַר־י֣וֹם בְּיוֹמ֑וֹ וּמַקְדִּשִׁים֙ לַלְוִיִּ֔ם וְהַלְוִיִּ֔ם מַקְדִּשִׁ֖ים לִבְנֵ֥י אַהֲרֹֽן׃ <span class="pesamekh" title="开放段（פתוחה）：另起一行">פ</span> </div><div class="vzh trans">全体以色列在所罗巴伯的时代，并在尼希米的时代，都把每天当天所需的份额给歌唱者和守门的，又奉献给利未人，而利未人又奉献给亚伦的子孙。</div></div>
+    </div></section>
+  </main>
+</div>
+<div id="feedback" data-feedback="none" data-chapter="nehemiah/12" data-version="1" hidden></div>
+
+<footer class="foot">译文与结构分析 © 圣经原文辅读，<a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hans">CC BY 4.0</a> · <a href="../../about/">关于、数据来源与许可</a> · <a href="../../changelog/">更新记录</a></footer>
+<script src="data.js?v=6ddaddc9" defer></script>
+<script src="../../assets/books.js?v=23d9fbca" defer></script>
+<script src="../../assets/site.js?v=838d3d51" defer></script>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>尼希米记 4 · 圣经原文辅读</title>
+<meta name="description" content="尼希米记第 4 章：原文与中文对照、句子结构图">
+<link rel="icon" href="data:,">
+<script>try { document.documentElement.dataset.theme = localStorage.getItem('bs-theme') || ''; } catch (e) {}</script>
+<link rel="stylesheet" href="../../assets/diagram.css?v=e1739eba">
+<link rel="stylesheet" href="../../assets/site.css?v=edf19943">
+</head>
+<body class="mode-read read-rows" data-root="../../" data-book="nehemiah" data-chapter="4">
+<header id="top">
+  <div class="top-side top-left">
+    <a class="site-name" href="../../genesis/1/">圣经原文辅读</a>
+    <a href="../../about/">关于</a>
+    <a href="../../changelog/">更新记录</a>
+  </div>
+  <div class="top-center">
+    <div id="refPicker" class="ref-picker">
+      <a id="refPrev" href="../3/" aria-label="上一章" title="上一章 · 尼希米记 3"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></a>
+      <a id="refBtn" href="../" title="选择书卷与章"><span id="refBook">尼希米记</span><span id="refChapter">4</span></a>
+      <a id="refNext" href="../5/" aria-label="下一章" title="下一章 · 尼希米记 5"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a>
+      <div id="refPop" class="ref-pop" hidden></div>
+    </div>
+    <a class="state unreviewed" href="../../about/#review" data-review="unreviewed" title="AI 译稿，未经人工审校">未审校</a>
+    <div id="modeSwitch" class="seg" role="group" aria-label="界面模式" hidden>
+      <button type="button" data-mode="read" aria-pressed="true" title="只看原文与译文">对照阅读</button>
+      <button type="button" data-mode="diagram" aria-pressed="false" title="只看结构图">结构图</button>
+    </div>
+  </div>
+  <div class="top-side top-right">
+    <div id="layoutSwitch" class="seg" role="group" aria-label="对照排版" hidden>
+      <button type="button" data-layout="rows" aria-pressed="true" title="每节原文在上、译文在下">逐节</button>
+      <button type="button" data-layout="cols" aria-pressed="false" title="原文、译文左右两栏，各按段落排">左右</button>
+      <button type="button" data-layout="zh" aria-pressed="false" title="只看译文">译文</button>
+    </div>
+    <button type="button" id="themeToggle" class="icon-btn" title="切换到黑夜模式" aria-pressed="false" hidden></button>
+    <div class="settings" id="settings" hidden>
+      <button type="button" id="settingsBtn" class="icon-btn" title="设置" aria-haspopup="true" aria-expanded="false"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button>
+      <div id="settingsPop" class="settings-pop" hidden>
+        <div class="set-sect">结构图</div>
+        <div id="settingsDiagram" class="set-group"></div>
+      </div>
+    </div>
+  </div>
+</header>
+<h1 class="sr-only">尼希米记 第 4 章</h1>
+<div id="reader" class="bs-diagram ot">
+  <main>
+    <section class="card" id="textCard"><div id="rows" class="rows">
+<div class="ptitle">仇敌密谋攻打耶路撒冷</div>
+<div class="vrow" id="v1" data-bcv="16004001"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16004001">1</span>וַיְהִ֞י כַּאֲשֶׁ֧ר שָׁמַ֣ע סַנְבַלַּ֗ט כִּֽי־אֲנַ֤חְנוּ בוֹנִים֙ אֶת־הַ֣חוֹמָ֔ה וַיִּ֣חַר ל֔וֹ וַיִּכְעַ֖ס הַרְבֵּ֑ה וַיַּלְעֵ֖ג עַל־הַיְּהוּדִֽים׃ </div><div class="vzh trans">当参巴拉听见我们正在建造城墙，他就发怒，非常恼恨，并嗤笑犹大人。</div></div>
+<div class="vrow" id="v2" data-bcv="16004002"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16004002">2</span>וַיֹּ֣אמֶר׀ לִפְנֵ֣י אֶחָ֗יו וְחֵיל֙ שֹֽׁמְר֔וֹן וַיֹּ֕אמֶר מָ֛ה הַיְּהוּדִ֥ים הָאֲמֵלָלִ֖ים עֹשִׂ֑ים הֲיַעַזְב֨וּ לָהֶ֤ם הֲיִזְבָּ֙חוּ֙ הַיְכַלּ֣וּ בַיּ֔וֹם הַיְחַיּ֧וּ אֶת־הָאֲבָנִ֛ים מֵעֲרֵמ֥וֹת הֶעָפָ֖ר וְהֵ֥מָּה שְׂרוּפֽוֹת׃ </div><div class="vzh trans">他在他同僚和撒玛利亚军队面前说，说：“这些软弱的犹大人在做什么？他们要为自己修复吗？他们要献祭吗？他们要在一天之内完工吗？他们要使石头从尘土堆中活过来，况且他们是被烧毁的吗？”</div></div>
+<div class="vrow" id="v3" data-bcv="16004003"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16004003">3</span>וְטוֹבִיָּ֥ה הָעַמֹּנִ֖י אֶצְל֑וֹ וַיֹּ֗אמֶר גַּ֚ם אֲשֶׁר־הֵ֣ם בּוֹנִ֔ים אִם־יַעֲלֶ֣ה שׁוּעָ֔ל וּפָרַ֖ץ חוֹמַ֥ת אַבְנֵיהֶֽם׃ <span class="pesamekh" title="开放段（פתוחה）：另起一行">פ</span> </div><div class="vzh trans">那时亚扪人多比雅在他旁边，他说：“就连他们所建造的，如果有狐狸上去，就会拆毁他们的石头墙。”</div></div>
+<div class="vrow pstart" id="v4" data-bcv="16004004"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16004004">4</span>שְׁמַ֤ע אֱלֹהֵ֙ינוּ֙ כִּֽי־הָיִ֣ינוּ בוּזָ֔ה וְהָשֵׁ֥ב חֶרְפָּתָ֖ם אֶל־רֹאשָׁ֑ם וּתְנֵ֥ם לְבִזָּ֖ה בְּאֶ֥רֶץ שִׁבְיָֽה׃ </div><div class="vzh trans">“我们的神啊，听吧，因为我们成了被藐视的；使他们的毁谤归到他们头上，使他们在被掳之地成为掠物。</div></div>
+<div class="vrow" id="v5" data-bcv="16004005"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16004005">5</span>וְאַל־תְּכַס֙ עַל־עֲוֺנָ֔ם וְחַטָּאתָ֖ם מִלְּפָנֶ֣יךָ אַל־תִּמָּחֶ֑ה כִּ֥י הִכְעִ֖יסוּ לְנֶ֥גֶד הַבּוֹנִֽים׃ </div><div class="vzh trans">不要遮掩他们的罪孽，他们的罪也不要从你面前被涂抹，因为他们在建造的人面前惹<span class="added">你</span>发怒。”</div></div>
+<div class="vrow" id="v6" data-bcv="16004006"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16004006">6</span>וַנִּבְנֶה֙ אֶת־הַ֣חוֹמָ֔ה וַתִּקָּשֵׁ֥ר כָּל־הַחוֹמָ֖ה עַד־חֶצְיָ֑הּ וַיְהִ֧י לֵ֦ב לָעָ֖ם לַעֲשֽׂוֹת׃ <span class="pesamekh" title="开放段（פתוחה）：另起一行">פ</span> </div><div class="vzh trans">我们就建造城墙，整座城墙就连接起来，直到她的一半，民众也有心去做工。</div></div>
+<div class="vrow pstart" id="v7" data-bcv="16004007"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16004007">7</span>וַיְהִ֣י כַאֲשֶׁ֣ר שָׁמַ֣ע סַנְבַלַּ֡ט וְ֠טוֹבִיָּה וְהָעַרְבִ֨ים וְהָעַמֹּנִ֜ים וְהָאַשְׁדּוֹדִ֗ים כִּֽי־עָלְתָ֤ה אֲרוּכָה֙ לְחֹמ֣וֹת יְרוּשָׁלִַ֔ם כִּי־הֵחֵ֥לּוּ הַפְּרֻצִ֖ים לְהִסָּתֵ֑ם וַיִּ֥חַר לָהֶ֖ם מְאֹֽד׃ </div><div class="vzh trans">当参巴拉、多比雅、阿拉伯人、亚扪人和亚实突人听见耶路撒冷城墙的修补有了进展，那些缺口已经开始被堵塞，他们就非常发怒。</div></div>
+<div class="vrow" id="v8" data-bcv="16004008"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16004008">8</span>וַיִּקְשְׁר֤וּ כֻלָּם֙ יַחְדָּ֔ו לָב֖וֹא לְהִלָּחֵ֣ם בִּירוּשָׁלָ֑͏ִם וְלַעֲשׂ֥וֹת ל֖וֹ תּוֹעָֽה׃ </div><div class="vzh trans">他们全都一同密谋，要来攻打耶路撒冷，并在其中制造混乱。</div></div>
+<div class="vrow" id="v9" data-bcv="16004009"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16004009">9</span>וַנִּתְפַּלֵּ֖ל אֶל־אֱלֹהֵ֑ינוּ וַנַּעֲמִ֨יד מִשְׁמָ֧ר עֲלֵיהֶ֛ם יוֹמָ֥ם וָלַ֖יְלָה מִפְּנֵיהֶֽם׃ </div><div class="vzh trans">于是我们向我们的神祷告，并白天黑夜派守卫针对他们、防备他们。</div></div>
+<div class="vrow" id="v10" data-bcv="16004010"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16004010">10</span>וַיֹּ֣אמֶר יְהוּדָ֗ה כָּשַׁל֙ כֹּ֣חַ הַסַּבָּ֔ל וְהֶעָפָ֖ר הַרְבֵּ֑ה וַאֲנַ֙חְנוּ֙ לֹ֣א נוּכַ֔ל לִבְנ֖וֹת בַּחוֹמָֽה׃ </div><div class="vzh trans">犹大说：“扛抬的人力气衰弱了，而尘土还很多，我们不能建造城墙。”</div></div>
+<div class="vrow" id="v11" data-bcv="16004011"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16004011">11</span>וַיֹּאמְר֣וּ צָרֵ֗ינוּ לֹ֤א יֵדְעוּ֙ וְלֹ֣א יִרְא֔וּ עַ֛ד אֲשֶׁר־נָב֥וֹא אֶל־תּוֹכָ֖ם וַהֲרַגְנ֑וּם וְהִשְׁבַּ֖תְנוּ אֶת־הַמְּלָאכָֽה׃ </div><div class="vzh trans">我们的敌人也说：“他们不会知道，也不会看见，直到我们进入他们中间，杀了他们，使这工作停止。”</div></div>
+<div class="vrow" id="v12" data-bcv="16004012"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16004012">12</span>וַֽיְהִי֙ כַּאֲשֶׁר־בָּ֣אוּ הַיְּהוּדִ֔ים הַיֹּשְׁבִ֖ים אֶצְלָ֑ם וַיֹּ֤אמְרוּ לָ֙נוּ֙ עֶ֣שֶׂר פְּעָמִ֔ים מִכָּל־הַמְּקֹמ֖וֹת אֲשֶׁר־תָּשׁ֥וּבוּ עָלֵֽינוּ׃ </div><div class="vzh trans">当住在他们旁边的犹大人来的时候，他们对我们说了十次：“从你们回到我们这里的各处地方<span class="added">都</span><span class="added">会来攻击</span>。”</div></div>
+<div class="vrow" id="v13" data-bcv="16004013"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16004013">13</span>וָֽאַעֲמִ֞יד מִֽתַּחְתִּיּ֧וֹת לַמָּק֛וֹם מֵאַחֲרֵ֥י לַחוֹמָ֖ה בַּצְּחִיחִ֑ים<span class="kt o">בצחחיים<span class="qb">写</span></span> וָֽאַעֲמִ֤יד אֶת־הָעָם֙ לְמִשְׁפָּח֔וֹת עִם־חַרְבֹתֵיהֶ֛ם רָמְחֵיהֶ֖ם וְקַשְּׁתֹתֵיהֶֽם׃ </div><div class="vzh trans">于是我在城墙后边那地方的低洼处、在空处派驻<span class="added">人手</span>，我按着家族派驻民众，带着他们的刀、枪和弓。</div></div>
+<div class="vrow" id="v14" data-bcv="16004014"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16004014">14</span>וָאֵ֣רֶא וָאָק֗וּם וָאֹמַ֞ר אֶל־הַחֹרִ֤ים וְאֶל־הַסְּגָנִים֙ וְאֶל־יֶ֣תֶר הָעָ֔ם אַל־תִּֽירְא֖וּ מִפְּנֵיהֶ֑ם אֶת־אֲדֹנָ֞י הַגָּד֤וֹל וְהַנּוֹרָא֙ זְכֹ֔רוּ וְהִֽלָּחֲמ֗וּ עַל־אֲחֵיכֶם֙ בְּנֵיכֶ֣ם וּבְנֹתֵיכֶ֔ם נְשֵׁיכֶ֖ם וּבָתֵּיכֶֽם׃ <span class="pesamekh" title="开放段（פתוחה）：另起一行">פ</span> </div><div class="vzh trans">我察看就起来，对贵族、官员和其余的民众说：“不要在他们面前畏惧！记念那大而可畏的主，为你们的弟兄、你们的儿子、你们的女儿、你们的妻子和你们的家园争战。”</div></div>
+<div class="ptitle">民众带着兵器建造城墙</div>
+<div class="vrow pstart" id="v15" data-bcv="16004015"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16004015">15</span>וַיְהִ֞י כַּֽאֲשֶׁר־שָׁמְע֤וּ אוֹיְבֵ֙ינוּ֙ כִּי־נ֣וֹדַֽע לָ֔נוּ וַיָּ֥פֶר הָאֱלֹהִ֖ים אֶת־עֲצָתָ֑ם וַנָּ֤שָׁב<span class="kt o">ונשוב<span class="qb">写</span></span> כֻּלָּ֙נוּ֙ אֶל־הַ֣חוֹמָ֔ה אִ֖ישׁ אֶל־מְלַאכְתּֽוֹ׃ </div><div class="vzh trans">当我们的仇敌听见<span class="added">这事</span>已被我们知道，那位神又挫败了他们的计谋时，我们就都回到城墙，各<span class="added">人</span>回到他的工作。</div></div>
+<div class="vrow" id="v16" data-bcv="16004016"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16004016">16</span>וַיְהִ֣י׀ מִן־הַיּ֣וֹם הַה֗וּא חֲצִ֣י נְעָרַי֮ עֹשִׂ֣ים בַּמְּלָאכָה֒ וְחֶצְיָ֗ם מַחֲזִיקִים֙ וְהָרְמָחִ֣ים הַמָּגִנִּ֔ים וְהַקְּשָׁת֖וֹת וְהַשִּׁרְיֹנִ֑ים וְהַ֨שָּׂרִ֔ים אַחֲרֵ֖י כָּל־בֵּ֥ית יְהוּדָֽה׃ </div><div class="vzh trans">从那天起，我的一半侍从做工作，而他们的一半拿着枪、盾牌、弓和铠甲，官长在犹大全家后面。</div></div>
+<div class="vrow" id="v17" data-bcv="16004017"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16004017">17</span>הַבּוֹנִ֧ים בַּחוֹמָ֛ה וְהַנֹּשְׂאִ֥ים בַּסֶּ֖בֶל עֹמְשִׂ֑ים בְּאַחַ֤ת יָדוֹ֙ עֹשֶׂ֣ה בַמְּלָאכָ֔ה וְאַחַ֖ת מַחֲזֶ֥קֶת הַשָּֽׁלַח׃ </div><div class="vzh trans">建造城墙的和搬运重物的挑着<span class="added">重担</span>，用他一<span class="added">只</span>手做工作，另一<span class="added">只</span><span class="added">手</span>拿着兵器。</div></div>
+<div class="vrow" id="v18" data-bcv="16004018"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16004018">18</span>וְהַ֨בּוֹנִ֔ים אִ֥ישׁ חַרְבּ֛וֹ אֲסוּרִ֥ים עַל־מָתְנָ֖יו וּבוֹנִ֑ים וְהַתּוֹקֵ֥עַ בַּשּׁוֹפָ֖ר אֶצְלִֽי׃ </div><div class="vzh trans">建造的人各<span class="added">人</span>把他的刀佩在腰间，这样建造；而吹号角的人在我旁边。</div></div>
+<div class="vrow" id="v19" data-bcv="16004019"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16004019">19</span>וָאֹמַ֞ר אֶל־הַחֹרִ֤ים וְאֶל־הַסְּגָנִים֙ וְאֶל־יֶ֣תֶר הָעָ֔ם הַמְּלָאכָ֥ה הַרְבֵּ֖ה וּרְחָבָ֑ה וַאֲנַ֗חְנוּ נִפְרָדִים֙ עַל־הַ֣חוֹמָ֔ה רְחוֹקִ֖ים אִ֥ישׁ מֵאָחִֽיו׃ </div><div class="vzh trans">我对贵族、官员和其余的民众说：“这工作又多又广，我们在城墙上隔开，各<span class="added">人</span>离他的弟兄很远。</div></div>
+<div class="vrow" id="v20" data-bcv="16004020"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16004020">20</span>בִּמְק֗וֹם אֲשֶׁ֤ר תִּשְׁמְעוּ֙ אֶת־ק֣וֹל הַשּׁוֹפָ֔ר שָׁ֖מָּה תִּקָּבְצ֣וּ אֵלֵ֑ינוּ אֱלֹהֵ֖ינוּ יִלָּ֥חֶם לָֽנוּ׃ </div><div class="vzh trans">在你们听见号角声的地方，你们就集合到我们那里去；我们的神必为我们争战。”</div></div>
+<div class="vrow" id="v21" data-bcv="16004021"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16004021">21</span>וַאֲנַ֖חְנוּ עֹשִׂ֣ים בַּמְּלָאכָ֑ה וְחֶצְיָ֗ם מַחֲזִיקִים֙ בָּֽרְמָחִ֔ים מֵעֲל֣וֹת הַשַּׁ֔חַר עַ֖ד צֵ֥את הַכּוֹכָבִֽים׃ </div><div class="vzh trans">于是我们做工作，他们的一半拿着枪，从黎明升起，直到星宿出来。</div></div>
+<div class="vrow" id="v22" data-bcv="16004022"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16004022">22</span>גַּ֣ם בָּעֵ֤ת הַהִיא֙ אָמַ֣רְתִּי לָעָ֔ם אִ֣ישׁ וְנַעֲר֔וֹ יָלִ֖ינוּ בְּת֣וֹךְ יְרוּשָׁלָ֑͏ִם וְהָֽיוּ־לָ֧נוּ הַלַּ֛יְלָה מִשְׁמָ֖ר וְהַיּ֥וֹם מְלָאכָֽה׃ </div><div class="vzh trans">那时我也对民众说：“各<span class="added">人</span>和他的侍从当在耶路撒冷里面过夜，好在夜间为我们作守卫，白昼<span class="added">作</span>工作。”</div></div>
+<div class="vrow" id="v23" data-bcv="16004023"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="16004023">23</span>וְאֵ֨ין אֲנִ֜י וְאַחַ֣י וּנְעָרַ֗י וְאַנְשֵׁ֤י הַמִּשְׁמָר֙ אֲשֶׁ֣ר אַחֲרַ֔י אֵין־אֲנַ֥חְנוּ פֹשְׁטִ֖ים בְּגָדֵ֑ינוּ אִ֖ישׁ שִׁלְח֥וֹ הַמָּֽיִם׃ <span class="pesamekh closed" title="封闭段（סתומה）：行内空开">ס</span> </div><div class="vzh trans">至于我和我的弟兄、我的侍从，以及跟随我的守卫的人，我们都不脱我们的衣服，各<span class="added">人</span><span class="added">即使到</span>水<span class="added">边也带着</span>他的兵器。</div></div>
+    </div></section>
+  </main>
+</div>
+<div id="feedback" data-feedback="none" data-chapter="nehemiah/4" data-version="1" hidden></div>
+
+<footer class="foot">译文与结构分析 © 圣经原文辅读，<a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hans">CC BY 4.0</a> · <a href="../../about/">关于、数据来源与许可</a> · <a href="../../changelog/">更新记录</a></footer>
+<script src="data.js?v=aa5b5122" defer></script>
+<script src="../../assets/books.js?v=23d9fbca" defer></script>
+<script src="../../assets/site.js?v=838d3d51" defer></script>
+</body>
+</html>

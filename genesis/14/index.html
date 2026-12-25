@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>创世记 14 · 圣经原文辅读</title>
+<meta name="description" content="创世记第 14 章：原文与中文对照、句子结构图">
+<link rel="icon" href="data:,">
+<script>try { document.documentElement.dataset.theme = localStorage.getItem('bs-theme') || ''; } catch (e) {}</script>
+<link rel="stylesheet" href="../../assets/diagram.css?v=e1739eba">
+<link rel="stylesheet" href="../../assets/site.css?v=edf19943">
+</head>
+<body class="mode-read read-rows" data-root="../../" data-book="genesis" data-chapter="14">
+<header id="top">
+  <div class="top-side top-left">
+    <a class="site-name" href="../../genesis/1/">圣经原文辅读</a>
+    <a href="../../about/">关于</a>
+    <a href="../../changelog/">更新记录</a>
+  </div>
+  <div class="top-center">
+    <div id="refPicker" class="ref-picker">
+      <a id="refPrev" href="../13/" aria-label="上一章" title="上一章 · 创世记 13"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></a>
+      <a id="refBtn" href="../" title="选择书卷与章"><span id="refBook">创世记</span><span id="refChapter">14</span></a>
+      <a id="refNext" href="../15/" aria-label="下一章" title="下一章 · 创世记 15"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a>
+      <div id="refPop" class="ref-pop" hidden></div>
+    </div>
+    <a class="state unreviewed" href="../../about/#review" data-review="unreviewed" title="AI 译稿，未经人工审校">未审校</a>
+    <div id="modeSwitch" class="seg" role="group" aria-label="界面模式" hidden>
+      <button type="button" data-mode="read" aria-pressed="true" title="只看原文与译文">对照阅读</button>
+      <button type="button" data-mode="diagram" aria-pressed="false" title="只看结构图">结构图</button>
+    </div>
+  </div>
+  <div class="top-side top-right">
+    <div id="layoutSwitch" class="seg" role="group" aria-label="对照排版" hidden>
+      <button type="button" data-layout="rows" aria-pressed="true" title="每节原文在上、译文在下">逐节</button>
+      <button type="button" data-layout="cols" aria-pressed="false" title="原文、译文左右两栏，各按段落排">左右</button>
+      <button type="button" data-layout="zh" aria-pressed="false" title="只看译文">译文</button>
+    </div>
+    <button type="button" id="themeToggle" class="icon-btn" title="切换到黑夜模式" aria-pressed="false" hidden></button>
+    <div class="settings" id="settings" hidden>
+      <button type="button" id="settingsBtn" class="icon-btn" title="设置" aria-haspopup="true" aria-expanded="false"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button>
+      <div id="settingsPop" class="settings-pop" hidden>
+        <div class="set-sect">结构图</div>
+        <div id="settingsDiagram" class="set-group"></div>
+      </div>
+    </div>
+  </div>
+</header>
+<h1 class="sr-only">创世记 第 14 章</h1>
+<div id="reader" class="bs-diagram ot">
+  <main>
+    <section class="card" id="textCard"><div id="rows" class="rows">
+<div class="ptitle">亚伯兰救回罗得</div>
+<div class="vrow" id="v1" data-bcv="1014001"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1014001">1</span>וַיְהִ֗י בִּימֵי֙ אַמְרָפֶ֣ל מֶֽלֶךְ־שִׁנְעָ֔ר אַרְי֖וֹךְ מֶ֣לֶךְ אֶלָּסָ֑ר כְּדָרְלָעֹ֙מֶר֙ מֶ֣לֶךְ עֵילָ֔ם וְתִדְעָ֖ל מֶ֥לֶךְ גּוֹיִֽם׃ </div><div class="vzh trans">在示拿王暗拉非、以拉撒王亚略、以拦王基大老玛和戈印王提达的日子，</div></div>
+<div class="vrow" id="v2" data-bcv="1014002"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1014002">2</span>עָשׂ֣וּ מִלְחָמָ֗ה אֶת־בֶּ֙רַע֙ מֶ֣לֶךְ סְדֹ֔ם וְאֶת־בִּרְשַׁ֖ע מֶ֣לֶךְ עֲמֹרָ֑ה שִׁנְאָ֣ב׀ מֶ֣לֶךְ אַדְמָ֗ה וְשֶׁמְאֵ֙בֶר֙ מֶ֣לֶךְ צְבוֹיִ֔ים<span class="kt o">צביים<span class="qb">写</span></span> וּמֶ֥לֶךְ בֶּ֖לַע הִיא־צֹֽעַר׃ </div><div class="vzh trans">他们与所多玛王比拉、蛾摩拉王比沙、押玛王示纳、洗扁王善以别和比拉王交战；<span class="added">比拉</span>，那是琐珥。</div></div>
+<div class="vrow" id="v3" data-bcv="1014003"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1014003">3</span>כָּל־אֵ֙לֶּה֙ חָֽבְר֔וּ אֶל־עֵ֖מֶק הַשִּׂדִּ֑ים ה֖וּא יָ֥ם הַמֶּֽלַח׃ </div><div class="vzh trans">所有这些<span class="added">王</span>在西订谷会合，那是盐海。</div></div>
+<div class="vrow" id="v4" data-bcv="1014004"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1014004">4</span>שְׁתֵּ֤ים עֶשְׂרֵה֙ שָׁנָ֔ה עָבְד֖וּ אֶת־כְּדָרְלָעֹ֑מֶר וּשְׁלֹשׁ־עֶשְׂרֵ֥ה שָׁנָ֖ה מָרָֽדוּ׃ </div><div class="vzh trans">十二年间，他们服事基大老玛，但第十三年他们背叛了。</div></div>
+<div class="vrow" id="v5" data-bcv="1014005"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1014005">5</span>וּבְאַרְבַּע֩ עֶשְׂרֵ֨ה שָׁנָ֜ה בָּ֣א כְדָרְלָעֹ֗מֶר וְהַמְּלָכִים֙ אֲשֶׁ֣ר אִתּ֔וֹ וַיַּכּ֤וּ אֶת־רְפָאִים֙ בְּעַשְׁתְּרֹ֣ת קַרְנַ֔יִם וְאֶת־הַזּוּזִ֖ים בְּהָ֑ם וְאֵת֙ הֽ͏ָאֵימִ֔ים בְּשָׁוֵ֖ה קִרְיָתָֽיִם׃ </div><div class="vzh trans">在第十四年，基大老玛和与他同在的众王来了，击败了在亚特律·加宁的利乏音人、在哈麦的苏西人、在沙微·基列亭的以米人，</div></div>
+<div class="vrow" id="v6" data-bcv="1014006"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1014006">6</span>וְאֶת־הַחֹרִ֖י בְּהַרְרָ֣ם שֵׂעִ֑יר עַ֚ד אֵ֣יל פָּארָ֔ן אֲשֶׁ֖ר עַל־הַמִּדְבָּֽר׃ </div><div class="vzh trans">以及在他们的山地西珥的何利人，直到伊勒·巴兰，就是靠近旷野的<span class="added">地方</span>。</div></div>
+<div class="vrow" id="v7" data-bcv="1014007"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1014007">7</span>וַ֠יָּשֻׁבוּ וַיָּבֹ֜אוּ אֶל־עֵ֤ין מִשְׁפָּט֙ הִ֣וא קָדֵ֔שׁ וַיַּכּ֕וּ אֶֽת־כָּל־שְׂדֵ֖ה הָעֲמָלֵקִ֑י וְגַם֙ אֶת־הָ֣אֱמֹרִ֔י הַיֹּשֵׁ֖ב בְּחַֽצְצֹ֥ן תָּמָֽר׃ </div><div class="vzh trans">然后他们回师，来到安·密巴，那是加低斯；又攻打亚玛力人的全地，以及住在哈洗逊·他玛的亚摩利人。</div></div>
+<div class="vrow" id="v8" data-bcv="1014008"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1014008">8</span>וַיֵּצֵ֨א מֶֽלֶךְ־סְדֹ֜ם וּמֶ֣לֶךְ עֲמֹרָ֗ה וּמֶ֤לֶךְ אַדְמָה֙ וּמֶ֣לֶךְ צְבוֹיִ֔ם<span class="kt o">צביים<span class="qb">写</span></span> וּמֶ֥לֶךְ בֶּ֖לַע הִוא־צֹ֑עַר וַיַּֽעַרְכ֤וּ אִתָּם֙ מִלְחָמָ֔ה בְּעֵ֖מֶק הַשִּׂדִּֽים׃ </div><div class="vzh trans">于是所多玛王、蛾摩拉王、押玛王、洗扁王和比拉王出来，<span class="added">比拉</span>，那是琐珥；他们在西订谷与他们摆阵交战，</div></div>
+<div class="vrow" id="v9" data-bcv="1014009"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1014009">9</span>אֵ֣ת כְּדָרְלָעֹ֜מֶר מֶ֣לֶךְ עֵילָ֗ם וְתִדְעָל֙ מֶ֣לֶךְ גּוֹיִ֔ם וְאַמְרָפֶל֙ מֶ֣לֶךְ שִׁנְעָ֔ר וְאַרְי֖וֹךְ מֶ֣לֶךְ אֶלָּסָ֑ר אַרְבָּעָ֥ה מְלָכִ֖ים אֶת־הַחֲמִשָּֽׁה׃ </div><div class="vzh trans">与以拦王基大老玛、戈印王提达、示拿王暗拉非和以拉撒王亚略<span class="added">交战</span>，四个王对阵那五个<span class="added">王</span>。</div></div>
+<div class="vrow" id="v10" data-bcv="1014010"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1014010">10</span>וְעֵ֣מֶק הַשִׂדִּ֗ים בּֽ͏ֶאֱרֹ֤ת בֶּאֱרֹת֙ חֵמָ֔ר וַיָּנֻ֛סוּ מֶֽלֶךְ־סְדֹ֥ם וַעֲמֹרָ֖ה וַיִּפְּלוּ־שָׁ֑מָּה וְהַנִּשְׁאָרִ֖ים הֶ֥רָה נָּֽסוּ׃ </div><div class="vzh trans">西订谷满是一个个沥青坑。所多玛王和蛾摩拉王逃跑，掉在那里；而剩下的人往山地逃跑了。</div></div>
+<div class="vrow" id="v11" data-bcv="1014011"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1014011">11</span>וַ֠יִּקְחוּ אֶת־כָּל־רְכֻ֨שׁ סְדֹ֧ם וַעֲמֹרָ֛ה וְאֶת־כָּל־אָכְלָ֖ם וַיֵּלֵֽכוּ׃ </div><div class="vzh trans">于是他们掳走了所多玛和蛾摩拉的所有财物，以及他们所有的粮食，就走了。</div></div>
+<div class="vrow" id="v12" data-bcv="1014012"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1014012">12</span>וַיִּקְח֨וּ אֶת־ל֧וֹט וְאֶת־רְכֻשׁ֛וֹ בֶּן־אֲחִ֥י אַבְרָ֖ם וַיֵּלֵ֑כוּ וְה֥וּא יֹשֵׁ֖ב בִּסְדֹֽם׃ </div><div class="vzh trans">他们也掳走了亚伯兰兄弟的儿子罗得和他的财物，就走了；那时他正住在所多玛。</div></div>
+<div class="vrow" id="v13" data-bcv="1014013"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1014013">13</span>וַיָּבֹא֙ הַפָּלִ֔יט וַיַּגֵּ֖ד לְאַבְרָ֣ם הָעִבְרִ֑י וְהוּא֩ שֹׁכֵ֨ן בְּאֵֽלֹנֵ֜י מַמְרֵ֣א הָאֱמֹרִ֗י אֲחִ֤י אֶשְׁכֹּל֙ וַאֲחִ֣י עָנֵ֔ר וְהֵ֖ם בַּעֲלֵ֥י בְרִית־אַבְרָֽם׃ </div><div class="vzh trans">那逃出来的人来了，告诉希伯来人亚伯兰<span class="added">这</span><span class="added">事</span>；那时他正居住在亚摩利人幔利的橡树那里，<span class="added">幔利是</span>以实各的兄弟和亚乃的兄弟，他们是与亚伯兰有约的人。</div></div>
+<div class="vrow" id="v14" data-bcv="1014014"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1014014">14</span>וַיִּשְׁמַ֣ע אַבְרָ֔ם כִּ֥י נִשְׁבָּ֖ה אָחִ֑יו וַיָּ֨רֶק אֶת־חֲנִיכָ֜יו יְלִידֵ֣י בֵית֗וֹ שְׁמֹנָ֤ה עָשָׂר֙ וּשְׁלֹ֣שׁ מֵא֔וֹת וַיִּרְדֹּ֖ף עַד־דָּֽן׃ </div><div class="vzh trans">亚伯兰听见他的至亲被掳了，他就召集他家里生养的精练壮丁三百一十八人，一直追赶到但。</div></div>
+<div class="vrow" id="v15" data-bcv="1014015"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1014015">15</span>וַיֵּחָלֵ֨ק עֲלֵיהֶ֧ם׀ לַ֛יְלָה ה֥וּא וַעֲבָדָ֖יו וַיַּכֵּ֑ם וֽ͏ַיִּרְדְּפֵם֙ עַד־חוֹבָ֔ה אֲשֶׁ֥ר מִשְּׂמֹ֖אל לְדַמָּֽשֶׂק׃ </div><div class="vzh trans">夜间，他和他的仆人们分队攻击他们，击败了他们，一直追赶他们到何把，就在大马士革北边。</div></div>
+<div class="vrow" id="v16" data-bcv="1014016"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1014016">16</span>וַיָּ֕שֶׁב אֵ֖ת כָּל־הָרְכֻ֑שׁ וְגַם֩ אֶת־ל֨וֹט אָחִ֤יו וּרְכֻשׁוֹ֙ הֵשִׁ֔יב וְגַ֥ם אֶת־הַנָּשִׁ֖ים וְאֶת־הָעָֽם׃ </div><div class="vzh trans">他夺回了一切财物，也夺回了他至亲罗得和他的财物，以及女人们和民众。</div></div>
+<div class="ptitle">麦基洗德祝福亚伯兰</div>
+<div class="vrow" id="v17" data-bcv="1014017"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1014017">17</span>וַיֵּצֵ֣א מֶֽלֶךְ־סְדֹם֮ לִקְרָאתוֹ֒ אַחַרֵ֣י שׁוּב֗וֹ מֽ͏ֵהַכּוֹת֙ אֶת־כְּדָר־לָעֹ֔מֶר וְאֶת־הַמְּלָכִ֖ים אֲשֶׁ֣ר אִתּ֑וֹ אֶל־עֵ֣מֶק שָׁוֵ֔ה ה֖וּא עֵ֥מֶק הַמֶּֽלֶךְ׃ </div><div class="vzh trans">在<span class="added">亚伯兰</span>击败基大老玛和与他同在的众王回来之后，所多玛王出来到沙微谷迎接他。那是王谷。</div></div>
+<div class="vrow" id="v18" data-bcv="1014018"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1014018">18</span>וּמַלְכִּי־צֶ֙דֶק֙ מֶ֣לֶךְ שָׁלֵ֔ם הוֹצִ֖יא לֶ֣חֶם וָיָ֑יִן וְה֥וּא כֹהֵ֖ן לְאֵ֥ל עֶלְיֽוֹן׃ </div><div class="vzh trans">撒冷王麦基洗德带饼和酒出来，他是至高神的祭司。</div></div>
+<div class="vrow" id="v19" data-bcv="1014019"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1014019">19</span>וֽ͏ַיְבָרְכֵ֖הוּ וַיֹּאמַ֑ר בָּר֤וּךְ אַבְרָם֙ לְאֵ֣ל עֶלְי֔וֹן קֹנֵ֖ה שָׁמַ֥יִם וָאָֽרֶץ׃ </div><div class="vzh trans">他祝福<span class="added">亚伯兰</span>，说：“愿亚伯兰被天地的创造者至高神祝福，</div></div>
+<div class="vrow" id="v20" data-bcv="1014020"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1014020">20</span>וּבָרוּךְ֙ אֵ֣ל עֶלְי֔וֹן אֲשֶׁר־מִגֵּ֥ן צָרֶ֖יךָ בְּיָדֶ֑ךָ וַיִּתֶּן־ל֥וֹ מַעֲשֵׂ֖ר מִכֹּֽל׃ </div><div class="vzh trans">至高神也当受称颂，因为他把你的众敌人交付在你手里。”<span class="added">亚伯兰</span>将一切的十分之一给了他。</div></div>
+<div class="vrow" id="v21" data-bcv="1014021"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1014021">21</span>וַיֹּ֥אמֶר מֶֽלֶךְ־סְדֹ֖ם אֶל־אַבְרָ֑ם תֶּן־לִ֣י הַנֶּ֔פֶשׁ וְהָרְכֻ֖שׁ קַֽח־לָֽךְ׃ </div><div class="vzh trans">所多玛王对亚伯兰说：“你把人口给我，而财物你为自己取去吧。”</div></div>
+<div class="vrow" id="v22" data-bcv="1014022"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1014022">22</span>וַיֹּ֥אמֶר אַבְרָ֖ם אֶל־מֶ֣לֶךְ סְדֹ֑ם הֲרִימֹ֨תִי יָדִ֤י אֶל־יְהוָה֙ אֵ֣ל עֶלְי֔וֹן קֹנֵ֖ה שָׁמַ֥יִם וָאָֽרֶץ׃ </div><div class="vzh trans">亚伯兰对所多玛王说：“我已经向天地的创造者至高神耶和华举起我的手：</div></div>
+<div class="vrow" id="v23" data-bcv="1014023"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1014023">23</span>אִם־מִחוּט֙ וְעַ֣ד שְׂרֽוֹךְ־נַ֔עַל וְאִם־אֶקַּ֖ח מִכָּל־אֲשֶׁר־לָ֑ךְ וְלֹ֣א תֹאמַ֔ר אֲנִ֖י הֶעֱשַׁ֥רְתִּי אֶת־אַבְרָֽם׃ </div><div class="vzh trans">从属于你的一切之中，哪怕是一根线到一根鞋带，我都绝不取，免得你说：‘是我使亚伯兰富有。’</div></div>
+<div class="vrow" id="v24" data-bcv="1014024"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1014024">24</span>בִּלְעָדַ֗י רַ֚ק אֲשֶׁ֣ר אֽ͏ָכְל֣וּ הַנְּעָרִ֔ים וְחֵ֙לֶק֙ הֽ͏ָאֲנָשִׁ֔ים אֲשֶׁ֥ר הָלְכ֖וּ אִתִּ֑י עָנֵר֙ אֶשְׁכֹּ֣ל וּמַמְרֵ֔א הֵ֖ם יִקְח֥וּ חֶלְקָֽם׃ <span class="pesamekh closed" title="封闭段（סתומה）：行内空开">ס</span> </div><div class="vzh trans">我<span class="added">什么都</span>不取，只除了侍从们已经吃了的，以及与我同去的那些人的份。亚乃、以实各和幔利，让他们取他们的那份吧。”</div></div>
+    </div></section>
+  </main>
+</div>
+<div id="feedback" data-feedback="none" data-chapter="genesis/14" data-version="1" hidden></div>
+
+<footer class="foot">译文与结构分析 © 圣经原文辅读，<a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hans">CC BY 4.0</a> · <a href="../../about/">关于、数据来源与许可</a> · <a href="../../changelog/">更新记录</a></footer>
+<script src="data.js?v=33b0adf4" defer></script>
+<script src="../../assets/books.js?v=23d9fbca" defer></script>
+<script src="../../assets/site.js?v=838d3d51" defer></script>
+</body>
+</html>

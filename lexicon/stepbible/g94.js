@@ -1,0 +1,1 @@
+BSLexicon("stepbible","g94",{"G9402":{"source":"TBESG","lemma":"ταπεινόφρων","gloss":"humble-minded","definition":"ταπεινόφρων, -ον\n (ταπεινός, φρήν), [in LXX: Pro.29:23 (רוּחַ שָׁפָל)* ;]\nhumble-minded: 1Pe.3:8 (in bad sense, Plut., 2, 336 E, cf. Deiss., LAE, 72.3).†\n (AS)"}});

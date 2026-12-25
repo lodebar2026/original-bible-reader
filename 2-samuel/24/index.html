@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>撒母耳记下 24 · 圣经原文辅读</title>
+<meta name="description" content="撒母耳记下第 24 章：原文与中文对照、句子结构图">
+<link rel="icon" href="data:,">
+<script>try { document.documentElement.dataset.theme = localStorage.getItem('bs-theme') || ''; } catch (e) {}</script>
+<link rel="stylesheet" href="../../assets/diagram.css?v=e1739eba">
+<link rel="stylesheet" href="../../assets/site.css?v=edf19943">
+</head>
+<body class="mode-read read-rows" data-root="../../" data-book="2-samuel" data-chapter="24">
+<header id="top">
+  <div class="top-side top-left">
+    <a class="site-name" href="../../genesis/1/">圣经原文辅读</a>
+    <a href="../../about/">关于</a>
+    <a href="../../changelog/">更新记录</a>
+  </div>
+  <div class="top-center">
+    <div id="refPicker" class="ref-picker">
+      <a id="refPrev" href="../23/" aria-label="上一章" title="上一章 · 撒母耳记下 23"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></a>
+      <a id="refBtn" href="../" title="选择书卷与章"><span id="refBook">撒母耳记下</span><span id="refChapter">24</span></a>
+      <button type="button" id="refNext" aria-label="下一章" disabled><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+      <div id="refPop" class="ref-pop" hidden></div>
+    </div>
+    <a class="state unreviewed" href="../../about/#review" data-review="unreviewed" title="AI 译稿，未经人工审校">未审校</a>
+    <div id="modeSwitch" class="seg" role="group" aria-label="界面模式" hidden>
+      <button type="button" data-mode="read" aria-pressed="true" title="只看原文与译文">对照阅读</button>
+      <button type="button" data-mode="diagram" aria-pressed="false" title="只看结构图">结构图</button>
+    </div>
+  </div>
+  <div class="top-side top-right">
+    <div id="layoutSwitch" class="seg" role="group" aria-label="对照排版" hidden>
+      <button type="button" data-layout="rows" aria-pressed="true" title="每节原文在上、译文在下">逐节</button>
+      <button type="button" data-layout="cols" aria-pressed="false" title="原文、译文左右两栏，各按段落排">左右</button>
+      <button type="button" data-layout="zh" aria-pressed="false" title="只看译文">译文</button>
+    </div>
+    <button type="button" id="themeToggle" class="icon-btn" title="切换到黑夜模式" aria-pressed="false" hidden></button>
+    <div class="settings" id="settings" hidden>
+      <button type="button" id="settingsBtn" class="icon-btn" title="设置" aria-haspopup="true" aria-expanded="false"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button>
+      <div id="settingsPop" class="settings-pop" hidden>
+        <div class="set-sect">结构图</div>
+        <div id="settingsDiagram" class="set-group"></div>
+      </div>
+    </div>
+  </div>
+</header>
+<h1 class="sr-only">撒母耳记下 第 24 章</h1>
+<div id="reader" class="bs-diagram ot">
+  <main>
+    <section class="card" id="textCard"><div id="rows" class="rows">
+<div class="ptitle">大卫数点以色列人</div>
+<div class="vrow" id="v1" data-bcv="10024001"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="10024001">1</span>וַיֹּ֙סֶף֙ אַף־יְהוָ֔ה לַחֲר֖וֹת בְּיִשְׂרָאֵ֑ל וַיָּ֨סֶת אֶת־דָּוִ֤ד בָּהֶם֙ לֵאמֹ֔ר לֵ֛ךְ מְנֵ֥ה אֶת־יִשְׂרָאֵ֖ל וְאֶת־יְהוּדָֽה׃ </div><div class="vzh trans">耶和华的怒气再次向以色列炽热，他就挑动大卫敌对他们，说：“你去，数点以色列和犹大。”</div></div>
+<div class="vrow" id="v2" data-bcv="10024002"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="10024002">2</span>וַיֹּ֨אמֶר הַמֶּ֜לֶךְ אֶל־יוֹאָ֣ב׀ שַׂר־הַחַ֣יִל אֲשֶׁר־אִתּ֗וֹ שֽׁוּט־נָ֞א בְּכָל־שִׁבְטֵ֤י יִשְׂרָאֵל֙ מִדָּן֙ וְעַד־בְּאֵ֣ר שֶׁ֔בַע וּפִקְד֖וּ אֶת־הָעָ֑ם וְיָ֣דַעְתִּ֔י אֵ֖ת מִסְפַּ֥ר הָעָֽם׃ <span class="pesamekh closed" title="封闭段（סתומה）：行内空开">ס</span> </div><div class="vzh trans">王对与他在一起的军队官长约押说：“你就巡行以色列的所有支派吧，从但直到别是巴，你们清点百姓，我就知道百姓的数目。”</div></div>
+<div class="vrow" id="v3" data-bcv="10024003"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="10024003">3</span>וַיֹּ֨אמֶר יוֹאָ֜ב אֶל־הַמֶּ֗לֶךְ וְיוֹסֵ֣ף יְהוָה֩ אֱלֹהֶ֨יךָ אֶל־הָעָ֜ם כָּהֵ֤ם׀ וְכָהֵם֙ מֵאָ֣ה פְעָמִ֔ים וְעֵינֵ֥י אֲדֹנִֽי־הַמֶּ֖לֶךְ רֹא֑וֹת וַאדֹנִ֣י הַמֶּ֔לֶךְ לָ֥מָּה חָפֵ֖ץ בַּדָּבָ֥ר הַזֶּֽה׃ </div><div class="vzh trans">约押对王说：“愿耶和华你的神向百姓加上，像他们，又像他们，一百次，我主王的眼也正看见。但我主王为什么喜悦这事呢？”</div></div>
+<div class="vrow" id="v4" data-bcv="10024004"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="10024004">4</span>וַיֶּחֱזַ֤ק דְּבַר־הַמֶּ֙לֶךְ֙ אֶל־יוֹאָ֔ב וְעַ֖ל שָׂרֵ֣י הֶחָ֑יִל וַיֵּצֵ֨א יוֹאָ֜ב וְשָׂרֵ֤י הַחַ֙יִל֙ לִפְנֵ֣י הַמֶּ֔לֶךְ לִפְקֹ֥ד אֶת־הָעָ֖ם אֶת־יִשְׂרָאֵֽל׃ </div><div class="vzh trans">王的话却强过约押和军队官长们。约押和军队官长们就在王面前出去清点以色列百姓。</div></div>
+<div class="vrow" id="v5" data-bcv="10024005"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="10024005">5</span>וַיַּעַבְר֖וּ אֶת־הַיַּרְדֵּ֑ן וַיַּחֲנ֣וּ בַעֲרוֹעֵ֗ר יְמִ֥ין הָעִ֛יר אֲשֶׁ֛ר בְּתוֹךְ־הַנַּ֥חַל הַגָּ֖ד וְאֶל־יַעְזֵֽר׃ </div><div class="vzh trans">他们过了约旦河，在亚罗珥安营，在迦得河谷当中的那城右边，又向着雅谢。</div></div>
+<div class="vrow" id="v6" data-bcv="10024006"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="10024006">6</span>וַיָּבֹ֙אוּ֙ הַגִּלְעָ֔דָה וְאֶל־אֶ֥רֶץ תַּחְתִּ֖ים חָדְשִׁ֑י וַיָּבֹ֙אוּ֙ דָּ֣נָה יַּ֔עַן וְסָבִ֖יב אֶל־צִידֽוֹן׃ </div><div class="vzh trans">他们来到基列和他停合示地，又来到但雅安和四围，到西顿。</div></div>
+<div class="vrow" id="v7" data-bcv="10024007"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="10024007">7</span>וַיָּבֹ֙אוּ֙ מִבְצַר־צֹ֔ר וְכָל־עָרֵ֥י הַחִוִּ֖י וְהַֽכְּנַעֲנִ֑י וַיֵּֽצְא֛וּ אֶל־נֶ֥גֶב יְהוּדָ֖ה בְּאֵ֥ר שָֽׁבַע׃ </div><div class="vzh trans">他们来到推罗的要塞，以及希未人和迦南人的所有城，又出去到犹大的南地别是巴。</div></div>
+<div class="vrow" id="v8" data-bcv="10024008"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="10024008">8</span>וַיָּשֻׁ֖טוּ בְּכָל־הָאָ֑רֶץ וַיָּבֹ֜אוּ מִקְצֵ֨ה תִשְׁעָ֧ה חֳדָשִׁ֛ים וְעֶשְׂרִ֥ים י֖וֹם יְרוּשָׁלָֽ͏ִם׃ </div><div class="vzh trans">他们巡行了全地，在九个月零二十天的末了来到耶路撒冷。</div></div>
+<div class="vrow" id="v9" data-bcv="10024009"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="10024009">9</span>וַיִּתֵּ֥ן יוֹאָ֛ב אֶת־מִסְפַּ֥ר מִפְקַד־הָעָ֖ם אֶל־הַמֶּ֑לֶךְ וַתְּהִ֣י יִשְׂרָאֵ֡ל שְׁמֹנֶה֩ מֵא֨וֹת אֶ֤לֶף אִֽישׁ־חַ֙יִל֙ שֹׁ֣לֵֽף חֶ֔רֶב וְאִ֣ישׁ יְהוּדָ֔ה חֲמֵשׁ־מֵא֥וֹת אֶ֖לֶף אִֽישׁ׃ </div><div class="vzh trans">约押把清点百姓的数目交给王：以色列有八十万拔出刀剑的勇士，犹大人五十万人。</div></div>
+<div class="ptitle">耶和华降瘟疫给以色列</div>
+<div class="vrow" id="v10" data-bcv="10024010"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="10024010">10</span>וַיַּ֤ךְ לֵב־דָּוִד֙ אֹת֔וֹ אַחֲרֵי־כֵ֖ן סָפַ֣ר אֶת־הָעָ֑ם <span class="pesamekh closed" title="封闭段（סתומה）：行内空开">ס</span> וַיֹּ֨אמֶר דָּוִ֜ד אֶל־יְהוָ֗ה חָטָ֤אתִי מְאֹד֙ אֲשֶׁ֣ר עָשִׂ֔יתִי וְעַתָּ֣ה יְהוָ֔ה הַֽעֲבֶר־נָא֙ אֶת־עֲוֺ֣ן עַבְדְּךָ֔ כִּ֥י נִסְכַּ֖לְתִּי מְאֹֽד׃ </div><div class="vzh trans">他数算了百姓之后，大卫的心击打他。大卫对耶和华说：“我犯了非常大的罪，就是我所做的。现在，耶和华啊，就把你仆人的罪孽移走吧，因为我行事非常愚昧。”</div></div>
+<div class="vrow" id="v11" data-bcv="10024011"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="10024011">11</span>וַיָּ֥קָם דָּוִ֖ד בַּבֹּ֑קֶר <span class="pesamekh" title="开放段（פתוחה）：另起一行">פ</span> וּדְבַר־יְהוָ֗ה הָיָה֙ אֶל־גָּ֣ד הַנָּבִ֔יא חֹזֵ֥ה דָוִ֖ד לֵאמֹֽר׃ </div><div class="vzh trans">大卫早晨起来，耶和华的话临到先知迦得、大卫的见异象者，说：</div></div>
+<div class="vrow" id="v12" data-bcv="10024012"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="10024012">12</span>הָל֞וֹךְ וְדִבַּרְתָּ֣ אֶל־דָּוִ֗ד כֹּ֚ה אָמַ֣ר יְהוָ֔ה שָׁלֹ֕שׁ אָנֹכִ֖י נוֹטֵ֣ל עָלֶ֑יךָ בְּחַר־לְךָ֥ אַֽחַת־מֵהֶ֖ם וְאֶֽעֱשֶׂה־לָּֽךְ׃ </div><div class="vzh trans">“去，你就对大卫讲：‘耶和华这样说：“三样，我正放在你身上，你从他们中为你拣选一样，我就向你做。”’”</div></div>
+<div class="vrow" id="v13" data-bcv="10024013"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="10024013">13</span>וַיָּבֹא־גָ֥ד אֶל־דָּוִ֖ד וַיַּגֶּד־ל֑וֹ וַיֹּ֣אמֶר ל֡וֹ הֲתָב֣וֹא לְךָ֣ שֶֽׁבַע־שָׁנִ֣ים׀ רָעָ֣ב׀ בְּאַרְצֶ֡ךָ אִם־שְׁלֹשָׁ֣ה חֳ֠דָשִׁים נֻסְךָ֨ לִפְנֵֽי־צָרֶ֜יךָ וְה֣וּא רֹדְפֶ֗ךָ וְאִם־הֱ֠יוֹת שְׁלֹ֨שֶׁת יָמִ֥ים דֶּ֙בֶר֙ בְּאַרְצֶ֔ךָ עַתָּה֙ דַּ֣ע וּרְאֵ֔ה מָה־אָשִׁ֥יב שֹׁלְחִ֖י דָּבָֽר׃ <span class="pesamekh closed" title="封闭段（סתומה）：行内空开">ס</span> </div><div class="vzh trans">迦得来到大卫那里，告诉他，对他说：“是七年饥荒在你的地来到你呢，还是三个月你在你敌人面前逃，而他追赶你呢，还是在你的地有三天瘟疫呢？现在你当知道，当看我要把什么话带回给那派我的。”</div></div>
+<div class="vrow" id="v14" data-bcv="10024014"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="10024014">14</span>וַיֹּ֧אמֶר דָּוִ֛ד אֶל־גָּ֖ד צַר־לִ֣י מְאֹ֑ד נִפְּלָה־נָּ֤א בְיַד־יְהוָה֙ כִּֽי־רַבִּ֣ים רַֽחֲמָ֔יו<span class="kt o">רחמו<span class="qb">写</span></span> וּבְיַד־אָדָ֖ם אַל־אֶפֹּֽלָה׃ </div><div class="vzh trans">大卫对迦得说：“我非常窘迫。让我们落在耶和华的手里吧，因为他的怜悯众多，但不要让我落在世人的手里。”</div></div>
+<div class="vrow" id="v15" data-bcv="10024015"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="10024015">15</span>וַיִּתֵּ֨ן יְהוָ֥ה דֶּ֙בֶר֙ בְּיִשְׂרָאֵ֔ל מֵהַבֹּ֖קֶר וְעַד־עֵ֣ת מוֹעֵ֑ד וַיָּ֣מָת מִן־הָעָ֗ם מִדָּן֙ וְעַד־בְּאֵ֣ר שֶׁ֔בַע שִׁבְעִ֥ים אֶ֖לֶף אִֽישׁ׃ </div><div class="vzh trans">耶和华就把瘟疫给了以色列，从早晨直到约期的时候。从但直到别是巴，百姓中死了七万人。</div></div>
+<div class="vrow" id="v16" data-bcv="10024016"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="10024016">16</span>וַיִּשְׁלַח֩ יָד֨וֹ הַמַּלְאָ֥ךְ׀ יְרֽוּשָׁלַם֮ לְשַׁחֲתָהּ֒ וַיִּנָּ֤חֶם יְהוָה֙ אֶל־הָ֣רָעָ֔ה וַ֠יֹּאמֶר לַמַּלְאָ֞ךְ הַמַּשְׁחִ֤ית בָּעָם֙ רַ֔ב עַתָּ֖ה הֶ֣רֶף יָדֶ֑ךָ וּמַלְאַ֤ךְ יְהוָה֙ הָיָ֔ה עִם־גֹּ֖רֶן הָאֲרַ֥וְנָה<span class="kt o">האורנה<span class="qb">写</span></span> הַיְבֻסִֽי׃ <span class="pesamekh closed" title="封闭段（סתומה）：行内空开">ס</span> </div><div class="vzh trans">天使向耶路撒冷伸出他的手，要毁灭她，耶和华就对这灾祸后悔，对那在百姓中毁灭的天使说：“够了！现在放下你的手吧。”那时耶和华的天使在耶布斯人亚劳拿的禾场旁。</div></div>
+<div class="vrow" id="v17" data-bcv="10024017"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="10024017">17</span>וַיֹּאמֶר֩ דָּוִ֨ד אֶל־יְהוָ֜ה בִּרְאֹת֣וֹ׀ אֶֽת־הַמַּלְאָ֣ךְ׀ הַמַּכֶּ֣ה בָעָ֗ם וַיֹּ֙אמֶר֙ הִנֵּ֨ה אָנֹכִ֤י חָטָ֙אתִי֙ וְאָנֹכִ֣י הֶעֱוֵ֔יתִי וְאֵ֥לֶּה הַצֹּ֖אן מֶ֣ה עָשׂ֑וּ תְּהִ֨י נָ֥א יָדְךָ֛ בִּ֖י וּבְבֵ֥ית אָבִֽי׃ <span class="pesamekh" title="开放段（פתוחה）：另起一行">פ</span> </div><div class="vzh trans">大卫看见那击打百姓的天使时，对耶和华说话，他说：“看哪，是我犯了罪，是我犯了错。但这些羊群做了什么呢？愿你的手在我和我父亲的家身上吧！”</div></div>
+<div class="ptitle">大卫筑坛止住灾疫</div>
+<div class="vrow pstart" id="v18" data-bcv="10024018"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="10024018">18</span>וַיָּבֹא־גָ֥ד אֶל־דָּוִ֖ד בַּיּ֣וֹם הַה֑וּא וַיֹּ֣אמֶר ל֗וֹ עֲלֵה֙ הָקֵ֤ם לַֽיהוָה֙ מִזְבֵּ֔חַ בְּגֹ֖רֶן אֲרַ֥וְנָה<span class="kt o">ארניה<span class="qb">写</span></span> הַיְבֻסִֽי׃ </div><div class="vzh trans">那天迦得来到大卫那里，对他说：“你上去，在耶布斯人亚劳拿的禾场为耶和华立起祭坛吧。”</div></div>
+<div class="vrow" id="v19" data-bcv="10024019"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="10024019">19</span>וַיַּ֤עַל דָּוִד֙ כִּדְבַר־גָּ֔ד כַּאֲשֶׁ֖ר צִוָּ֥ה יְהוָֽה׃ </div><div class="vzh trans">大卫就照迦得的话上去，正如耶和华所命令的。</div></div>
+<div class="vrow" id="v20" data-bcv="10024020"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="10024020">20</span>וַיַּשְׁקֵ֣ף אֲרַ֗וְנָה וַיַּ֤רְא אֶת־הַמֶּ֙לֶךְ֙ וְאֶת־עֲבָדָ֔יו עֹבְרִ֖ים עָלָ֑יו וַיֵּצֵ֣א אֲרַ֔וְנָה וַיִּשְׁתַּ֧חוּ לַמֶּ֛לֶךְ אַפָּ֖יו אָֽרְצָה׃ </div><div class="vzh trans">亚劳拿往下看，看见王和他的仆人们正向他过来，亚劳拿就出去，脸向着地，向王下拜。</div></div>
+<div class="vrow" id="v21" data-bcv="10024021"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="10024021">21</span>וַיֹּ֣אמֶר אֲרַ֔וְנָה מַדּ֛וּעַ בָּ֥א אֲדֹנִֽי־הַמֶּ֖לֶךְ אֶל־עַבְדּ֑וֹ וַיֹּ֨אמֶר דָּוִ֜ד לִקְנ֧וֹת מֵעִמְּךָ֣ אֶת־הַגֹּ֗רֶן לִבְנ֤וֹת מִזְבֵּ֙חַ֙ לַֽיהוָ֔ה וְתֵעָצַ֥ר הַמַּגֵּפָ֖ה מֵעַ֥ל הָעָֽם׃ </div><div class="vzh trans">亚劳拿说：“我主王为什么来到他仆人这里呢？”大卫说：“要从你这里买这禾场，为耶和华建造祭坛，好让灾疫从百姓身上被止住。”</div></div>
+<div class="vrow" id="v22" data-bcv="10024022"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="10024022">22</span>וַיֹּ֤אמֶר אֲרַ֙וְנָה֙ אֶל־דָּוִ֔ד יִקַּ֥ח וְיַ֛עַל אֲדֹנִ֥י הַמֶּ֖לֶךְ הַטּ֣וֹב בְּעֵינָ֑יו<span class="kt o">בעינו<span class="qb">写</span></span> רְאֵה֙ הַבָּקָ֣ר לָעֹלָ֔ה וְהַמֹּרִגִּ֛ים וּכְלֵ֥י הַבָּקָ֖ר לָעֵצִֽים׃ </div><div class="vzh trans">亚劳拿对大卫说：“我主王当取他眼中以为好的献上。看，这牛群作燔祭，这打谷橇和牛群的器具作木柴。</div></div>
+<div class="vrow" id="v23" data-bcv="10024023"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="10024023">23</span>הַכֹּ֗ל נָתַ֛ן אֲרַ֥וְנָה הַמֶּ֖לֶךְ לַמֶּ֑לֶךְ <span class="pesamekh closed" title="封闭段（סתומה）：行内空开">ס</span> וַיֹּ֤אמֶר אֲרַ֙וְנָה֙ אֶל־הַמֶּ֔לֶךְ יְהוָ֥ה אֱלֹהֶ֖יךָ יִרְצֶֽךָ׃ </div><div class="vzh trans">这一切，亚劳拿王给了王。”亚劳拿对王说：“愿耶和华你的神悦纳你。”</div></div>
+<div class="vrow" id="v24" data-bcv="10024024"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="10024024">24</span>וַיֹּ֨אמֶר הַמֶּ֜לֶךְ אֶל־אֲרַ֗וְנָה לֹ֚א כִּֽי־קָנ֨וֹ אֶקְנֶ֤ה מֵאֽוֹתְךָ֙ בִּמְחִ֔יר וְלֹ֧א אַעֲלֶ֛ה לַיהוָ֥ה אֱלֹהַ֖י עֹל֣וֹת חִנָּ֑ם וַיִּ֨קֶן דָּוִ֤ד אֶת־הַגֹּ֙רֶן֙ וְאֶת־הַבָּקָ֔ר בְּכֶ֖סֶף שְׁקָלִ֥ים חֲמִשִּֽׁים׃ </div><div class="vzh trans">王对亚劳拿说：“不，我必定按价钱从你买，我不把白得的燔祭献上给耶和华我的神。”大卫就用五十舍客勒银子买了那禾场和牛群。</div></div>
+<div class="vrow" id="v25" data-bcv="10024025"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="10024025">25</span>וַיִּבֶן֩ שָׁ֨ם דָּוִ֤ד מִזְבֵּ֙חַ֙ לַֽיהוָ֔ה וַיַּ֥עַל עֹל֖וֹת וּשְׁלָמִ֑ים וַיֵּעָתֵ֤ר יְהוָה֙ לָאָ֔רֶץ וַתֵּעָצַ֥ר הַמַּגֵּפָ֖ה מֵעַ֥ל יִשְׂרָאֵֽל׃ </div><div class="vzh trans">大卫在那里为耶和华建造了祭坛，献上燔祭和平安祭。耶和华为这地接受了恳求，灾疫就从以色列身上被止住了。</div></div>
+    </div></section>
+  </main>
+</div>
+<div id="feedback" data-feedback="none" data-chapter="2-samuel/24" data-version="1" hidden></div>
+
+<footer class="foot">译文与结构分析 © 圣经原文辅读，<a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hans">CC BY 4.0</a> · <a href="../../about/">关于、数据来源与许可</a> · <a href="../../changelog/">更新记录</a></footer>
+<script src="data.js?v=5fda1055" defer></script>
+<script src="../../assets/books.js?v=23d9fbca" defer></script>
+<script src="../../assets/site.js?v=838d3d51" defer></script>
+</body>
+</html>

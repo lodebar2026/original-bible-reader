@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>创世记 27 · 圣经原文辅读</title>
+<meta name="description" content="创世记第 27 章：原文与中文对照、句子结构图">
+<link rel="icon" href="data:,">
+<script>try { document.documentElement.dataset.theme = localStorage.getItem('bs-theme') || ''; } catch (e) {}</script>
+<link rel="stylesheet" href="../../assets/diagram.css?v=e1739eba">
+<link rel="stylesheet" href="../../assets/site.css?v=edf19943">
+</head>
+<body class="mode-read read-rows" data-root="../../" data-book="genesis" data-chapter="27">
+<header id="top">
+  <div class="top-side top-left">
+    <a class="site-name" href="../../genesis/1/">圣经原文辅读</a>
+    <a href="../../about/">关于</a>
+    <a href="../../changelog/">更新记录</a>
+  </div>
+  <div class="top-center">
+    <div id="refPicker" class="ref-picker">
+      <a id="refPrev" href="../26/" aria-label="上一章" title="上一章 · 创世记 26"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></a>
+      <a id="refBtn" href="../" title="选择书卷与章"><span id="refBook">创世记</span><span id="refChapter">27</span></a>
+      <a id="refNext" href="../28/" aria-label="下一章" title="下一章 · 创世记 28"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a>
+      <div id="refPop" class="ref-pop" hidden></div>
+    </div>
+    <a class="state unreviewed" href="../../about/#review" data-review="unreviewed" title="AI 译稿，未经人工审校">未审校</a>
+    <div id="modeSwitch" class="seg" role="group" aria-label="界面模式" hidden>
+      <button type="button" data-mode="read" aria-pressed="true" title="只看原文与译文">对照阅读</button>
+      <button type="button" data-mode="diagram" aria-pressed="false" title="只看结构图">结构图</button>
+    </div>
+  </div>
+  <div class="top-side top-right">
+    <div id="layoutSwitch" class="seg" role="group" aria-label="对照排版" hidden>
+      <button type="button" data-layout="rows" aria-pressed="true" title="每节原文在上、译文在下">逐节</button>
+      <button type="button" data-layout="cols" aria-pressed="false" title="原文、译文左右两栏，各按段落排">左右</button>
+      <button type="button" data-layout="zh" aria-pressed="false" title="只看译文">译文</button>
+    </div>
+    <button type="button" id="themeToggle" class="icon-btn" title="切换到黑夜模式" aria-pressed="false" hidden></button>
+    <div class="settings" id="settings" hidden>
+      <button type="button" id="settingsBtn" class="icon-btn" title="设置" aria-haspopup="true" aria-expanded="false"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button>
+      <div id="settingsPop" class="settings-pop" hidden>
+        <div class="set-sect">结构图</div>
+        <div id="settingsDiagram" class="set-group"></div>
+      </div>
+    </div>
+  </div>
+</header>
+<h1 class="sr-only">创世记 第 27 章</h1>
+<div id="reader" class="bs-diagram ot">
+  <main>
+    <section class="card" id="textCard"><div id="rows" class="rows">
+<div class="ptitle">雅各用诡计拿走以扫的祝福</div>
+<div class="vrow" id="v1" data-bcv="1027001"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1027001">1</span>וַיְהִי֙ כִּֽי־זָקֵ֣ן יִצְחָ֔ק וַתִּכְהֶ֥יןָ עֵינָ֖יו מֵרְאֹ֑ת וַיִּקְרָ֞א אֶת־עֵשָׂ֣ו׀ בְּנ֣וֹ הַגָּדֹ֗ל וַיֹּ֤אמֶר אֵלָיו֙ בְּנִ֔י וַיֹּ֥אמֶר אֵלָ֖יו הִנֵּֽנִי׃ </div><div class="vzh trans">当以撒老了，他的眼睛昏花，不能看见的时候，他召了他年长的儿子以扫，对他说：“我儿！”<span class="added">以扫</span>对他说：“我在这里。”</div></div>
+<div class="vrow" id="v2" data-bcv="1027002"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1027002">2</span>וַיֹּ֕אמֶר הִנֵּה־נָ֖א זָקַ֑נְתִּי לֹ֥א יָדַ֖עְתִּי י֥וֹם מוֹתִֽי׃ </div><div class="vzh trans"><span class="added">以撒</span>说：“看哪，我老了，不知道我死的日子。</div></div>
+<div class="vrow" id="v3" data-bcv="1027003"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1027003">3</span>וְעַתָּה֙ שָׂא־נָ֣א כֵלֶ֔יךָ תֶּלְיְךָ֖ וְקַשְׁתֶּ֑ךָ וְצֵא֙ הַשָּׂדֶ֔ה וְצ֥וּדָה לִּ֖י צָֽיִד<span class="kt o">צידה<span class="qb">写</span></span>׃ </div><div class="vzh trans">现在你就拿起你的器具，你的箭囊和你的弓，出去到田野，为我打野味，</div></div>
+<div class="vrow" id="v4" data-bcv="1027004"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1027004">4</span>וַעֲשֵׂה־לִ֨י מַטְעַמִּ֜ים כַּאֲשֶׁ֥ר אָהַ֛בְתִּי וְהָבִ֥יאָה לִּ֖י וְאֹכֵ֑לָה בַּעֲב֛וּר תְּבָרֶכְךָ֥ נַפְשִׁ֖י בְּטֶ֥רֶם אָמֽוּת׃ </div><div class="vzh trans">为我做美味，照我所爱的，带来给我，好让我吃，好叫我在我死以前心里祝福你。”</div></div>
+<div class="vrow" id="v5" data-bcv="1027005"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1027005">5</span>וְרִבְקָ֣ה שֹׁמַ֔עַת בְּדַבֵּ֣ר יִצְחָ֔ק אֶל־עֵשָׂ֖ו בְּנ֑וֹ וַיֵּ֤לֶךְ עֵשָׂו֙ הַשָּׂדֶ֔ה לָצ֥וּד צַ֖יִד לְהָבִֽיא׃ </div><div class="vzh trans">当以撒对他儿子以扫讲话的时候，利百加正在听。以扫就去田野，去打野味带回来。</div></div>
+<div class="vrow" id="v6" data-bcv="1027006"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1027006">6</span>וְרִבְקָה֙ אָֽמְרָ֔ה אֶל־יַעֲקֹ֥ב בְּנָ֖הּ לֵאמֹ֑ר הִנֵּ֤ה שָׁמַ֙עְתִּי֙ אֶת־אָבִ֔יךָ מְדַבֵּ֛ר אֶל־עֵשָׂ֥ו אָחִ֖יךָ לֵאמֹֽר׃ </div><div class="vzh trans">利百加告诉她儿子雅各，说：“看哪，我听见你父亲正对你哥哥以扫讲话，说：</div></div>
+<div class="vrow" id="v7" data-bcv="1027007"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1027007">7</span>הָבִ֨יאָה לִּ֥י צַ֛יִד וַעֲשֵׂה־לִ֥י מַטְעַמִּ֖ים וְאֹכֵ֑לָה וַאֲבָרֶכְכָ֛ה לִפְנֵ֥י יְהוָ֖ה לִפְנֵ֥י מוֹתִֽי׃ </div><div class="vzh trans">‘给我带来野味，为我做美味，好让我吃，我就在耶和华面前、在我死以前祝福你。’</div></div>
+<div class="vrow" id="v8" data-bcv="1027008"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1027008">8</span>וְעַתָּ֥ה בְנִ֖י שְׁמַ֣ע בְּקֹלִ֑י לַאֲשֶׁ֥ר אֲנִ֖י מְצַוָּ֥ה אֹתָֽךְ׃ </div><div class="vzh trans">现在，我儿，听从我的话，照我正命令你的：</div></div>
+<div class="vrow" id="v9" data-bcv="1027009"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1027009">9</span>לֶךְ־נָא֙ אֶל־הַצֹּ֔אן וְקַֽח־לִ֣י מִשָּׁ֗ם שְׁנֵ֛י גְּדָיֵ֥י עִזִּ֖ים טֹבִ֑ים וְאֽ͏ֶעֱשֶׂ֨ה אֹתָ֧ם מַטְעַמִּ֛ים לְאָבִ֖יךָ כַּאֲשֶׁ֥ר אָהֵֽב׃ </div><div class="vzh trans">你就去到羊群那里，从那里为我取两只好的山羊羔来，照他所爱的，我就把他们为你父亲做成美味。</div></div>
+<div class="vrow" id="v10" data-bcv="1027010"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1027010">10</span>וְהֵבֵאתָ֥ לְאָבִ֖יךָ וְאָכָ֑ל בַּעֲבֻ֛ר אֲשֶׁ֥ר יְבָרֶכְךָ֖ לִפְנֵ֥י מוֹתֽוֹ׃ </div><div class="vzh trans">你就带给你父亲，他就吃，好叫他在他死以前祝福你。”</div></div>
+<div class="vrow" id="v11" data-bcv="1027011"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1027011">11</span>וַיֹּ֣אמֶר יַעֲקֹ֔ב אֶל־רִבְקָ֖ה אִמּ֑וֹ הֵ֣ן עֵשָׂ֤ו אָחִי֙ אִ֣ישׁ שָׂעִ֔ר וְאָנֹכִ֖י אִ֥ישׁ חָלָֽק׃ </div><div class="vzh trans">雅各对他母亲利百加说：“看哪，我哥哥以扫是多毛的人，而我是光滑的人。</div></div>
+<div class="vrow" id="v12" data-bcv="1027012"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1027012">12</span>אוּלַ֤י יְמֻשֵּׁ֙נִי֙ אָבִ֔י וְהָיִ֥יתִי בְעֵינָ֖יו כִּמְתַעְתֵּ֑עַ וְהֵבֵאתִ֥י עָלַ֛י קְלָלָ֖ה וְלֹ֥א בְרָכָֽה׃ </div><div class="vzh trans">万一我父亲摸我，我在他眼中就像骗子，就会给自己招来咒诅，而不是祝福。”</div></div>
+<div class="vrow" id="v13" data-bcv="1027013"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1027013">13</span>וַתֹּ֤אמֶר לוֹ֙ אִמּ֔וֹ עָלַ֥י קִלְלָתְךָ֖ בְּנִ֑י אַ֛ךְ שְׁמַ֥ע בְּקֹלִ֖י וְלֵ֥ךְ קַֽח־לִֽי׃ </div><div class="vzh trans">他母亲对他说：“你的咒诅归在我身上，我儿！只管听从我的话，去为我取<span class="added">他们</span>来。”</div></div>
+<div class="vrow" id="v14" data-bcv="1027014"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1027014">14</span>וַיֵּ֙לֶךְ֙ וַיִּקַּ֔ח וַיָּבֵ֖א לְאִמּ֑וֹ וַתַּ֤עַשׂ אִמּוֹ֙ מַטְעַמִּ֔ים כַּאֲשֶׁ֖ר אָהֵ֥ב אָבִֽיו׃ </div><div class="vzh trans">他就去，取了<span class="added">他们</span>，带给他母亲；他母亲就做成美味，照他父亲所爱的。</div></div>
+<div class="vrow" id="v15" data-bcv="1027015"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1027015">15</span>וַתִּקַּ֣ח רִ֠בְקָה אֶת־בִּגְדֵ֨י עֵשָׂ֜ו בְּנָ֤הּ הַגָּדֹל֙ הַחֲמֻדֹ֔ת אֲשֶׁ֥ר אִתָּ֖הּ בַּבָּ֑יִת וַתַּלְבֵּ֥שׁ אֶֽת־יַעֲקֹ֖ב בְּנָ֥הּ הַקָּטָֽן׃ </div><div class="vzh trans">利百加拿了她年长的儿子以扫在家里她那里的美好的衣服，给她小儿子雅各穿上。</div></div>
+<div class="vrow" id="v16" data-bcv="1027016"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1027016">16</span>וְאֵ֗ת עֹרֹת֙ גְּדָיֵ֣י הָֽעִזִּ֔ים הִלְבִּ֖ישָׁה עַל־יָדָ֑יו וְעַ֖ל חֶלְקַ֥ת צַוָּארָֽיו׃ </div><div class="vzh trans">又把山羊羔的皮套在他的手上和他脖子的光滑处。</div></div>
+<div class="vrow" id="v17" data-bcv="1027017"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1027017">17</span>וַתִּתֵּ֧ן אֶת־הַמַּטְעַמִּ֛ים וְאֶת־הַלֶּ֖חֶם אֲשֶׁ֣ר עָשָׂ֑תָה בְּיַ֖ד יַעֲקֹ֥ב בְּנָֽהּ׃ </div><div class="vzh trans">又把她所做的美味和饼交在她儿子雅各手里。</div></div>
+<div class="vrow" id="v18" data-bcv="1027018"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1027018">18</span>וַיָּבֹ֥א אֶל־אָבִ֖יו וַיֹּ֣אמֶר אָבִ֑י וַיֹּ֣אמֶר הִנֶּ֔נִּי מִ֥י אַתָּ֖ה בְּנִֽי׃ </div><div class="vzh trans">他就来到他父亲那里，说：“我父！”他说：“我在这里。我儿，你是谁？”</div></div>
+<div class="vrow" id="v19" data-bcv="1027019"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1027019">19</span>וַיֹּ֨אמֶר יַעֲקֹ֜ב אֶל־אָבִ֗יו אָנֹכִי֙ עֵשָׂ֣ו בְּכֹרֶ֔ךָ עָשִׂ֕יתִי כַּאֲשֶׁ֥ר דִּבַּ֖רְתָּ אֵלָ֑י קֽוּם־נָ֣א שְׁבָ֗ה וְאָכְלָה֙ מִצֵּידִ֔י בַּעֲב֖וּר תְּבָרֲכַ֥נִּי נַפְשֶֽׁךָ׃ </div><div class="vzh trans">雅各对他父亲说：“我是你的长子以扫。我已经做了，照你对我所讲的。起来吧，坐下，吃我的野味，好叫你心里祝福我。”</div></div>
+<div class="vrow" id="v20" data-bcv="1027020"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1027020">20</span>וַיֹּ֤אמֶר יִצְחָק֙ אֶל־בְּנ֔וֹ מַה־זֶּ֛ה מִהַ֥רְתָּ לִמְצֹ֖א בְּנִ֑י וַיֹּ֕אמֶר כִּ֥י הִקְרָ֛ה יְהוָ֥ה אֱלֹהֶ֖יךָ לְפָנָֽי׃ </div><div class="vzh trans">以撒对他儿子说：“我儿，你怎么这么快就找到了？”他说：“因为耶和华你的神使我遇到了<span class="added">他</span>。”</div></div>
+<div class="vrow" id="v21" data-bcv="1027021"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1027021">21</span>וַיֹּ֤אמֶר יִצְחָק֙ אֶֽל־יַעֲקֹ֔ב גְּשָׁה־נָּ֥א וַאֲמֻֽשְׁךָ֖ בְּנִ֑י הַֽאַתָּ֥ה זֶ֛ה בְּנִ֥י עֵשָׂ֖ו אִם־לֹֽא׃ </div><div class="vzh trans">以撒对雅各说：“靠近吧，我好摸摸你，我儿，<span class="added">看</span>你真是我儿子以扫不是。”</div></div>
+<div class="vrow" id="v22" data-bcv="1027022"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1027022">22</span>וַיִּגַּ֧שׁ יַעֲקֹ֛ב אֶל־יִצְחָ֥ק אָבִ֖יו וַיְמֻשֵּׁ֑הוּ וַיֹּ֗אמֶר הַקֹּל֙ ק֣וֹל יַעֲקֹ֔ב וְהַיָּדַ֖יִם יְדֵ֥י עֵשָֽׂו׃ </div><div class="vzh trans">雅各就靠近他父亲以撒，<span class="added">以撒</span>就摸他，说：“声音是雅各的声音，手却是以扫的手。”</div></div>
+<div class="vrow" id="v23" data-bcv="1027023"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1027023">23</span>וְלֹ֣א הִכִּיר֔וֹ כִּֽי־הָי֣וּ יָדָ֗יו כִּידֵ֛י עֵשָׂ֥ו אָחִ֖יו שְׂעִרֹ֑ת וַֽיְבָרְכֵֽהוּ׃ </div><div class="vzh trans">他没有认出<span class="added">雅各</span>来，因为他的手像他哥哥以扫的手一样是多毛的，于是<span class="added">以撒</span>祝福了他。</div></div>
+<div class="vrow" id="v24" data-bcv="1027024"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1027024">24</span>וַיֹּ֕אמֶר אַתָּ֥ה זֶ֖ה בְּנִ֣י עֵשָׂ֑ו וַיֹּ֖אמֶר אָֽנִי׃ </div><div class="vzh trans">他又说：“你真是我儿子以扫吗？”<span class="added">雅各</span>说：“是我。”</div></div>
+<div class="vrow" id="v25" data-bcv="1027025"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1027025">25</span>וַיֹּ֗אמֶר הַגִּ֤שָׁה לִּי֙ וְאֹֽכְלָה֙ מִצֵּ֣יד בְּנִ֔י לְמַ֥עַן תְּבָֽרֶכְךָ֖ נַפְשִׁ֑י וַיַּגֶּשׁ־לוֹ֙ וַיֹּאכַ֔ל וַיָּ֧בֵא ל֦וֹ יַ֖יִן וַיֵּֽשְׁתְּ׃ </div><div class="vzh trans"><span class="added">以撒</span>说：“递过来给我，我好吃我儿子的野味，好叫我心里祝福你。”<span class="added">雅各</span>就递给他，<span class="added">以撒</span>就吃了；<span class="added">雅各</span>又带酒给他，<span class="added">以撒</span>就喝了。</div></div>
+<div class="vrow" id="v26" data-bcv="1027026"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1027026">26</span>וַיֹּ֥אמֶר אֵלָ֖יו יִצְחָ֣ק אָבִ֑יו גְּשָׁה־נָּ֥א וּשְׁקָה־לִּ֖י בְּנִֽי׃ </div><div class="vzh trans">他父亲以撒对他说：“你这就靠近，亲吻我吧，我儿。”</div></div>
+<div class="vrow" id="v27" data-bcv="1027027"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1027027">27</span>וַיִּגַּשׁ֙ וַיִּשַּׁק־ל֔וֹ וַיָּ֛רַח אֶת־רֵ֥יחַ בְּגָדָ֖יו וֽ͏ַיְבָרֲכֵ֑הוּ וַיֹּ֗אמֶר רְאֵה֙ רֵ֣יחַ בְּנִ֔י כְּרֵ֣יחַ שָׂדֶ֔ה אֲשֶׁ֥ר בֵּרֲכ֖וֹ יְהוָֽה׃ </div><div class="vzh trans"><span class="added">雅各</span>就靠近，与他亲吻。<span class="added">以撒</span>闻到他衣服的气味，就祝福他，说：“你看，我儿的气味如同耶和华所祝福的田野的气味。</div></div>
+<div class="vrow" id="v28" data-bcv="1027028"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1027028">28</span>וְיִֽתֶּן־לְךָ֙ הָאֱלֹהִ֔ים מִטַּל֙ הַשָּׁמַ֔יִם וּמִשְׁמַנֵּ֖י הָאָ֑רֶץ וְרֹ֥ב דָּגָ֖ן וְתִירֹֽשׁ׃ </div><div class="vzh trans">愿那位神把天上的露水、地上的肥土，以及丰盛的五谷和新酒都给你！</div></div>
+<div class="vrow" id="v29" data-bcv="1027029"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1027029">29</span>יֽ͏ַעַבְד֣וּךָ עַמִּ֗ים וְיִֽשְׁתַּחֲוֻ֤ו<span class="kt o">וישתחו<span class="qb">写</span></span> לְךָ֙ לְאֻמִּ֔ים הֱוֵ֤ה גְבִיר֙ לְאַחֶ֔יךָ וְיִשְׁתַּחֲוּ֥וּ לְךָ֖ בְּנֵ֣י אִמֶּ֑ךָ אֹרְרֶ֣יךָ אָר֔וּר וּֽמְבָרֲכֶ֖יךָ בָּרֽוּךְ׃ </div><div class="vzh trans">愿众民服事你，愿众族向你下拜。作你兄弟的主宰，愿你母亲的众子向你下拜。诅咒你的，愿他受诅咒；祝福你的，愿他蒙祝福。”</div></div>
+<div class="vrow" id="v30" data-bcv="1027030"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1027030">30</span>וַיְהִ֗י כַּאֲשֶׁ֨ר כִּלָּ֣ה יִצְחָק֮ לְבָרֵ֣ךְ אֶֽת־יַעֲקֹב֒ וַיְהִ֗י אַ֣ךְ יָצֹ֤א יָצָא֙ יַעֲקֹ֔ב מֵאֵ֥ת פְּנֵ֖י יִצְחָ֣ק אָבִ֑יו וְעֵשָׂ֣ו אָחִ֔יו בָּ֖א מִצֵּידֽוֹ׃ </div><div class="vzh trans">以撒祝福完雅各，雅各刚刚从他父亲以撒面前出来，他哥哥以扫就打猎回来了。</div></div>
+<div class="vrow" id="v31" data-bcv="1027031"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1027031">31</span>וַיַּ֤עַשׂ גַּם־הוּא֙ מַטְעַמִּ֔ים וַיָּבֵ֖א לְאָבִ֑יו וַיֹּ֣אמֶר לְאָבִ֗יו יָקֻ֤ם אָבִי֙ וְיֹאכַל֙ מִצֵּ֣יד בְּנ֔וֹ בַּעֲב֖וּר תְּבָרֲכַ֥נִּי נַפְשֶֽׁךָ׃ </div><div class="vzh trans">他也做了美味，带给他父亲，对他父亲说：“愿我父亲起来，吃他儿子的野味，好叫你心里祝福我。”</div></div>
+<div class="vrow" id="v32" data-bcv="1027032"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1027032">32</span>וַיֹּ֥אמֶר ל֛וֹ יִצְחָ֥ק אָבִ֖יו מִי־אָ֑תָּה וַיֹּ֕אמֶר אֲנִ֛י בִּנְךָ֥ בְכֹֽרְךָ֖ עֵשָֽׂו׃ </div><div class="vzh trans">他父亲以撒对他说：“你是谁？”他说：“我是你的儿子、你的长子以扫。”</div></div>
+<div class="vrow" id="v33" data-bcv="1027033"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1027033">33</span>וַיֶּחֱרַ֨ד יִצְחָ֣ק חֲרָדָה֮ גְּדֹלָ֣ה עַד־מְאֹד֒ וַיֹּ֡אמֶר מִֽי־אֵפ֡וֹא ה֣וּא הַצָּֽד־צַיִד֩ וַיָּ֨בֵא לִ֜י וָאֹכַ֥ל מִכֹּ֛ל בְּטֶ֥רֶם תָּב֖וֹא וָאֲבָרֲכֵ֑הוּ גַּם־בָּר֖וּךְ יִהְיֶֽה׃ </div><div class="vzh trans">以撒就颤抖，大大地颤抖，非常厉害，说：“那么，打了野味带来给我的那人是谁？在你来以前，我一切都吃了，并且祝福了他；他也必是蒙祝福的。”</div></div>
+<div class="vrow" id="v34" data-bcv="1027034"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1027034">34</span>כִּשְׁמֹ֤עַ עֵשָׂו֙ אֶת־דִּבְרֵ֣י אָבִ֔יו וַיִּצְעַ֣ק צְעָקָ֔ה גְּדֹלָ֥ה וּמָרָ֖ה עַד־מְאֹ֑ד וַיֹּ֣אמֶר לְאָבִ֔יו בָּרֲכֵ֥נִי גַם־אָ֖נִי אָבִֽי׃ </div><div class="vzh trans">当以扫听见他父亲的话时，就呼喊起来，发出大而非常凄苦的呼声，对他父亲说：“我父啊，也祝福我吧！”</div></div>
+<div class="vrow" id="v35" data-bcv="1027035"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1027035">35</span>וַיֹּ֕אמֶר בָּ֥א אָחִ֖יךָ בְּמִרְמָ֑ה וַיִּקַּ֖ח בִּרְכָתֶֽךָ׃ </div><div class="vzh trans">他说：“你弟弟用诡计来，拿去了你的祝福。”</div></div>
+<div class="vrow" id="v36" data-bcv="1027036"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1027036">36</span>וַיֹּ֡אמֶר הֲכִי֩ קָרָ֨א שְׁמ֜וֹ יַעֲקֹ֗ב וֽ͏ַיַּעְקְבֵ֙נִי֙ זֶ֣ה פַעֲמַ֔יִם אֶת־בְּכֹרָתִ֣י לָקָ֔ח וְהִנֵּ֥ה עַתָּ֖ה לָקַ֣ח בִּרְכָתִ֑י וַיֹּאמַ֕ר הֲלֹא־אָצַ֥לְתָּ לִּ֖י בְּרָכָֽה׃ </div><div class="vzh trans"><span class="added">以扫</span>说：“<span class="added">人</span>称他的名为雅各，岂不是名副其实吗？因为他已经欺骗我这两次了：他拿去了我的长子名分，看哪，现在他又拿去了我的祝福。”他又说：“你没有为我保留祝福吗？”</div></div>
+<div class="vrow" id="v37" data-bcv="1027037"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1027037">37</span>וַיַּ֨עַן יִצְחָ֜ק וַיֹּ֣אמֶר לְעֵשָׂ֗ו הֵ֣ן גְּבִ֞יר שַׂמְתִּ֥יו לָךְ֙ וְאֶת־כָּל־אֶחָ֗יו נָתַ֤תִּי לוֹ֙ לַעֲבָדִ֔ים וְדָגָ֥ן וְתִירֹ֖שׁ סְמַכְתִּ֑יו וּלְכָ֣ה אֵפ֔וֹא מָ֥ה אֽ͏ֶעֱשֶׂ֖ה בְּנִֽי׃ </div><div class="vzh trans">以撒回答，对以扫说：“看哪，我已经立他作你的主宰，把他所有的兄弟都给了他作仆人，又用五谷和新酒扶持了他；我儿，那么对你，我还能做什么呢？”</div></div>
+<div class="vrow" id="v38" data-bcv="1027038"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1027038">38</span>וַיֹּ֨אמֶר עֵשָׂ֜ו אֶל־אָבִ֗יו הַֽבְרָכָ֨ה אַחַ֤ת הִֽוא־לְךָ֙ אָבִ֔י בָּרֲכֵ֥נִי גַם־אָ֖נִי אָבִ֑י וַיִּשָּׂ֥א עֵשָׂ֛ו קֹל֖וֹ וַיֵּֽבְךְּ׃ </div><div class="vzh trans">以扫对他父亲说：“我父啊，你只有这一个祝福吗？我父啊，也祝福我吧！”以扫就扬起他的声音，哭泣。</div></div>
+<div class="vrow" id="v39" data-bcv="1027039"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1027039">39</span>וַיַּ֛עַן יִצְחָ֥ק אָבִ֖יו וַיֹּ֣אמֶר אֵלָ֑יו הִנֵּ֞ה מִשְׁמַנֵּ֤י הָאָ֙רֶץ֙ יִהְיֶ֣ה מֽוֹשָׁבֶ֔ךָ וּמִטַּ֥ל הַשָּׁמַ֖יִם מֵעָֽל׃ </div><div class="vzh trans">他父亲以撒回答，对他说：“看哪，你的住处必远离地上的肥土，也远离上面天上的露水。</div></div>
+<div class="vrow" id="v40" data-bcv="1027040"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1027040">40</span>וְעַל־חַרְבְּךָ֣ תִֽחְיֶ֔ה וְאֶת־אָחִ֖יךָ תַּעֲבֹ֑ד וְהָיָה֙ כַּאֲשֶׁ֣ר תָּרִ֔יד וּפָרַקְתָּ֥ עֻלּ֖וֹ מֵעַ֥ל צַוָּארֶֽךָ׃ </div><div class="vzh trans">你要靠你的剑而活，并且服事你弟弟；但当你挣扎起来的时候，你必从你脖子上挣开他的轭。”</div></div>
+<div class="vrow" id="v41" data-bcv="1027041"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1027041">41</span>וַיִּשְׂטֹ֤ם עֵשָׂו֙ אֶֽת־יַעֲקֹ֔ב עַל־הַ֨בְּרָכָ֔ה אֲשֶׁ֥ר בֵּרֲכ֖וֹ אָבִ֑יו וַיֹּ֨אמֶר עֵשָׂ֜ו בְּלִבּ֗וֹ יִקְרְבוּ֙ יְמֵי֙ אֵ֣בֶל אָבִ֔י וְאַֽהַרְגָ֖ה אֶת־יַעֲקֹ֥ב אָחִֽי׃ </div><div class="vzh trans">以扫因他父亲祝福<span class="added">雅各</span>的那祝福，怀恨雅各。以扫心里说：“为我父亲居丧的日子近了，那时我就要杀我弟弟雅各。”</div></div>
+<div class="vrow" id="v42" data-bcv="1027042"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1027042">42</span>וַיֻּגַּ֣ד לְרִבְקָ֔ה אֶת־דִּבְרֵ֥י עֵשָׂ֖ו בְּנָ֣הּ הַגָּדֹ֑ל וַתִּשְׁלַ֞ח וַתִּקְרָ֤א לְיַעֲקֹב֙ בְּנָ֣הּ הַקָּטָ֔ן וַתֹּ֣אמֶר אֵלָ֔יו הִנֵּה֙ עֵשָׂ֣ו אָחִ֔יךָ מִתְנַחֵ֥ם לְךָ֖ לְהָרְגֶֽךָ׃ </div><div class="vzh trans">利百加被告知她年长的儿子以扫的话，她就派<span class="added">人</span>，召了她小儿子雅各来，对他说：“看哪，你哥哥以扫正因你安慰自己，要杀你。”</div></div>
+<div class="vrow" id="v43" data-bcv="1027043"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1027043">43</span>וְעַתָּ֥ה בְנִ֖י שְׁמַ֣ע בְּקֹלִ֑י וְק֧וּם בְּרַח־לְךָ֛ אֶל־לָבָ֥ן אָחִ֖י חָרָֽנָה׃ </div><div class="vzh trans">现在，我儿，听从我的话，起来，逃走到哈兰我哥哥拉班那里，</div></div>
+<div class="vrow" id="v44" data-bcv="1027044"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1027044">44</span>וְיָשַׁבְתָּ֥ עִמּ֖וֹ יָמִ֣ים אֲחָדִ֑ים עַ֥ד אֲשֶׁר־תָּשׁ֖וּב חֲמַ֥ת אָחִֽיךָ׃ </div><div class="vzh trans">与他同住几天，直到你哥哥的愤怒消退，</div></div>
+<div class="vrow" id="v45" data-bcv="1027045"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1027045">45</span>עַד־שׁ֨וּב אַף־אָחִ֜יךָ מִמְּךָ֗ וְשָׁכַח֙ אֵ֣ת אֲשֶׁר־עָשִׂ֣יתָ לּ֔וֹ וְשָׁלַחְתִּ֖י וּלְקַחְתִּ֣יךָ מִשָּׁ֑ם לָמָ֥ה אֶשְׁכַּ֛ל גַּם־שְׁנֵיכֶ֖ם י֥וֹם אֶחָֽד׃ </div><div class="vzh trans">直到你哥哥向你的怒气消退，他也忘了你对他所做的<span class="added">事</span>，我就派<span class="added">人</span>从那里接你回来。我为什么要在一天之内丧失你们两个呢？”</div></div>
+<div class="vrow" id="v46" data-bcv="1027046"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1027046">46</span>וַתֹּ֤אמֶר רִבְקָה֙ אֶל־יִצְחָ֔ק קַ֣צְתִּי בְחַיַּ֔י מִפְּנֵ֖י בְּנ֣וֹת חֵ֑ת אִם־לֹקֵ֣חַ יַ֠עֲקֹב אִשָּׁ֨ה מִבְּנֽוֹת־חֵ֤ת כָּאֵ֙לֶּה֙ מִבְּנ֣וֹת הָאָ֔רֶץ לָ֥מָּה לִּ֖י חַיִּֽים׃ </div><div class="vzh trans">利百加对以撒说：“因赫人的女子，我厌烦我的性命了；如果雅各从这地的女子中，娶像这些赫人女子一样的妻子，我活着还有什么<span class="added">意思</span>呢？”</div></div>
+    </div></section>
+  </main>
+</div>
+<div id="feedback" data-feedback="none" data-chapter="genesis/27" data-version="1" hidden></div>
+
+<footer class="foot">译文与结构分析 © 圣经原文辅读，<a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hans">CC BY 4.0</a> · <a href="../../about/">关于、数据来源与许可</a> · <a href="../../changelog/">更新记录</a></footer>
+<script src="data.js?v=c9418846" defer></script>
+<script src="../../assets/books.js?v=23d9fbca" defer></script>
+<script src="../../assets/site.js?v=838d3d51" defer></script>
+</body>
+</html>

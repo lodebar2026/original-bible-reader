@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>传道书 2 · 圣经原文辅读</title>
+<meta name="description" content="传道书第 2 章：原文与中文对照、句子结构图">
+<link rel="icon" href="data:,">
+<script>try { document.documentElement.dataset.theme = localStorage.getItem('bs-theme') || ''; } catch (e) {}</script>
+<link rel="stylesheet" href="../../assets/diagram.css?v=e1739eba">
+<link rel="stylesheet" href="../../assets/site.css?v=edf19943">
+</head>
+<body class="mode-read read-rows" data-root="../../" data-book="ecclesiastes" data-chapter="2">
+<header id="top">
+  <div class="top-side top-left">
+    <a class="site-name" href="../../genesis/1/">圣经原文辅读</a>
+    <a href="../../about/">关于</a>
+    <a href="../../changelog/">更新记录</a>
+  </div>
+  <div class="top-center">
+    <div id="refPicker" class="ref-picker">
+      <a id="refPrev" href="../1/" aria-label="上一章" title="上一章 · 传道书 1"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></a>
+      <a id="refBtn" href="../" title="选择书卷与章"><span id="refBook">传道书</span><span id="refChapter">2</span></a>
+      <a id="refNext" href="../3/" aria-label="下一章" title="下一章 · 传道书 3"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a>
+      <div id="refPop" class="ref-pop" hidden></div>
+    </div>
+    <a class="state unreviewed" href="../../about/#review" data-review="unreviewed" title="AI 译稿，未经人工审校">未审校</a>
+    <div id="modeSwitch" class="seg" role="group" aria-label="界面模式" hidden>
+      <button type="button" data-mode="read" aria-pressed="true" title="只看原文与译文">对照阅读</button>
+      <button type="button" data-mode="diagram" aria-pressed="false" title="只看结构图">结构图</button>
+    </div>
+  </div>
+  <div class="top-side top-right">
+    <div id="layoutSwitch" class="seg" role="group" aria-label="对照排版" hidden>
+      <button type="button" data-layout="rows" aria-pressed="true" title="每节原文在上、译文在下">逐节</button>
+      <button type="button" data-layout="cols" aria-pressed="false" title="原文、译文左右两栏，各按段落排">左右</button>
+      <button type="button" data-layout="zh" aria-pressed="false" title="只看译文">译文</button>
+    </div>
+    <button type="button" id="themeToggle" class="icon-btn" title="切换到黑夜模式" aria-pressed="false" hidden></button>
+    <div class="settings" id="settings" hidden>
+      <button type="button" id="settingsBtn" class="icon-btn" title="设置" aria-haspopup="true" aria-expanded="false"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button>
+      <div id="settingsPop" class="settings-pop" hidden>
+        <div class="set-sect">结构图</div>
+        <div id="settingsDiagram" class="set-group"></div>
+      </div>
+    </div>
+  </div>
+</header>
+<h1 class="sr-only">传道书 第 2 章</h1>
+<div id="reader" class="bs-diagram ot">
+  <main>
+    <section class="card" id="textCard"><div id="rows" class="rows">
+<div class="ptitle">试过喜乐也是虚空</div>
+<div class="vrow" id="v1" data-bcv="21002001"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="21002001">1</span>אָמַ֤רְתִּֽי אֲנִי֙ בְּלִבִּ֔י לְכָה־נָּ֛א אֲנַסְּכָ֛ה בְשִׂמְחָ֖ה וּרְאֵ֣ה בְט֑וֹב וְהִנֵּ֥ה גַם־ה֖וּא הָֽבֶל׃ </div><div class="vzh trans">我在心里说：“来吧，我要用喜乐试验你，你看看美好<span class="added">的</span><span class="added">事</span>吧！”看哪，这也是虚空。</div></div>
+<div class="vrow" id="v2" data-bcv="21002002"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="21002002">2</span>לִשְׂח֖וֹק אָמַ֣רְתִּי מְהוֹלָ֑ל וּלְשִׂמְחָ֖ה מַה־זֹּ֥ה עֹשָֽׂה׃ </div><div class="vzh trans">论到嬉笑，我说：“这是疯狂。”论到喜乐，<span class="added">我说</span>：“这做得了什么呢？”</div></div>
+<div class="vrow" id="v3" data-bcv="21002003"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="21002003">3</span>תַּ֣רְתִּי בְלִבִּ֔י לִמְשׁ֥וֹךְ בַּיַּ֖יִן אֶת־בְּשָׂרִ֑י וְלִבִּ֞י נֹהֵ֤ג בַּֽחָכְמָה֙ וְלֶאֱחֹ֣ז בְּסִכְל֔וּת עַ֣ד אֲשֶׁר־אֶרְאֶ֗ה אֵי־זֶ֨ה ט֜וֹב לִבְנֵ֤י הָאָדָם֙ אֲשֶׁ֤ר יַעֲשׂוּ֙ תַּ֣חַת הַשָּׁמַ֔יִם מִסְפַּ֖ר יְמֵ֥י חַיֵּיהֶֽם׃ </div><div class="vzh trans">我在心里探察怎样用酒牵引我的肉体，我的心却正用智慧引导<span class="added">我</span>，又怎样抓住愚昧，直到我看见世人在天之下、在他们生命有数的日子里，做什么才是美好的。</div></div>
+<div class="vrow" id="v4" data-bcv="21002004"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="21002004">4</span>הִגְדַּ֖לְתִּי מַעֲשָׂ֑י בָּנִ֤יתִי לִי֙ בָּתִּ֔ים נָטַ֥עְתִּי לִ֖י כְּרָמִֽים׃ </div><div class="vzh trans">我扩大我的工程：我为自己建造了房屋，为自己栽种了葡萄园；</div></div>
+<div class="vrow" id="v5" data-bcv="21002005"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="21002005">5</span>עָשִׂ֣יתִי לִ֔י גַּנּ֖וֹת וּפַרְדֵּסִ֑ים וְנָטַ֥עְתִּי בָהֶ֖ם עֵ֥ץ כָּל־פֶּֽרִי׃ </div><div class="vzh trans">我为自己造了园子和林苑，在其中栽种了结各样果子的树木；</div></div>
+<div class="vrow" id="v6" data-bcv="21002006"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="21002006">6</span>עָשִׂ֥יתִי לִ֖י בְּרֵכ֣וֹת מָ֑יִם לְהַשְׁק֣וֹת מֵהֶ֔ם יַ֖עַר צוֹמֵ֥חַ עֵצִֽים׃ </div><div class="vzh trans">我为自己造了水池，好用他们浇灌正长出树木的林子。</div></div>
+<div class="vrow" id="v7" data-bcv="21002007"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="21002007">7</span>קָנִ֙יתִי֙ עֲבָדִ֣ים וּשְׁפָח֔וֹת וּבְנֵי־בַ֖יִת הָ֣יָה לִ֑י גַּ֣ם מִקְנֶה֩ בָקָ֨ר וָצֹ֤אן הַרְבֵּה֙ הָ֣יָה לִ֔י מִכֹּ֛ל שֶֽׁהָי֥וּ לְפָנַ֖י בִּירוּשָׁלָֽ͏ִם׃ </div><div class="vzh trans">我买了仆人和婢女，也有家中生的<span class="added">仆人</span>；我还有许多牲畜——牛群和羊群，胜过在我以前在耶路撒冷的一切人。</div></div>
+<div class="vrow" id="v8" data-bcv="21002008"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="21002008">8</span>כָּנַ֤סְתִּי לִי֙ גַּם־כֶּ֣סֶף וְזָהָ֔ב וּסְגֻלַּ֥ת מְלָכִ֖ים וְהַמְּדִינ֑וֹת עָשִׂ֨יתִי לִ֜י שָׁרִ֣ים וְשָׁר֗וֹת וְתַעֲנוּגֹ֛ת בְּנֵ֥י הָאָדָ֖ם שִׁדָּ֥ה וְשִׁדּֽוֹת׃ </div><div class="vzh trans">我还为自己积聚了银子和金子，以及众王和各省的珍宝；我为自己得了男歌手和女歌手，还有世人的欢愉——妃嫔和众妃嫔。</div></div>
+<div class="vrow" id="v9" data-bcv="21002009"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="21002009">9</span>וְגָדַ֣לְתִּי וְהוֹסַ֔פְתִּי מִכֹּ֛ל שֶׁהָיָ֥ה לְפָנַ֖י בִּירוּשָׁלָ֑͏ִם אַ֥ף חָכְמָתִ֖י עָ֥מְדָה לִּֽי׃ </div><div class="vzh trans">我变得强大，并且增多，胜过在我以前在耶路撒冷的一切人；我的智慧也仍留在我这里。</div></div>
+<div class="vrow" id="v10" data-bcv="21002010"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="21002010">10</span>וְכֹל֙ אֲשֶׁ֣ר שָֽׁאֲל֣וּ עֵינַ֔י לֹ֥א אָצַ֖לְתִּי מֵהֶ֑ם לֹֽא־מָנַ֨עְתִּי אֶת־לִבִּ֜י מִכָּל־שִׂמְחָ֗ה כִּֽי־לִבִּ֤י שָׂמֵ֙חַ֙ מִכָּל־עֲמָלִ֔י וְזֶֽה־הָיָ֥ה חֶלְקִ֖י מִכָּל־עֲמָלִֽי׃ </div><div class="vzh trans">我眼睛所求的一切，我都没有扣下不给他们；我没有拦阻我的心得到任何喜乐，因为我的心从我的一切劳碌中得喜乐，这是我从我的一切劳碌中得的份。</div></div>
+<div class="vrow" id="v11" data-bcv="21002011"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="21002011">11</span>וּפָנִ֣יתִֽי אֲנִ֗י בְּכָל־מַעֲשַׂי֙ שֶֽׁעָשׂ֣וּ יָדַ֔י וּבֶֽעָמָ֖ל שֶׁעָמַ֣לְתִּי לַעֲשׂ֑וֹת וְהִנֵּ֨ה הַכֹּ֥ל הֶ֙בֶל֙ וּרְע֣וּת ר֔וּחַ וְאֵ֥ין יִתְר֖וֹן תַּ֥חַת הַשָּֽׁמֶשׁ׃ </div><div class="vzh trans">我转而面对我手所做的一切作为，以及我为做<span class="added">这些事</span>而劳碌的劳碌，看哪，一切都是虚空，都是追风，在日光之下没有益处。</div></div>
+<div class="ptitle">智慧人和愚昧人一样死去</div>
+<div class="vrow" id="v12" data-bcv="21002012"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="21002012">12</span>וּפָנִ֤יתִֽי אֲנִי֙ לִרְא֣וֹת חָכְמָ֔ה וְהוֹלֵל֖וֹת וְסִכְל֑וּת כִּ֣י׀ מֶ֣ה הָאָדָ֗ם שֶׁיָּבוֹא֙ אַחֲרֵ֣י הַמֶּ֔לֶךְ אֵ֥ת אֲשֶׁר־כְּבָ֖ר עָשֽׂוּהוּ׃ </div><div class="vzh trans">我又转而去看智慧、狂妄和愚昧。因为在王以后来的人，<span class="added">还能做</span>什么呢？<span class="added">不过是人</span>早已做过的。</div></div>
+<div class="vrow" id="v13" data-bcv="21002013"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="21002013">13</span>וְרָאִ֣יתִי אָ֔נִי שֶׁיֵּ֥שׁ יִתְר֛וֹן לַֽחָכְמָ֖ה מִן־הַסִּכְל֑וּת כִּֽיתְר֥וֹן הָא֖וֹר מִן־הַחֹֽשֶׁךְ׃ </div><div class="vzh trans">我看见智慧比愚昧有益处，正如光比黑暗有益处。</div></div>
+<div class="vrow" id="v14" data-bcv="21002014"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="21002014">14</span>הֶֽחָכָם֙ עֵינָ֣יו בְּרֹאשׁ֔וֹ <br><span class="cl"></span>וְהַכְּסִ֖יל בַּחֹ֣שֶׁךְ הוֹלֵ֑ךְ וְיָדַ֣עְתִּי גַם־אָ֔נִי שֶׁמִּקְרֶ֥ה אֶחָ֖ד יִקְרֶ֥ה אֶת־כֻּלָּֽם׃ </div><div class="vzh trans">智慧人的眼睛在他头上，<br><span class="cl"></span>愚昧人却在黑暗中行走。</div></div>
+<div class="vrow" id="v15" data-bcv="21002015"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="21002015">15</span>וְאָמַ֨רְתִּֽי אֲנִ֜י בְּלִבִּ֗י כְּמִקְרֵ֤ה הַכְּסִיל֙ גַּם־אֲנִ֣י יִקְרֵ֔נִי וְלָ֧מָּה חָכַ֛מְתִּי אֲנִ֖י אָ֣ז יוֹתֵ֑ר וְדִבַּ֣רְתִּי בְלִבִּ֔י שֶׁגַּם־זֶ֖ה הָֽבֶל׃ </div><div class="vzh trans">我就在心里说：“愚昧人的遭遇也要临到我，那么我为什么格外有智慧呢？”于是我在心里讲这也是虚空。</div></div>
+<div class="vrow" id="v16" data-bcv="21002016"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="21002016">16</span>כִּי֩ אֵ֨ין זִכְר֧וֹן לֶחָכָ֛ם עִֽם־הַכְּסִ֖יל לְעוֹלָ֑ם בְּשֶׁכְּבָ֞ר הַיָּמִ֤ים הַבָּאִים֙ הַכֹּ֣ל נִשְׁכָּ֔ח וְאֵ֛יךְ יָמ֥וּת הֶחָכָ֖ם עִֽם־הַכְּסִֽיל׃ </div><div class="vzh trans">因为智慧人和愚昧人一样，永远没有<span class="added">人</span>纪念，在要来的日子里，一切都早已被忘记。智慧人怎么竟和愚昧人一样死去！</div></div>
+<div class="vrow" id="v17" data-bcv="21002017"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="21002017">17</span>וְשָׂנֵ֙אתִי֙ אֶת־הַ֣חַיִּ֔ים כִּ֣י רַ֤ע עָלַי֙ הַֽמַּעֲשֶׂ֔ה שֶׁנַּעֲשָׂ֖ה תַּ֣חַת הַשָּׁ֑מֶשׁ כִּֽי־הַכֹּ֥ל הֶ֖בֶל וּרְע֥וּת רֽוּחַ׃ </div><div class="vzh trans">我就恨恶生命，因为在日光之下所做的作为，对我来说是恶劣的；因为一切都是虚空，都是追风。</div></div>
+<div class="ptitle">劳碌所得留给后人</div>
+<div class="vrow" id="v18" data-bcv="21002018"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="21002018">18</span>וְשָׂנֵ֤אתִֽי אֲנִי֙ אֶת־כָּל־עֲמָלִ֔י שֶׁאֲנִ֥י עָמֵ֖ל תַּ֣חַת הַשָּׁ֑מֶשׁ שֶׁ֣אַנִּיחֶ֔נּוּ לָאָדָ֖ם שֶׁיִּהְיֶ֥ה אַחֲרָֽי׃ </div><div class="vzh trans">我又恨恶我的一切劳碌，就是我在日光之下所劳碌的。我要把他留给在我以后的人。</div></div>
+<div class="vrow" id="v19" data-bcv="21002019"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="21002019">19</span>וּמִ֣י יוֹדֵ֗עַ הֶֽחָכָ֤ם יִהְיֶה֙ א֣וֹ סָכָ֔ל וְיִשְׁלַט֙ בְּכָל־עֲמָלִ֔י שֶֽׁעָמַ֥לְתִּי וְשֶׁחָכַ֖מְתִּי תַּ֣חַת הַשָּׁ֑מֶשׁ גַּם־זֶ֖ה הָֽבֶל׃ </div><div class="vzh trans">谁知道他会是智慧人，还是愚拙人呢？他却要掌管我的一切劳碌，就是我所劳碌的，也是我在日光之下用智慧行事<span class="added">得来</span>的。这也是虚空。</div></div>
+<div class="vrow" id="v20" data-bcv="21002020"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="21002020">20</span>וְסַבּ֥וֹתִֽי אֲנִ֖י לְיַאֵ֣שׁ אֶת־לִבִּ֑י עַ֚ל כָּל־הֶ֣עָמָ֔ל שֶׁעָמַ֖לְתִּי תַּ֥חַת הַשָּֽׁמֶשׁ׃ </div><div class="vzh trans">于是我转过来，使我的心对我在日光之下所劳碌的一切劳碌绝望。</div></div>
+<div class="vrow" id="v21" data-bcv="21002021"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="21002021">21</span>כִּי־יֵ֣שׁ אָדָ֗ם שֶׁעֲמָל֛וֹ בְּחָכְמָ֥ה וּבְדַ֖עַת וּבְכִשְׁר֑וֹן וּלְאָדָ֞ם שֶׁלֹּ֤א עָֽמַל־בּוֹ֙ יִתְּנֶ֣נּוּ חֶלְק֔וֹ גַּם־זֶ֥ה הֶ֖בֶל וְרָעָ֥ה רַבָּֽה׃ </div><div class="vzh trans">因为有人，他的劳碌是凭着智慧、知识和技能，却要把他给没有为此劳碌的人，作他的份。这也是虚空，是大祸患。</div></div>
+<div class="vrow" id="v22" data-bcv="21002022"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="21002022">22</span>כִּ֠י מֶֽה־הֹוֶ֤ה לָֽאָדָם֙ בְּכָל־עֲמָל֔וֹ וּבְרַעְי֖וֹן לִבּ֑ו שְׁה֥וּא עָמֵ֖ל תַּ֥חַת הַשָּֽׁמֶשׁ׃ </div><div class="vzh trans">因为人从他在日光之下所劳碌的一切劳碌和他心的捕捉中，得到什么呢？</div></div>
+<div class="vrow" id="v23" data-bcv="21002023"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="21002023">23</span>כִּ֧י כָל־יָמָ֣יו מַכְאֹבִ֗ים וָכַ֙עַס֙ עִנְיָנ֔וֹ גַּם־בַּלַּ֖יְלָה לֹא־שָׁכַ֣ב לִבּ֑וֹ גַּם־זֶ֖ה הֶ֥בֶל הֽוּא׃ </div><div class="vzh trans">因为他一切的日子都是痛苦，他的差事是烦恼，连夜里他的心也不歇息。这也是虚空。</div></div>
+<div class="vrow" id="v24" data-bcv="21002024"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="21002024">24</span>אֵֽין־ט֤וֹב בָּאָדָם֙ שֶׁיֹּאכַ֣ל וְשָׁתָ֔ה וְהֶרְאָ֧ה אֶת־נַפְשׁ֛וֹ ט֖וֹב בַּעֲמָל֑וֹ גַּם־זֹה֙ רָאִ֣יתִי אָ֔נִי כִּ֛י מִיַּ֥ד הָאֱלֹהִ֖ים הִֽיא׃ </div><div class="vzh trans">人没有<span class="added">比这更</span>美好的：吃，喝，又让他自己在他的劳碌中看见美好。我看见这<span class="added">事</span>也是出于那位神的手。</div></div>
+<div class="vrow" id="v25" data-bcv="21002025"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="21002025">25</span>כִּ֣י מִ֥י יֹאכַ֛ל וּמִ֥י יָח֖וּשׁ ח֥וּץ מִמֶּֽנִּי׃ </div><div class="vzh trans">因为除了我以外，谁能吃，谁能享受呢？</div></div>
+<div class="vrow" id="v26" data-bcv="21002026"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="21002026">26</span>כִּ֤י לְאָדָם֙ שֶׁטּ֣וֹב לְפָנָ֔יו נָתַ֛ן חָכְמָ֥ה וְדַ֖עַת וְשִׂמְחָ֑ה וְלַחוֹטֶא֩ נָתַ֨ן עִנְיָ֜ן לֶאֱס֣וֹף וְלִכְנ֗וֹס לָתֵת֙ לְטוֹב֙ לִפְנֵ֣י הָֽאֱלֹהִ֔ים גַּם־זֶ֥ה הֶ֖בֶל וּרְע֥וּת רֽוּחַ׃ </div><div class="vzh trans">因为<span class="added">神</span>把智慧、知识和喜乐给在他面前美好的人，却把差事给犯罪的人，让他收集，积聚，好把<span class="added">这些</span>给在那位神面前美好的人。这也是虚空，是追风。</div></div>
+    </div></section>
+  </main>
+</div>
+<div id="feedback" data-feedback="none" data-chapter="ecclesiastes/2" data-version="1" hidden></div>
+
+<footer class="foot">译文与结构分析 © 圣经原文辅读，<a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hans">CC BY 4.0</a> · <a href="../../about/">关于、数据来源与许可</a> · <a href="../../changelog/">更新记录</a></footer>
+<script src="data.js?v=b83adfc6" defer></script>
+<script src="../../assets/books.js?v=23d9fbca" defer></script>
+<script src="../../assets/site.js?v=838d3d51" defer></script>
+</body>
+</html>

@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>创世记 18 · 圣经原文辅读</title>
+<meta name="description" content="创世记第 18 章：原文与中文对照、句子结构图">
+<link rel="icon" href="data:,">
+<script>try { document.documentElement.dataset.theme = localStorage.getItem('bs-theme') || ''; } catch (e) {}</script>
+<link rel="stylesheet" href="../../assets/diagram.css?v=e1739eba">
+<link rel="stylesheet" href="../../assets/site.css?v=edf19943">
+</head>
+<body class="mode-read read-rows" data-root="../../" data-book="genesis" data-chapter="18">
+<header id="top">
+  <div class="top-side top-left">
+    <a class="site-name" href="../../genesis/1/">圣经原文辅读</a>
+    <a href="../../about/">关于</a>
+    <a href="../../changelog/">更新记录</a>
+  </div>
+  <div class="top-center">
+    <div id="refPicker" class="ref-picker">
+      <a id="refPrev" href="../17/" aria-label="上一章" title="上一章 · 创世记 17"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></a>
+      <a id="refBtn" href="../" title="选择书卷与章"><span id="refBook">创世记</span><span id="refChapter">18</span></a>
+      <a id="refNext" href="../19/" aria-label="下一章" title="下一章 · 创世记 19"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a>
+      <div id="refPop" class="ref-pop" hidden></div>
+    </div>
+    <a class="state unreviewed" href="../../about/#review" data-review="unreviewed" title="AI 译稿，未经人工审校">未审校</a>
+    <div id="modeSwitch" class="seg" role="group" aria-label="界面模式" hidden>
+      <button type="button" data-mode="read" aria-pressed="true" title="只看原文与译文">对照阅读</button>
+      <button type="button" data-mode="diagram" aria-pressed="false" title="只看结构图">结构图</button>
+    </div>
+  </div>
+  <div class="top-side top-right">
+    <div id="layoutSwitch" class="seg" role="group" aria-label="对照排版" hidden>
+      <button type="button" data-layout="rows" aria-pressed="true" title="每节原文在上、译文在下">逐节</button>
+      <button type="button" data-layout="cols" aria-pressed="false" title="原文、译文左右两栏，各按段落排">左右</button>
+      <button type="button" data-layout="zh" aria-pressed="false" title="只看译文">译文</button>
+    </div>
+    <button type="button" id="themeToggle" class="icon-btn" title="切换到黑夜模式" aria-pressed="false" hidden></button>
+    <div class="settings" id="settings" hidden>
+      <button type="button" id="settingsBtn" class="icon-btn" title="设置" aria-haspopup="true" aria-expanded="false"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button>
+      <div id="settingsPop" class="settings-pop" hidden>
+        <div class="set-sect">结构图</div>
+        <div id="settingsDiagram" class="set-group"></div>
+      </div>
+    </div>
+  </div>
+</header>
+<h1 class="sr-only">创世记 第 18 章</h1>
+<div id="reader" class="bs-diagram ot">
+  <main>
+    <section class="card" id="textCard"><div id="rows" class="rows">
+<div class="vrow" id="v1" data-bcv="1018001"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1018001">1</span>וַיֵּרָ֤א אֵלָיו֙ יְהוָ֔ה בְּאֵלֹנֵ֖י מַמְרֵ֑א וְה֛וּא יֹשֵׁ֥ב פֶּֽתַח־הָאֹ֖הֶל כְּחֹ֥ם הַיּֽוֹם׃ </div><div class="vzh trans">耶和华在幔利橡树那里向他显现，那时他正坐在帐棚门口，正值白天炎热的时候。</div></div>
+<div class="vrow" id="v2" data-bcv="1018002"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1018002">2</span>וַיִּשָּׂ֤א עֵינָיו֙ וַיַּ֔רְא וְהִנֵּה֙ שְׁלֹשָׁ֣ה אֲנָשִׁ֔ים נִצָּבִ֖ים עָלָ֑יו וַיַּ֗רְא וַיָּ֤רָץ לִקְרָאתָם֙ מִפֶּ֣תַח הָאֹ֔הֶל וַיִּשְׁתַּ֖חוּ אָֽרְצָה׃ </div><div class="vzh trans">他举目看见，看哪，有三个人正站立在他对面。他一看见，就从帐棚门口跑去迎接他们，在地上下拜。</div></div>
+<div class="vrow" id="v3" data-bcv="1018003"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1018003">3</span>וַיֹּאמַ֑ר אֲדֹנָ֗י אִם־נָ֨א מָצָ֤אתִי חֵן֙ בְּעֵינֶ֔יךָ אַל־נָ֥א תַעֲבֹ֖ר מֵעַ֥ל עַבְדֶּֽךָ׃ </div><div class="vzh trans">他说：“我主啊，我若在你眼中蒙恩，就不要从你仆人这里经过吧。</div></div>
+<div class="vrow" id="v4" data-bcv="1018004"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1018004">4</span>יֻקַּֽח־נָ֣א מְעַט־מַ֔יִם וְרַחֲצ֖וּ רַגְלֵיכֶ֑ם וְהִֽשָּׁעֲנ֖וּ תַּ֥חַת הָעֵֽץ׃ </div><div class="vzh trans">这就让人取一点水来，洗洗你们的脚，并在树下歇息；</div></div>
+<div class="vrow" id="v5" data-bcv="1018005"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1018005">5</span>וְאֶקְחָ֨ה פַת־לֶ֜חֶם וְסַעֲד֤וּ לִבְּכֶם֙ אַחַ֣ר תַּעֲבֹ֔רוּ כִּֽי־עַל־כֵּ֥ן עֲבַרְתֶּ֖ם עַֽל־עַבְדְּכֶ֑ם וַיֹּ֣אמְר֔וּ כֵּ֥ן תַּעֲשֶׂ֖ה כַּאֲשֶׁ֥ר דִּבַּֽרְתָּ׃ </div><div class="vzh trans">我去取一点饼来，好恢复你们的心力，之后你们再经过，你们既然经过你们仆人这里。”他们说：“照你所讲的，你就这样做吧。”</div></div>
+<div class="vrow" id="v6" data-bcv="1018006"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1018006">6</span>וַיְמַהֵ֧ר אַבְרָהָ֛ם הָאֹ֖הֱלָה אֶל־שָׂרָ֑ה וַיֹּ֗אמֶר מַהֲרִ֞י שְׁלֹ֤שׁ סְאִים֙ קֶ֣מַח סֹ֔לֶת ל֖וּשִׁי וַעֲשִׂ֥י עֻגֽוֹת׃ </div><div class="vzh trans">亚伯拉罕赶快进到帐棚里，到撒拉那里，说：“赶快，揉三细亚细面粉，做些烤饼。”</div></div>
+<div class="vrow" id="v7" data-bcv="1018007"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1018007">7</span>וְאֶל־הַבָּקָ֖ר רָ֣ץ אַבְרָהָ֑ם וַיִּקַּ֨ח בֶּן־בָּקָ֜ר רַ֤ךְ וָטוֹב֙ וַיִּתֵּ֣ן אֶל־הַנַּ֔עַר וַיְמַהֵ֖ר לַעֲשׂ֥וֹת אֹתֽוֹ׃ </div><div class="vzh trans">亚伯拉罕又跑到牛群那里，带了又嫩又好的牛犊，交给那少年人，<span class="added">那仆人</span>就赶快预备他。</div></div>
+<div class="vrow" id="v8" data-bcv="1018008"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1018008">8</span>וַיִּקַּ֨ח חֶמְאָ֜ה וְחָלָ֗ב וּבֶן־הַבָּקָר֙ אֲשֶׁ֣ר עָשָׂ֔ה וַיִּתֵּ֖ן לִפְנֵיהֶ֑ם וְהֽוּא־עֹמֵ֧ד עֲלֵיהֶ֛ם תַּ֥חַת הָעֵ֖ץ וַיֹּאכֵֽלוּ׃ </div><div class="vzh trans"><span class="added">亚伯拉罕</span>又取了乳酪、奶和他所预备的牛犊，摆在他们面前；他正站在他们旁边的树下，他们就吃了。</div></div>
+<div class="vrow" id="v9" data-bcv="1018009"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1018009">9</span>וַיֹּאמְר֣וּ אֵׄלָׄ֔יׄוׄ אַיֵּ֖ה שָׂרָ֣ה אִשְׁתֶּ֑ךָ וַיֹּ֖אמֶר הִנֵּ֥ה בָאֹֽהֶל׃ </div><div class="vzh trans">他们对他说：“你妻子撒拉在哪里？”他说：“看哪，<span class="added">她</span>在帐棚里。”</div></div>
+<div class="vrow" id="v10" data-bcv="1018010"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1018010">10</span>וַיֹּ֗אמֶר שׁ֣וֹב אָשׁ֤וּב אֵלֶ֙יךָ֙ כָּעֵ֣ת חַיָּ֔ה וְהִנֵּה־בֵ֖ן לְשָׂרָ֣ה אִשְׁתֶּ֑ךָ וְשָׂרָ֥ה שֹׁמַ֛עַת פֶּ֥תַח הָאֹ֖הֶל וְה֥וּא אַחֲרָֽיו׃ </div><div class="vzh trans"><span class="added">其中一位</span>说：“到明年这时候，我必定回到你这里，看哪，你妻子撒拉要有儿子。”那时撒拉正在帐棚门口听，<span class="added">那门口</span>在他后面。</div></div>
+<div class="vrow" id="v11" data-bcv="1018011"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1018011">11</span>וְאַבְרָהָ֤ם וְשָׂרָה֙ זְקֵנִ֔ים בָּאִ֖ים בַּיָּמִ֑ים חָדַל֙ לִהְי֣וֹת לְשָׂרָ֔ה אֹ֖רַח כַּנָּשִֽׁים׃ </div><div class="vzh trans">亚伯拉罕和撒拉年老，上了年纪，撒拉不再有女人们那样的常例。</div></div>
+<div class="vrow" id="v12" data-bcv="1018012"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1018012">12</span>וַתִּצְחַ֥ק שָׂרָ֖ה בְּקִרְבָּ֣הּ לֵאמֹ֑ר אַחֲרֵ֤י בְלֹתִי֙ הֽ͏ָיְתָה־לִּ֣י עֶדְנָ֔ה וֽ͏ַאדֹנִ֖י זָקֵֽן׃ </div><div class="vzh trans">于是撒拉在心里笑，说：“我衰老之后，我还会有欢愉，而且我主也老了吗？”</div></div>
+<div class="vrow" id="v13" data-bcv="1018013"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1018013">13</span>וַיֹּ֥אמֶר יְהוָ֖ה אֶל־אַבְרָהָ֑ם לָ֣מָּה זֶּה֩ צָחֲקָ֨ה שָׂרָ֜ה לֵאמֹ֗ר הַאַ֥ף אֻמְנָ֛ם אֵלֵ֖ד וַאֲנִ֥י זָקַֽנְתִּי׃ </div><div class="vzh trans">耶和华对亚伯拉罕说：“撒拉为什么这样笑，说：‘我果真要生<span class="added">孩子</span>，而我已经老了吗？’</div></div>
+<div class="vrow" id="v14" data-bcv="1018014"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1018014">14</span>הֲיִפָּלֵ֥א מֵיְהוָ֖ה דָּבָ֑ר לַמּוֹעֵ֞ד אָשׁ֥וּב אֵלֶ֛יךָ כָּעֵ֥ת חַיָּ֖ה וּלְשָׂרָ֥ה בֵֽן׃ </div><div class="vzh trans">在耶和华岂有难成的事吗？到那时候，到明年这时候，我要回到你这里，撒拉要有儿子。”</div></div>
+<div class="vrow" id="v15" data-bcv="1018015"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1018015">15</span>וַתְּכַחֵ֨שׁ שָׂרָ֧ה׀ לֵאמֹ֛ר לֹ֥א צָחַ֖קְתִּי כִּ֣י׀ יָרֵ֑אָה וַיֹּ֥אמֶ֥ר׀ לֹ֖א כִּ֥י צָחָֽקְתְּ׃ </div><div class="vzh trans">撒拉否认，说：“我没有笑。”因为她畏惧了。他说：“不，妳确实笑了。”</div></div>
+<div class="vrow" id="v16" data-bcv="1018016"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1018016">16</span>וַיָּקֻ֤מוּ מִשָּׁם֙ הֽ͏ָאֲנָשִׁ֔ים וַיַּשְׁקִ֖פוּ עַל־פְּנֵ֣י סְדֹ֑ם וְאַ֨בְרָהָ֔ם הֹלֵ֥ךְ עִמָּ֖ם לְשַׁלְּחָֽם׃ </div><div class="vzh trans">那些人从那里起来，朝所多玛那边俯视，亚伯拉罕正和他们一起走，为他们送行。</div></div>
+<div class="vrow" id="v17" data-bcv="1018017"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1018017">17</span>וַֽיהֹוָ֖ה אָמָ֑ר הֽ͏ַמְכַסֶּ֤ה אֲנִי֙ מֽ͏ֵאַבְרָהָ֔ם אֲשֶׁ֖ר אֲנִ֥י עֹשֶֽׂה׃ </div><div class="vzh trans">耶和华说：“我岂能向亚伯拉罕隐瞒我所要做的呢？</div></div>
+<div class="vrow" id="v18" data-bcv="1018018"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1018018">18</span>וְאַ֨בְרָהָ֔ם הָי֧וֹ יִֽהְיֶ֛ה לְג֥וֹי גָּד֖וֹל וְעָצ֑וּם וְנִ֨בְרְכוּ ב֔וֹ כֹּ֖ל גּוֹיֵ֥י הָאָֽרֶץ׃ </div><div class="vzh trans">亚伯拉罕必定成为又大又强的国，地上所有的民族都要因他得福。</div></div>
+<div class="vrow" id="v19" data-bcv="1018019"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1018019">19</span>כִּ֣י יְדַעְתִּ֗יו לְמַעַן֩ אֲשֶׁ֨ר יְצַוֶּ֜ה אֶת־בָּנָ֤יו וְאֶת־בֵּיתוֹ֙ אַחֲרָ֔יו וְשָֽׁמְרוּ֙ דֶּ֣רֶךְ יְהוָ֔ה לַעֲשׂ֥וֹת צְדָקָ֖ה וּמִשְׁפָּ֑ט לְמַ֗עַן הָבִ֤יא יְהוָה֙ עַל־אַבְרָהָ֔ם אֵ֥ת אֲשֶׁר־דִּבֶּ֖ר עָלָֽיו׃ </div><div class="vzh trans">因为我拣选了他，为要他命令在他之后的子孙和他的家，使他们遵守耶和华的道，去行公义和公正，好使耶和华将他曾论到<span class="added">亚伯拉罕</span>所讲的带给亚伯拉罕。”</div></div>
+<div class="vrow" id="v20" data-bcv="1018020"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1018020">20</span>וַיֹּ֣אמֶר יְהוָ֔ה זַעֲקַ֛ת סְדֹ֥ם וַעֲמֹרָ֖ה כִּי־רָ֑בָּה וְחַ֨טָּאתָ֔ם כִּ֥י כָבְדָ֖ה מְאֹֽד׃ </div><div class="vzh trans">耶和华说：“所多玛和蛾摩拉的呼声实在太大，他们的罪也实在非常沉重。</div></div>
+<div class="vrow" id="v21" data-bcv="1018021"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1018021">21</span>אֵֽרֲדָה־נָּ֣א וְאֶרְאֶ֔ה הַכְּצַעֲקָתָ֛הּ הַבָּ֥אָה אֵלַ֖י עָשׂ֣וּ׀ כָּלָ֑ה וְאִם־לֹ֖א אֵדָֽעָה׃ </div><div class="vzh trans">我这就下去，看看他们所做的，是不是全然像那来到我这里的呼声一样；如果不是，我也要知道。”</div></div>
+<div class="ptitle">亚伯拉罕为所多玛求情</div>
+<div class="vrow" id="v22" data-bcv="1018022"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1018022">22</span>וַיִּפְנ֤וּ מִשָּׁם֙ הֽ͏ָאֲנָשִׁ֔ים וַיֵּלְכ֖וּ סְדֹ֑מָה וְאַ֨בְרָהָ֔ם עוֹדֶ֥נּוּ עֹמֵ֖ד לִפְנֵ֥י יְהוָֽה׃ </div><div class="vzh trans">那些人转身离开那里，到所多玛去；亚伯拉罕却仍然站在耶和华面前。</div></div>
+<div class="vrow" id="v23" data-bcv="1018023"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1018023">23</span>וַיִּגַּ֥שׁ אַבְרָהָ֖ם וַיֹּאמַ֑ר הַאַ֣ף תִּסְפֶּ֔ה צַדִּ֖יק עִם־רָשָֽׁע׃ </div><div class="vzh trans">亚伯拉罕靠近，说：“你真的要将公义的人与邪恶的人一同消灭吗？</div></div>
+<div class="vrow" id="v24" data-bcv="1018024"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1018024">24</span>אוּלַ֥י יֵ֛שׁ חֲמִשִּׁ֥ים צַדִּיקִ֖ם בְּת֣וֹךְ הָעִ֑יר הַאַ֤ף תִּסְפֶּה֙ וְלֹא־תִשָּׂ֣א לַמָּק֔וֹם לְמַ֛עַן חֲמִשִּׁ֥ים הַצַּדִּיקִ֖ם אֲשֶׁ֥ר בְּקִרְבָּֽהּ׃ </div><div class="vzh trans">假如那城中间有五十个公义的人，你真的要消灭<span class="added">那城</span>，而不为了在<span class="added">城</span>里面那五十个公义的人饶恕那地方吗？”</div></div>
+<div class="vrow" id="v25" data-bcv="1018025"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1018025">25</span>חָלִ֨לָה לְּךָ֜ מֵעֲשֹׂ֣ת׀ כַּדָּבָ֣ר הַזֶּ֗ה לְהָמִ֤ית צַדִּיק֙ עִם־רָשָׁ֔ע וְהָיָ֥ה כַצַדִּ֖יק כָּרָשָׁ֑ע חָלִ֣לָה לָּ֔ךְ הֲשֹׁפֵט֙ כָּל־הָאָ֔רֶץ לֹ֥א יַעֲשֶׂ֖ה מִשְׁפָּֽט׃ </div><div class="vzh trans">你绝不至于做这样的事，将公义的人与邪恶的人一同处死，以致公义的人如同邪恶的人一样；你绝不至于<span class="added">这样</span>！审判全地的岂不行公正吗？”</div></div>
+<div class="vrow" id="v26" data-bcv="1018026"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1018026">26</span>וַיֹּ֣אמֶר יְהוָ֔ה אִם־אֶמְצָ֥א בִסְדֹ֛ם חֲמִשִּׁ֥ים צַדִּיקִ֖ם בְּת֣וֹךְ הָעִ֑יר וְנָשָׂ֥אתִי לְכָל־הַמָּק֖וֹם בַּעֲבוּרָֽם׃ </div><div class="vzh trans">耶和华说：“若我在所多玛城中找到五十个公义的人，我就因他们的缘故饶恕那整个地方。”</div></div>
+<div class="vrow" id="v27" data-bcv="1018027"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1018027">27</span>וַיַּ֥עַן אַבְרָהָ֖ם וַיֹּאמַ֑ר הִנֵּה־נָ֤א הוֹאַ֙לְתִּי֙ לְדַבֵּ֣ר אֶל־אֲדֹנָ֔י וְאָנֹכִ֖י עָפָ֥ר וָאֵֽפֶר׃ </div><div class="vzh trans">亚伯拉罕回答，说：“看哪，我这就大胆向主讲话，虽然我是尘土和灰烬。</div></div>
+<div class="vrow" id="v28" data-bcv="1018028"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1018028">28</span>א֠וּלַי יַחְסְר֞וּן חֲמִשִּׁ֤ים הַצַּדִּיקִם֙ חֲמִשָּׁ֔ה הֲתַשְׁחִ֥ית בַּחֲמִשָּׁ֖ה אֶת־כָּל־הָעִ֑יר וַיֹּ֙אמֶר֙ לֹ֣א אַשְׁחִ֔ית אִם־אֶמְצָ֣א שָׁ֔ם אַרְבָּעִ֖ים וַחֲמִשָּֽׁה׃ </div><div class="vzh trans">假如那五十个公义的人缺少了五个，你要因<span class="added">缺了</span>这五个就毁灭全城吗？”<span class="added">耶</span><span class="added">和</span><span class="added">华</span>说：“若我在那里找到四十五个，我就不毁灭<span class="added">那城</span>。”</div></div>
+<div class="vrow" id="v29" data-bcv="1018029"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1018029">29</span>וַיֹּ֨סֶף ע֜וֹד לְדַבֵּ֤ר אֵלָיו֙ וַיֹּאמַ֔ר אוּלַ֛י יִמָּצְא֥וּן שָׁ֖ם אַרְבָּעִ֑ים וַיֹּ֙אמֶר֙ לֹ֣א אֽ͏ֶעֱשֶׂ֔ה בַּעֲב֖וּר הָאַרְבָּעִֽים׃ </div><div class="vzh trans"><span class="added">亚伯拉罕</span>又再对他讲话，说：“假如在那里有四十个被找到呢？”<span class="added">耶</span><span class="added">和</span><span class="added">华</span>说：“为了那四十个的缘故，我不做<span class="added">这事</span>。”</div></div>
+<div class="vrow" id="v30" data-bcv="1018030"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1018030">30</span>וַ֠יֹּאמֶר אַל־נָ֞א יִ֤חַר לֽ͏ַאדֹנָי֙ וַאֲדַבֵּ֔רָה אוּלַ֛י יִמָּצְא֥וּן שָׁ֖ם שְׁלֹשִׁ֑ים וַיֹּ֙אמֶר֙ לֹ֣א אֽ͏ֶעֱשֶׂ֔ה אִם־אֶמְצָ֥א שָׁ֖ם שְׁלֹשִֽׁים׃ </div><div class="vzh trans"><span class="added">亚伯拉罕</span>说：“愿主千万不要生气，让我讲话：假如在那里有三十个被找到呢？”<span class="added">耶</span><span class="added">和</span><span class="added">华</span>说：“若我在那里找到三十个，我就不做<span class="added">这事</span>。”</div></div>
+<div class="vrow" id="v31" data-bcv="1018031"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1018031">31</span>וַיֹּ֗אמֶר הִנֵּֽה־נָ֤א הוֹאַ֙לְתִּי֙ לְדַבֵּ֣ר אֶל־אֲדֹנָ֔י אוּלַ֛י יִמָּצְא֥וּן שָׁ֖ם עֶשְׂרִ֑ים וַיֹּ֙אמֶר֙ לֹ֣א אַשְׁחִ֔ית בַּעֲב֖וּר הֽ͏ָעֶשְׂרִֽים׃ </div><div class="vzh trans"><span class="added">亚伯拉罕</span>说：“看哪，我这就大胆向主讲话，假如在那里有二十个被找到呢？”<span class="added">耶</span><span class="added">和</span><span class="added">华</span>说：“为了那二十个的缘故，我不毁灭<span class="added">那城</span>。”</div></div>
+<div class="vrow" id="v32" data-bcv="1018032"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1018032">32</span>וַ֠יֹּאמֶר אַל־נָ֞א יִ֤חַר לַֽאדֹנָי֙ וַאֲדַבְּרָ֣ה אַךְ־הַפַּ֔עַם אוּלַ֛י יִמָּצְא֥וּן שָׁ֖ם עֲשָׂרָ֑ה וַיֹּ֙אמֶר֙ לֹ֣א אַשְׁחִ֔ית בַּעֲב֖וּר הָעֲשָׂרָֽה׃ </div><div class="vzh trans"><span class="added">亚伯拉罕</span>说：“愿主千万不要生气，让我只讲这一次：假如在那里有十个被找到呢？”<span class="added">耶</span><span class="added">和</span><span class="added">华</span>说：“为了那十个的缘故，我不毁灭<span class="added">那城</span>。”</div></div>
+<div class="vrow" id="v33" data-bcv="1018033"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1018033">33</span>וַיֵּ֣לֶךְ יְהוָ֔ה כַּאֲשֶׁ֣ר כִּלָּ֔ה לְדַבֵּ֖ר אֶל־אַבְרָהָ֑ם וְאַבְרָהָ֖ם שָׁ֥ב לִמְקֹמֽוֹ׃ </div><div class="vzh trans">耶和华向亚伯拉罕讲完了话，就走了，亚伯拉罕也回到了他的地方。</div></div>
+    </div></section>
+  </main>
+</div>
+<div id="feedback" data-feedback="none" data-chapter="genesis/18" data-version="1" hidden></div>
+
+<footer class="foot">译文与结构分析 © 圣经原文辅读，<a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hans">CC BY 4.0</a> · <a href="../../about/">关于、数据来源与许可</a> · <a href="../../changelog/">更新记录</a></footer>
+<script src="data.js?v=e50007f2" defer></script>
+<script src="../../assets/books.js?v=23d9fbca" defer></script>
+<script src="../../assets/site.js?v=838d3d51" defer></script>
+</body>
+</html>

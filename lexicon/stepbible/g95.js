@@ -1,0 +1,1 @@
+BSLexicon("stepbible","g95",{"G9577":{"source":"TBESG","lemma":"ὑπόλειμμα","gloss":"a vestige","definition":"ὑπό-λειμμα\n (WH, -λιμμα, see their App., 154), -τος, τό, [in LXX chiefly for שָׁאַר ;]\na remnant: Rom.9:27 (Arist., al.; cf. κατάλειμμα).†\n (AS)"}});

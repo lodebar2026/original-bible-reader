@@ -1,0 +1,1 @@
+BSLexicon("stepbible","g75",{"G7530":{"source":"TBESG","lemma":"εὖγε","gloss":"well done","definition":"1. adverb well, rightly , to confirm or approve what has been said, (Aristophanes Comicus):—;ironically, (Euripides)\n2. without a Verb, good! well said! well done! bravo!  Lat. euge! (Aristophanes Comicus) (ML)"}});

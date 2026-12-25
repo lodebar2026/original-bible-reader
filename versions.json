@@ -1,0 +1,968 @@
+{
+ "genesis/1": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "40341c7ffcc1ec9f"
+  }
+ ],
+ "genesis/2": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "40ab73d5beadecf4"
+  }
+ ],
+ "genesis/3": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "171f7e85681dcf94"
+  }
+ ],
+ "genesis/4": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "5ad5a32e5ddc2baa"
+  }
+ ],
+ "genesis/5": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "85bcb57127987514"
+  }
+ ],
+ "genesis/6": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "ae78cb9865a889a8"
+  }
+ ],
+ "genesis/7": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "5978cd4be75a6b76"
+  }
+ ],
+ "genesis/8": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "48303a9e3c234cc7"
+  }
+ ],
+ "genesis/9": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "966399846af2a4ff"
+  }
+ ],
+ "genesis/10": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "a9287c198f9c312b"
+  }
+ ],
+ "genesis/11": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "02f5beb9562867e2"
+  }
+ ],
+ "genesis/12": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "6979292f4ff967fd"
+  }
+ ],
+ "genesis/13": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "f5e63852b18e996e"
+  }
+ ],
+ "genesis/14": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "33b0adf488b69c65"
+  }
+ ],
+ "genesis/15": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "9f4a5bf691058fb9"
+  }
+ ],
+ "genesis/16": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "99ceb8dce35436f0"
+  }
+ ],
+ "genesis/17": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "676e73b84a7bd9f8"
+  }
+ ],
+ "genesis/18": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "e50007f255245c17"
+  }
+ ],
+ "genesis/19": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "73ed88a672f081ee"
+  }
+ ],
+ "genesis/20": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "0593c2ab5eb16999"
+  }
+ ],
+ "genesis/21": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "0e193c983f8b56dc"
+  }
+ ],
+ "genesis/22": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "dbe5d44befb0374c"
+  }
+ ],
+ "genesis/23": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "23077ff27a37682b"
+  }
+ ],
+ "genesis/24": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "937b43dfc1a46921"
+  }
+ ],
+ "genesis/25": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "a2f6cc191362ca69"
+  }
+ ],
+ "genesis/26": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "bdd7229cf9250c8e"
+  }
+ ],
+ "genesis/27": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "c9418846b04ec6ba"
+  }
+ ],
+ "genesis/28": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "bed7542441798653"
+  }
+ ],
+ "genesis/29": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "3e44a0d1b0f51029"
+  }
+ ],
+ "genesis/30": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "7388e8f675c18476"
+  }
+ ],
+ "genesis/37": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "32e6f8bb7bb8c419"
+  }
+ ],
+ "genesis/38": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "91318a7f445821e2"
+  }
+ ],
+ "genesis/39": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "7536ddba1630a7bc"
+  }
+ ],
+ "genesis/40": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "1286beb9a45db22c"
+  }
+ ],
+ "genesis/41": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "8d38ba15d5560a49"
+  }
+ ],
+ "genesis/42": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "80f36a29fdfedc65"
+  }
+ ],
+ "ruth/1": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "7d1b498c737e5173"
+  }
+ ],
+ "ruth/2": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "693187e03a84d22a"
+  }
+ ],
+ "ruth/3": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "555e7526215ce685"
+  }
+ ],
+ "ruth/4": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "aa509a5f60fb79e6"
+  }
+ ],
+ "1-samuel/1": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "5aef1d36ab8d89f4"
+  }
+ ],
+ "1-samuel/2": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "f0069283549cf09d"
+  }
+ ],
+ "1-samuel/3": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "05a2cee1845ce8b1"
+  }
+ ],
+ "1-samuel/4": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "fe9ce058e67be747"
+  }
+ ],
+ "1-samuel/5": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "a3d21f7978784571"
+  }
+ ],
+ "1-samuel/6": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "40862003e9d539c0"
+  }
+ ],
+ "1-samuel/7": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "244a7571c5bdb531"
+  }
+ ],
+ "1-samuel/8": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "9be862d6ae116113"
+  }
+ ],
+ "1-samuel/9": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "027012ddaab52e81"
+  }
+ ],
+ "1-samuel/10": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "406a41a20a2ae40e"
+  }
+ ],
+ "1-samuel/11": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "39fdcaf3c75deb78"
+  }
+ ],
+ "1-samuel/12": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "049a96a525184916"
+  }
+ ],
+ "1-samuel/13": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "15ec8b818cf8d7f0"
+  }
+ ],
+ "1-samuel/14": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "174ef55a1fd0228c"
+  }
+ ],
+ "1-samuel/15": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "6772984be37cbd69"
+  }
+ ],
+ "1-samuel/16": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "a9c4a34c628c23dc"
+  }
+ ],
+ "1-samuel/17": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "628cd4ee3a5b8e74"
+  }
+ ],
+ "1-samuel/18": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "4bc72f69eda0ddc1"
+  }
+ ],
+ "1-samuel/19": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "e9fc97cf69abe8df"
+  }
+ ],
+ "1-samuel/20": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "b588898597986331"
+  }
+ ],
+ "1-samuel/21": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "f91719b81aecbcdd"
+  }
+ ],
+ "1-samuel/22": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "e4eb248cf4a1b462"
+  }
+ ],
+ "1-samuel/23": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "870ca9542b70f466"
+  }
+ ],
+ "1-samuel/24": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "2738cfdf1a4fe2d3"
+  }
+ ],
+ "1-samuel/25": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "bc998fbd1dd27627"
+  }
+ ],
+ "1-samuel/26": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "e959c36b1ddec513"
+  }
+ ],
+ "1-samuel/27": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "db864a86f7ddbb9b"
+  }
+ ],
+ "1-samuel/28": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "9a287b207e3263aa"
+  }
+ ],
+ "1-samuel/29": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "55e1c1eadf220ccb"
+  }
+ ],
+ "1-samuel/30": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "7877eadb72207377"
+  }
+ ],
+ "1-samuel/31": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "91a7f19c3f936f7c"
+  }
+ ],
+ "2-samuel/1": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "6ad2b91c1da1f04f"
+  }
+ ],
+ "2-samuel/2": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "3b56f5fc709142e4"
+  }
+ ],
+ "2-samuel/3": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "cc2fea3afd401de7"
+  }
+ ],
+ "2-samuel/4": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "16473ed756a55c69"
+  }
+ ],
+ "2-samuel/5": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "b8ea89d0f594e36e"
+  }
+ ],
+ "2-samuel/6": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "3cf6c304356f93b0"
+  }
+ ],
+ "2-samuel/7": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "5fc81bc9fa461f8c"
+  }
+ ],
+ "2-samuel/8": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "22aa8700140dc394"
+  }
+ ],
+ "2-samuel/9": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "23cd54832085ef79"
+  }
+ ],
+ "2-samuel/10": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "455ce163c1a4072b"
+  }
+ ],
+ "2-samuel/11": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "b3a6af2d3cfaa6b6"
+  }
+ ],
+ "2-samuel/12": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "968db61054b712c7"
+  }
+ ],
+ "2-samuel/13": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "956499cd38e16e55"
+  }
+ ],
+ "2-samuel/14": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "1df05cb4c96772d7"
+  }
+ ],
+ "2-samuel/15": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "b2f165f34368a312"
+  }
+ ],
+ "2-samuel/16": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "f6e34f39418809b1"
+  }
+ ],
+ "2-samuel/17": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "f7501c40ba05c6a8"
+  }
+ ],
+ "2-samuel/18": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "c13405a73567ae77"
+  }
+ ],
+ "2-samuel/19": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "2461df5861ab42f3"
+  }
+ ],
+ "2-samuel/20": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "e57216934eaf642f"
+  }
+ ],
+ "2-samuel/21": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "0a756800f1b7c8c6"
+  }
+ ],
+ "2-samuel/22": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "e8ba7fae72835158"
+  }
+ ],
+ "2-samuel/23": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "9586c0c50996b2a6"
+  }
+ ],
+ "2-samuel/24": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "5fda1055bd659f72"
+  }
+ ],
+ "nehemiah/1": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "a95e6de770db1cbc"
+  }
+ ],
+ "nehemiah/2": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "9d8fc3e6bd71f9f1"
+  }
+ ],
+ "nehemiah/3": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "00bfb1281d456855"
+  }
+ ],
+ "nehemiah/4": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "aa5b512290739ccc"
+  }
+ ],
+ "nehemiah/5": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "69decbd485689ad5"
+  }
+ ],
+ "nehemiah/6": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "faf6be54ce16688f"
+  }
+ ],
+ "nehemiah/7": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "7d2660d61e0e5ba1"
+  }
+ ],
+ "nehemiah/8": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "58e8eef6d6da83bd"
+  }
+ ],
+ "nehemiah/9": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "a939a4d3357352f9"
+  }
+ ],
+ "nehemiah/10": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "7f7c2d579c110c7b"
+  }
+ ],
+ "nehemiah/11": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "eb7c726a38629bc1"
+  }
+ ],
+ "nehemiah/12": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "6ddaddc9fa21efa9"
+  }
+ ],
+ "nehemiah/13": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "eb1115147da3a347"
+  }
+ ],
+ "ecclesiastes/1": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "b7848a229d4acbb3"
+  }
+ ],
+ "ecclesiastes/2": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "b83adfc682438084"
+  }
+ ],
+ "ecclesiastes/3": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "42de0ef1aaf9d9fa"
+  }
+ ],
+ "ecclesiastes/4": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "bd2777aa41956468"
+  }
+ ],
+ "ecclesiastes/5": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "efbdc8c439f96e22"
+  }
+ ],
+ "ecclesiastes/6": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "c955da1f93f818dd"
+  }
+ ],
+ "ecclesiastes/7": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "4684771dbb347e52"
+  }
+ ],
+ "ecclesiastes/8": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "942e72d887f13bef"
+  }
+ ],
+ "ecclesiastes/9": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "51b30a493cae8068"
+  }
+ ],
+ "ecclesiastes/10": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "72db275fc1328aba"
+  }
+ ],
+ "ecclesiastes/11": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "97f3ad61b4c1db77"
+  }
+ ],
+ "ecclesiastes/12": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "98c23a0598b43ec8"
+  }
+ ],
+ "hosea/1": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "79132acce2d91954"
+  }
+ ],
+ "hosea/2": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "3f282f477c295546"
+  }
+ ],
+ "hosea/3": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "e77ae8c79546c7b2"
+  }
+ ],
+ "hosea/4": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "8400e497b7718ac4"
+  }
+ ],
+ "hosea/5": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "fe3569f28968d9bb"
+  }
+ ],
+ "hosea/6": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "c8d06d4bd880cef1"
+  }
+ ],
+ "hosea/7": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "43e64ed30e7d5113"
+  }
+ ],
+ "hosea/8": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "b300791ad4f246ea"
+  }
+ ],
+ "hosea/9": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "0429d6090981df6d"
+  }
+ ],
+ "hosea/10": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "c9d97653398ad5ac"
+  }
+ ],
+ "hosea/11": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "5d433438485a3fe1"
+  }
+ ],
+ "hosea/12": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "076e490a46603144"
+  }
+ ],
+ "hosea/13": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "bd3b78ee5fd07278"
+  }
+ ],
+ "hosea/14": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "c882627bd3183438"
+  }
+ ],
+ "jonah/1": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "7671ac72e299017b"
+  }
+ ],
+ "jonah/2": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "f6fcad20270545d2"
+  }
+ ],
+ "jonah/3": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "036b33d76a6ee87d"
+  }
+ ],
+ "jonah/4": [
+  {
+   "version": 1,
+   "at": "2026-12-25",
+   "hash": "457a465065f94697"
+  }
+ ]
+}

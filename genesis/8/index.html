@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>创世记 8 · 圣经原文辅读</title>
+<meta name="description" content="创世记第 8 章：原文与中文对照、句子结构图">
+<link rel="icon" href="data:,">
+<script>try { document.documentElement.dataset.theme = localStorage.getItem('bs-theme') || ''; } catch (e) {}</script>
+<link rel="stylesheet" href="../../assets/diagram.css?v=e1739eba">
+<link rel="stylesheet" href="../../assets/site.css?v=edf19943">
+</head>
+<body class="mode-read read-rows" data-root="../../" data-book="genesis" data-chapter="8">
+<header id="top">
+  <div class="top-side top-left">
+    <a class="site-name" href="../../genesis/1/">圣经原文辅读</a>
+    <a href="../../about/">关于</a>
+    <a href="../../changelog/">更新记录</a>
+  </div>
+  <div class="top-center">
+    <div id="refPicker" class="ref-picker">
+      <a id="refPrev" href="../7/" aria-label="上一章" title="上一章 · 创世记 7"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></a>
+      <a id="refBtn" href="../" title="选择书卷与章"><span id="refBook">创世记</span><span id="refChapter">8</span></a>
+      <a id="refNext" href="../9/" aria-label="下一章" title="下一章 · 创世记 9"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a>
+      <div id="refPop" class="ref-pop" hidden></div>
+    </div>
+    <a class="state unreviewed" href="../../about/#review" data-review="unreviewed" title="AI 译稿，未经人工审校">未审校</a>
+    <div id="modeSwitch" class="seg" role="group" aria-label="界面模式" hidden>
+      <button type="button" data-mode="read" aria-pressed="true" title="只看原文与译文">对照阅读</button>
+      <button type="button" data-mode="diagram" aria-pressed="false" title="只看结构图">结构图</button>
+    </div>
+  </div>
+  <div class="top-side top-right">
+    <div id="layoutSwitch" class="seg" role="group" aria-label="对照排版" hidden>
+      <button type="button" data-layout="rows" aria-pressed="true" title="每节原文在上、译文在下">逐节</button>
+      <button type="button" data-layout="cols" aria-pressed="false" title="原文、译文左右两栏，各按段落排">左右</button>
+      <button type="button" data-layout="zh" aria-pressed="false" title="只看译文">译文</button>
+    </div>
+    <button type="button" id="themeToggle" class="icon-btn" title="切换到黑夜模式" aria-pressed="false" hidden></button>
+    <div class="settings" id="settings" hidden>
+      <button type="button" id="settingsBtn" class="icon-btn" title="设置" aria-haspopup="true" aria-expanded="false"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button>
+      <div id="settingsPop" class="settings-pop" hidden>
+        <div class="set-sect">结构图</div>
+        <div id="settingsDiagram" class="set-group"></div>
+      </div>
+    </div>
+  </div>
+</header>
+<h1 class="sr-only">创世记 第 8 章</h1>
+<div id="reader" class="bs-diagram ot">
+  <main>
+    <section class="card" id="textCard"><div id="rows" class="rows">
+<div class="ptitle">挪亚一家出方舟</div>
+<div class="vrow" id="v1" data-bcv="1008001"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1008001">1</span>וַיִּזְכֹּ֤ר אֱלֹהִים֙ אֶת־נֹ֔חַ וְאֵ֤ת כָּל־הֽ͏ַחַיָּה֙ וְאֶת־כָּל־הַבְּהֵמָ֔ה אֲשֶׁ֥ר אִתּ֖וֹ בַּתֵּבָ֑ה וַיַּעֲבֵ֨ר אֱלֹהִ֥ים ר֙וּחַ֙ עַל־הָאָ֔רֶץ וַיָּשֹׁ֖כּוּ הַמָּֽיִם׃ </div><div class="vzh trans">神记念挪亚，以及在方舟里与他在一起的一切野兽和一切牲畜。神使风吹过地，水就退落了。</div></div>
+<div class="vrow" id="v2" data-bcv="1008002"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1008002">2</span>וַיִּסָּֽכְרוּ֙ מַעְיְנֹ֣ת תְּה֔וֹם וֽ͏ַאֲרֻבֹּ֖ת הַשָּׁמָ֑יִם וַיִּכָּלֵ֥א הַגֶּ֖שֶׁם מִן־הַשָּׁמָֽיִם׃ </div><div class="vzh trans">深渊的泉源和天上的闸门都关闭了，来自天上的雨也止住了。</div></div>
+<div class="vrow" id="v3" data-bcv="1008003"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1008003">3</span>וַיָּשֻׁ֧בוּ הַמַּ֛יִם מֵעַ֥ל הָאָ֖רֶץ הָל֣וֹךְ וָשׁ֑וֹב וַיַּחְסְר֣וּ הַמַּ֔יִם מִקְצֵ֕ה חֲמִשִּׁ֥ים וּמְאַ֖ת יֽוֹם׃ </div><div class="vzh trans">水不断地从地上退去；过了一百五十天，水就减退了。</div></div>
+<div class="vrow" id="v4" data-bcv="1008004"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1008004">4</span>וַתָּ֤נַח הַתֵּבָה֙ בַּחֹ֣דֶשׁ הַשְּׁבִיעִ֔י בְּשִׁבְעָה־עָשָׂ֥ר י֖וֹם לַחֹ֑דֶשׁ עַ֖ל הָרֵ֥י אֲרָרָֽט׃ </div><div class="vzh trans">七月十七日，方舟停在亚拉腊群山上。</div></div>
+<div class="vrow" id="v5" data-bcv="1008005"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1008005">5</span>וְהַמַּ֗יִם הָיוּ֙ הָל֣וֹךְ וְחָס֔וֹר עַ֖ד הַחֹ֣דֶשׁ הֽ͏ָעֲשִׂירִ֑י בּֽ͏ָעֲשִׂירִי֙ בְּאֶחָ֣ד לַחֹ֔דֶשׁ נִרְא֖וּ רָאשֵׁ֥י הֽ͏ֶהָרִֽים׃ </div><div class="vzh trans">水不断减退，直到十月。十月初一，群山的顶露出来了。</div></div>
+<div class="vrow" id="v6" data-bcv="1008006"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1008006">6</span>וֽ͏ַיְהִ֕י מִקֵּ֖ץ אַרְבָּעִ֣ים י֑וֹם וַיִּפְתַּ֣ח נֹ֔חַ אֶת־חַלּ֥וֹן הַתֵּבָ֖ה אֲשֶׁ֥ר עָשָֽׂה׃ </div><div class="vzh trans">过了四十天，挪亚打开方舟上他所造的窗户。</div></div>
+<div class="vrow" id="v7" data-bcv="1008007"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1008007">7</span>וַיְשַׁלַּ֖ח אֶת־הֽ͏ָעֹרֵ֑ב וַיֵּצֵ֤א יָצוֹא֙ וָשׁ֔וֹב עַד־יְבֹ֥שֶׁת הַמַּ֖יִם מֵעַ֥ל הָאָֽרֶץ׃ </div><div class="vzh trans">他放出乌鸦，他飞出去，飞去又飞回，直到地上的水干了。</div></div>
+<div class="vrow" id="v8" data-bcv="1008008"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1008008">8</span>וַיְשַׁלַּ֥ח אֶת־הַיּוֹנָ֖ה מֵאִתּ֑וֹ לִרְאוֹת֙ הֲקַ֣לּוּ הַמַּ֔יִם מֵעַ֖ל פְּנֵ֥י הֽ͏ָאֲדָמָֽה׃ </div><div class="vzh trans">他又从他那里放出鸽子，要看地面的水退了没有。</div></div>
+<div class="vrow" id="v9" data-bcv="1008009"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1008009">9</span>וְלֹֽא־מָצְאָה֩ הַיּוֹנָ֨ה מָנ֜וֹחַ לְכַף־רַגְלָ֗הּ וַתָּ֤שָׁב אֵלָיו֙ אֶל־הַתֵּבָ֔ה כִּי־מַ֖יִם עַל־פְּנֵ֣י כָל־הָאָ֑רֶץ וַיִּשְׁלַ֤ח יָדוֹ֙ וַיִּקָּחֶ֔הָ וַיָּבֵ֥א אֹתָ֛הּ אֵלָ֖יו אֶל־הַתֵּבָֽה׃ </div><div class="vzh trans">但鸽子没有找到让她脚掌停息的地方，就飞回到他那里，到方舟里，因为全地的面上有水。他伸出他的手，接住她，把她带到他那里，进方舟里。</div></div>
+<div class="vrow" id="v10" data-bcv="1008010"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1008010">10</span>וַיָּ֣חֶל ע֔וֹד שִׁבְעַ֥ת יָמִ֖ים אֲחֵרִ֑ים וַיֹּ֛סֶף שַׁלַּ֥ח אֶת־הַיּוֹנָ֖ה מִן־הַתֵּבָֽה׃ </div><div class="vzh trans">他又等了另外七天，再次从方舟放出鸽子。</div></div>
+<div class="vrow" id="v11" data-bcv="1008011"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1008011">11</span>וַתָּבֹ֨א אֵלָ֤יו הַיּוֹנָה֙ לְעֵ֣ת עֶ֔רֶב וְהִנֵּ֥ה עֲלֵה־זַ֖יִת טָרָ֣ף בְּפִ֑יהָ וַיֵּ֣דַע נֹ֔חַ כִּי־קַ֥לּוּ הַמַּ֖יִם מֵעַ֥ל הָאָֽרֶץ׃ </div><div class="vzh trans">到了晚上的时候，鸽子来到他那里，看哪，一片新鲜的橄榄叶子在她口中！挪亚就知道水已经从地上退了。</div></div>
+<div class="vrow" id="v12" data-bcv="1008012"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1008012">12</span>וַיִּיָּ֣חֶל ע֔וֹד שִׁבְעַ֥ת יָמִ֖ים אֲחֵרִ֑ים וַיְשַׁלַּח֙ אֶת־הַיּוֹנָ֔ה וְלֹֽא־יָסְפָ֥ה שׁוּב־אֵלָ֖יו עֽוֹד׃ </div><div class="vzh trans">他又等了另外七天，放出鸽子，而她再没有飞回到他那里了。</div></div>
+<div class="vrow" id="v13" data-bcv="1008013"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1008013">13</span>וֽ͏ַ֠יְהִי בְּאַחַ֨ת וְשֵׁשׁ־מֵא֜וֹת שָׁנָ֗ה בּֽ͏ָרִאשׁוֹן֙ בְּאֶחָ֣ד לַחֹ֔דֶשׁ חָֽרְב֥וּ הַמַּ֖יִם מֵעַ֣ל הָאָ֑רֶץ וַיָּ֤סַר נֹ֙חַ֙ אֶת־מִכְסֵ֣ה הַתֵּבָ֔ה וַיַּ֕רְא וְהִנֵּ֥ה חֽ͏ָרְב֖וּ פְּנֵ֥י הֽ͏ָאֲדָמָֽה׃ </div><div class="vzh trans">在六百零一年一月初一，水从地上干涸了。挪亚移开方舟的盖，观看，看哪，土地的表面干涸了。</div></div>
+<div class="vrow" id="v14" data-bcv="1008014"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1008014">14</span>וּבַחֹ֙דֶשׁ֙ הַשֵּׁנִ֔י בְּשִׁבְעָ֧ה וְעֶשְׂרִ֛ים י֖וֹם לַחֹ֑דֶשׁ יָבְשָׁ֖ה הָאָֽרֶץ׃ <span class="pesamekh closed" title="封闭段（סתומה）：行内空开">ס</span> </div><div class="vzh trans">在二月二十七日，地干了。</div></div>
+<div class="vrow" id="v15" data-bcv="1008015"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1008015">15</span>וַיְדַבֵּ֥ר אֱלֹהִ֖ים אֶל־נֹ֥חַ לֵאמֹֽר׃ </div><div class="vzh trans">神对挪亚讲话，说：</div></div>
+<div class="vrow" id="v16" data-bcv="1008016"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1008016">16</span>צֵ֖א מִן־הַתֵּבָ֑ה אַתָּ֕ה וְאִשְׁתְּךָ֛ וּבָנֶ֥יךָ וּנְשֵֽׁי־בָנֶ֖יךָ אִתָּֽךְ׃ </div><div class="vzh trans">“你和你的妻子、你的儿子们，以及与你在一起的你儿子们的妻子们，从方舟里出来吧；</div></div>
+<div class="vrow" id="v17" data-bcv="1008017"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1008017">17</span>כָּל־הַחַיָּ֨ה אֲשֶֽׁר־אִתְּךָ֜ מִכָּל־בָּשָׂ֗ר בָּע֧וֹף וּבַבְּהֵמָ֛ה וּבְכָל־הָרֶ֛מֶשׂ הָרֹמֵ֥שׂ עַל־הָאָ֖רֶץ הַיְצֵ֣א<span class="kt o">הוצא<span class="qb">写</span></span> אִתָּ֑ךְ וְשֽׁ͏ָרְצ֣וּ בָאָ֔רֶץ וּפָר֥וּ וְרָב֖וּ עַל־הָאָֽרֶץ׃ </div><div class="vzh trans">与你在一起的所有活物——凡血肉之躯，包括飞鸟、牲畜和一切在地上爬行的爬行动物——你都带出来吧，他们就在地上滋生，繁殖，在地上增多。”</div></div>
+<div class="vrow" id="v18" data-bcv="1008018"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1008018">18</span>וַיֵּ֖צֵא־נֹ֑חַ וּבָנָ֛יו וְאִשְׁתּ֥וֹ וּנְשֵֽׁי־בָנָ֖יו אִתּֽוֹ׃ </div><div class="vzh trans">于是挪亚和他儿子们、他妻子，以及与他在一起的他儿子们的妻子们，都出来了。</div></div>
+<div class="vrow" id="v19" data-bcv="1008019"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1008019">19</span>כָּל־הֽ͏ַחַיָּ֗ה כָּל־הָרֶ֙מֶשׂ֙ וְכָל־הָע֔וֹף כֹּ֖ל רוֹמֵ֣שׂ עַל־הָאָ֑רֶץ לְמִשְׁפְּחֹ֣תֵיהֶ֔ם יָצְא֖וּ מִן־הַתֵּבָֽה׃ </div><div class="vzh trans">一切野兽、一切爬行动物和一切飞鸟，以及一切在地上爬行的，都按着他们的家族从方舟里出来了。</div></div>
+<div class="ptitle">神与一切活物立约</div>
+<div class="vrow" id="v20" data-bcv="1008020"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1008020">20</span>וַיִּ֥בֶן נֹ֛חַ מִזְבֵּ֖חַ לֽ͏ַיהוָ֑ה וַיִּקַּ֞ח מִכֹּ֣ל׀ הַבְּהֵמָ֣ה הַטְּהוֹרָ֗ה וּמִכֹּל֙ הָע֣וֹף הַטָּהֹ֔ר וַיַּ֥עַל עֹלֹ֖ת בַּמִּזְבֵּֽחַ׃ </div><div class="vzh trans">挪亚为耶和华建造祭坛，从一切洁净的牲畜和一切洁净的飞鸟中取了<span class="added">一些</span>，在祭坛上献上燔祭。</div></div>
+<div class="vrow" id="v21" data-bcv="1008021"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1008021">21</span>וַיָּ֣רַח יְהוָה֮ אֶת־רֵ֣יחַ הַנִּיחֹחַ֒ וַיֹּ֨אמֶר יְהוָ֜ה אֶל־לִבּ֗וֹ לֹֽא־אֹ֠סִף לְקַלֵּ֨ל ע֤וֹד אֶת־הָֽאֲדָמָה֙ בַּעֲב֣וּר הֽ͏ָאָדָ֔ם כִּ֠י יֵ֣צֶר לֵ֧ב הָאָדָ֛ם רַ֖ע מִנְּעֻרָ֑יו וְלֹֽא־אֹסִ֥ף ע֛וֹד לְהַכּ֥וֹת אֶת־כָּל־חַ֖י כּֽ͏ַאֲשֶׁ֥ר עָשִֽׂיתִי׃ </div><div class="vzh trans">耶和华闻到那馨香的气味，耶和华对他的心说：“我不再因人的缘故咒诅土地，因为人从他年少时心里的倾向是恶的，我也不再击杀一切活物，正如我所做的。</div></div>
+<div class="vrow" id="v22" data-bcv="1008022"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1008022">22</span>עֹ֖ד כָּל־יְמֵ֣י הָאָ֑רֶץ זֶ֡רַע וְ֠קָצִיר וְקֹ֨ר וָחֹ֜ם וְקַ֧יִץ וָחֹ֛רֶף וְי֥וֹם וָלַ֖יְלָה לֹ֥א יִשְׁבֹּֽתוּ׃ </div><div class="vzh trans">地还在的一切日子里，播种与收割、寒冷与炎热、夏天与冬天、白天与黑夜，都不停息。”</div></div>
+    </div></section>
+  </main>
+</div>
+<div id="feedback" data-feedback="none" data-chapter="genesis/8" data-version="1" hidden></div>
+
+<footer class="foot">译文与结构分析 © 圣经原文辅读，<a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hans">CC BY 4.0</a> · <a href="../../about/">关于、数据来源与许可</a> · <a href="../../changelog/">更新记录</a></footer>
+<script src="data.js?v=48303a9e" defer></script>
+<script src="../../assets/books.js?v=23d9fbca" defer></script>
+<script src="../../assets/site.js?v=838d3d51" defer></script>
+</body>
+</html>

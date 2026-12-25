@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>创世记 22 · 圣经原文辅读</title>
+<meta name="description" content="创世记第 22 章：原文与中文对照、句子结构图">
+<link rel="icon" href="data:,">
+<script>try { document.documentElement.dataset.theme = localStorage.getItem('bs-theme') || ''; } catch (e) {}</script>
+<link rel="stylesheet" href="../../assets/diagram.css?v=e1739eba">
+<link rel="stylesheet" href="../../assets/site.css?v=edf19943">
+</head>
+<body class="mode-read read-rows" data-root="../../" data-book="genesis" data-chapter="22">
+<header id="top">
+  <div class="top-side top-left">
+    <a class="site-name" href="../../genesis/1/">圣经原文辅读</a>
+    <a href="../../about/">关于</a>
+    <a href="../../changelog/">更新记录</a>
+  </div>
+  <div class="top-center">
+    <div id="refPicker" class="ref-picker">
+      <a id="refPrev" href="../21/" aria-label="上一章" title="上一章 · 创世记 21"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></a>
+      <a id="refBtn" href="../" title="选择书卷与章"><span id="refBook">创世记</span><span id="refChapter">22</span></a>
+      <a id="refNext" href="../23/" aria-label="下一章" title="下一章 · 创世记 23"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a>
+      <div id="refPop" class="ref-pop" hidden></div>
+    </div>
+    <a class="state unreviewed" href="../../about/#review" data-review="unreviewed" title="AI 译稿，未经人工审校">未审校</a>
+    <div id="modeSwitch" class="seg" role="group" aria-label="界面模式" hidden>
+      <button type="button" data-mode="read" aria-pressed="true" title="只看原文与译文">对照阅读</button>
+      <button type="button" data-mode="diagram" aria-pressed="false" title="只看结构图">结构图</button>
+    </div>
+  </div>
+  <div class="top-side top-right">
+    <div id="layoutSwitch" class="seg" role="group" aria-label="对照排版" hidden>
+      <button type="button" data-layout="rows" aria-pressed="true" title="每节原文在上、译文在下">逐节</button>
+      <button type="button" data-layout="cols" aria-pressed="false" title="原文、译文左右两栏，各按段落排">左右</button>
+      <button type="button" data-layout="zh" aria-pressed="false" title="只看译文">译文</button>
+    </div>
+    <button type="button" id="themeToggle" class="icon-btn" title="切换到黑夜模式" aria-pressed="false" hidden></button>
+    <div class="settings" id="settings" hidden>
+      <button type="button" id="settingsBtn" class="icon-btn" title="设置" aria-haspopup="true" aria-expanded="false"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button>
+      <div id="settingsPop" class="settings-pop" hidden>
+        <div class="set-sect">结构图</div>
+        <div id="settingsDiagram" class="set-group"></div>
+      </div>
+    </div>
+  </div>
+</header>
+<h1 class="sr-only">创世记 第 22 章</h1>
+<div id="reader" class="bs-diagram ot">
+  <main>
+    <section class="card" id="textCard"><div id="rows" class="rows">
+<div class="ptitle">神要亚伯拉罕献上以撒</div>
+<div class="vrow" id="v1" data-bcv="1022001"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1022001">1</span>וַיְהִ֗י אַחַר֙ הַדְּבָרִ֣ים הָאֵ֔לֶּה וְהָ֣אֱלֹהִ֔ים נִסָּ֖ה אֶת־אַבְרָהָ֑ם וַיֹּ֣אמֶר אֵלָ֔יו אַבְרָהָ֖ם וַיֹּ֥אמֶר הִנֵּֽנִי׃ </div><div class="vzh trans">在这些事之后，那位神试验亚伯拉罕，对他说：“亚伯拉罕！”他说：“我在这里。”</div></div>
+<div class="vrow" id="v2" data-bcv="1022002"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1022002">2</span>וַיֹּ֡אמֶר קַח־נָ֠א אֶת־בִּנְךָ֨ אֶת־יְחִֽידְךָ֤ אֲשֶׁר־אָהַ֙בְתָּ֙ אֶת־יִצְחָ֔ק וְלֶךְ־לְךָ֔ אֶל־אֶ֖רֶץ הַמֹּרִיָּ֑ה וְהַעֲלֵ֤הוּ שָׁם֙ לְעֹלָ֔ה עַ֚ל אַחַ֣ד הֶֽהָרִ֔ים אֲשֶׁ֖ר אֹמַ֥ר אֵלֶֽיךָ׃ </div><div class="vzh trans"><span class="added">神</span>说：“你务必带你儿子、你所爱的独生子以撒，往摩利亚地去，在那里，在我要对你说的其中一座山上，把他献上为燔祭。”</div></div>
+<div class="vrow" id="v3" data-bcv="1022003"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1022003">3</span>וַיַּשְׁכֵּ֨ם אַבְרָהָ֜ם בַּבֹּ֗קֶר וַֽיַחֲבֹשׁ֙ אֶת־חֲמֹר֔וֹ וַיִּקַּ֞ח אֶת־שְׁנֵ֤י נְעָרָיו֙ אִתּ֔וֹ וְאֵ֖ת יִצְחָ֣ק בְּנ֑וֹ וַיְבַקַּע֙ עֲצֵ֣י עֹלָ֔ה וַיָּ֣קָם וַיֵּ֔לֶךְ אֶל־הַמָּק֖וֹם אֲשֶׁר־אָֽמַר־ל֥וֹ הָאֱלֹהִֽים׃ </div><div class="vzh trans">于是亚伯拉罕早晨起来，备上他的驴，带他的两个少年人同他一起，并带他儿子以撒，又劈了燔祭的柴，就起身往那位神对他说的那地方去。</div></div>
+<div class="vrow" id="v4" data-bcv="1022004"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1022004">4</span>בַּיּ֣וֹם הַשְּׁלִישִׁ֗י וַיִּשָּׂ֨א אַבְרָהָ֧ם אֶת־עֵינָ֛יו וַיַּ֥רְא אֶת־הַמָּק֖וֹם מֵרָחֹֽק׃ </div><div class="vzh trans">第三天，亚伯拉罕举目，从远处看见了那地方。</div></div>
+<div class="vrow" id="v5" data-bcv="1022005"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1022005">5</span>וַיֹּ֨אמֶר אַבְרָהָ֜ם אֶל־נְעָרָ֗יו שְׁבוּ־לָכֶ֥ם פֹּה֙ עִֽם־הַחֲמ֔וֹר וַאֲנִ֣י וְהַנַּ֔עַר נֵלְכָ֖ה עַד־כֹּ֑ה וְנִֽשְׁתַּחֲוֶ֖ה וְנָשׁ֥וּבָה אֲלֵיכֶֽם׃ </div><div class="vzh trans">亚伯拉罕对他侍从们说：“你们留在这里和驴在一起，我和那男孩往那边去，下拜，然后回到你们这里来。”</div></div>
+<div class="vrow" id="v6" data-bcv="1022006"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1022006">6</span>וַיִּקַּ֨ח אַבְרָהָ֜ם אֶת־עֲצֵ֣י הָעֹלָ֗ה וַיָּ֙שֶׂם֙ עַל־יִצְחָ֣ק בְּנ֔וֹ וַיִּקַּ֣ח בְּיָד֔וֹ אֶת־הָאֵ֖שׁ וְאֶת־הַֽמַּאֲכֶ֑לֶת וַיֵּלְכ֥וּ שְׁנֵיהֶ֖ם יַחְדָּֽו׃ </div><div class="vzh trans">亚伯拉罕取了燔祭的柴，放在他儿子以撒身上，他手里拿着火和刀，于是他们二人一同走。</div></div>
+<div class="vrow" id="v7" data-bcv="1022007"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1022007">7</span>וַיֹּ֨אמֶר יִצְחָ֜ק אֶל־אַבְרָהָ֤ם אָבִיו֙ וַיֹּ֣אמֶר אָבִ֔י וַיֹּ֖אמֶר הִנֶּ֣נִּֽי בְנִ֑י וַיֹּ֗אמֶר הִנֵּ֤ה הָאֵשׁ֙ וְהָ֣עֵצִ֔ים וְאַיֵּ֥ה הַשֶּׂ֖ה לְעֹלָֽה׃ </div><div class="vzh trans">以撒对他父亲亚伯拉罕开口，他说：“我父亲！”<span class="added">亚伯拉罕</span>说：“我在这里，我儿。”<span class="added">以撒</span>说：“看哪，火和柴<span class="added">在这里</span>，可献燔祭的羊在哪里呢？”</div></div>
+<div class="vrow" id="v8" data-bcv="1022008"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1022008">8</span>וַיֹּ֙אמֶר֙ אַבְרָהָ֔ם אֱלֹהִ֞ים יִרְאֶה־לּ֥וֹ הַשֶּׂ֛ה לְעֹלָ֖ה בְּנִ֑י וַיֵּלְכ֥וּ שְׁנֵיהֶ֖ם יַחְדָּֽו׃ </div><div class="vzh trans">亚伯拉罕说：“我儿，神会为自己预备献燔祭的羊。”于是他们二人一同走。</div></div>
+<div class="vrow" id="v9" data-bcv="1022009"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1022009">9</span>וַיָּבֹ֗אוּ אֶֽל־הַמָּקוֹם֮ אֲשֶׁ֣ר אָֽמַר־ל֣וֹ הָאֱלֹהִים֒ וַיִּ֨בֶן שָׁ֤ם אַבְרָהָם֙ אֶת־הַמִּזְבֵּ֔חַ וַֽיַּעֲרֹ֖ךְ אֶת־הָעֵצִ֑ים וַֽיַּעֲקֹד֙ אֶת־יִצְחָ֣ק בְּנ֔וֹ וַיָּ֤שֶׂם אֹתוֹ֙ עַל־הַמִּזְבֵּ֔חַ מִמַּ֖עַל לָעֵצִֽים׃ </div><div class="vzh trans">他们到了那位神对他说的那地方，亚伯拉罕在那里建造了祭坛，摆好柴，捆绑他儿子以撒，放在祭坛上，在柴的上面。</div></div>
+<div class="vrow" id="v10" data-bcv="1022010"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1022010">10</span>וַיִּשְׁלַ֤ח אַבְרָהָם֙ אֶת־יָד֔וֹ וַיִּקַּ֖ח אֶת־הַֽמַּאֲכֶ֑לֶת לִשְׁחֹ֖ט אֶת־בְּנֽוֹ׃ </div><div class="vzh trans">亚伯拉罕伸出他的手，拿起刀，要宰他儿子。</div></div>
+<div class="vrow" id="v11" data-bcv="1022011"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1022011">11</span>וַיִּקְרָ֨א אֵלָ֜יו מַלְאַ֤ךְ יְהוָה֙ מִן־הַשָּׁמַ֔יִם וַיֹּ֖אמֶר אַבְרָהָ֣ם׀ אַבְרָהָ֑ם וַיֹּ֖אמֶר הִנֵּֽנִי׃ </div><div class="vzh trans">耶和华的使者从天上向他呼唤，说：“亚伯拉罕！亚伯拉罕！”他说：“我在这里。”</div></div>
+<div class="vrow" id="v12" data-bcv="1022012"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1022012">12</span>וַיֹּ֗אמֶר אַל־תִּשְׁלַ֤ח יָֽדְךָ֙ אֶל־הַנַּ֔עַר וְאַל־תַּ֥עַשׂ ל֖וֹ מְא֑וּמָּה כִּ֣י׀ עַתָּ֣ה יָדַ֗עְתִּי כִּֽי־יְרֵ֤א אֱלֹהִים֙ אַ֔תָּה וְלֹ֥א חָשַׂ֛כְתָּ אֶת־בִּנְךָ֥ אֶת־יְחִידְךָ֖ מִמֶּֽנִּי׃ </div><div class="vzh trans"><span class="added">使者</span>说：“不可向那男孩伸出你的手，也不可对他做什么；因为现在我知道你是畏惧神的，没有留下你的儿子、你的独生子不给我。”</div></div>
+<div class="vrow" id="v13" data-bcv="1022013"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1022013">13</span>וַיִּשָּׂ֨א אַבְרָהָ֜ם אֶת־עֵינָ֗יו וַיַּרְא֙ וְהִנֵּה־אַ֔יִל אַחַ֕ר נֶאֱחַ֥ז בַּסְּבַ֖ךְ בְּקַרְנָ֑יו וַיֵּ֤לֶךְ אַבְרָהָם֙ וַיִּקַּ֣ח אֶת־הָאַ֔יִל וַיַּעֲלֵ֥הוּ לְעֹלָ֖ה תַּ֥חַת בְּנֽוֹ׃ </div><div class="vzh trans">亚伯拉罕举目，观看，看哪，后面有公绵羊，他的角缠在树丛中。亚伯拉罕去，取了那公绵羊，把他献上为燔祭，代替他儿子。</div></div>
+<div class="vrow" id="v14" data-bcv="1022014"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1022014">14</span>וַיִּקְרָ֧א אַבְרָהָ֛ם שֵֽׁם־הַמָּק֥וֹם הַה֖וּא יְהוָ֣ה׀ יִרְאֶ֑ה אֲשֶׁר֙ יֵאָמֵ֣ר הַיּ֔וֹם בְּהַ֥ר יְהוָ֖ה יֵרָאֶֽה׃ </div><div class="vzh trans">亚伯拉罕称那地方的名为“耶和华以勒”，所以今日有话说：“在耶和华的山上，有预备。”</div></div>
+<div class="vrow" id="v15" data-bcv="1022015"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1022015">15</span>וַיִּקְרָ֛א מַלְאַ֥ךְ יְהוָ֖ה אֶל־אַבְרָהָ֑ם שֵׁנִ֖ית מִן־הַשָּׁמָֽיִם׃ </div><div class="vzh trans">耶和华的使者第二次从天上向亚伯拉罕呼唤，</div></div>
+<div class="vrow" id="v16" data-bcv="1022016"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1022016">16</span>וַיֹּ֕אמֶר בִּ֥י נִשְׁבַּ֖עְתִּי נְאֻם־יְהוָ֑ה כִּ֗י יַ֚עַן אֲשֶׁ֤ר עָשִׂ֙יתָ֙ אֶת־הַדָּבָ֣ר הַזֶּ֔ה וְלֹ֥א חָשַׂ֖כְתָּ אֶת־בִּנְךָ֥ אֶת־יְחִידֶֽךָ׃ </div><div class="vzh trans">说：“我指着自己起誓，耶和华宣告，因为你做了这事，没有留下你的儿子、你的独生子，</div></div>
+<div class="vrow" id="v17" data-bcv="1022017"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1022017">17</span>כִּֽי־בָרֵ֣ךְ אֲבָרֶכְךָ֗ וְהַרְבָּ֨ה אַרְבֶּ֤ה אֶֽת־זַרְעֲךָ֙ כְּכוֹכְבֵ֣י הַשָּׁמַ֔יִם וְכַח֕וֹל אֲשֶׁ֖ר עַל־שְׂפַ֣ת הַיָּ֑ם וְיִרַ֣שׁ זַרְעֲךָ֔ אֵ֖ת שַׁ֥עַר אֹיְבָֽיו׃ </div><div class="vzh trans">我必定祝福你，又必使你的后裔增多，如同天上的众星，又如同在海边的沙；你的后裔必占有他仇敌的城门，</div></div>
+<div class="vrow" id="v18" data-bcv="1022018"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1022018">18</span>וְהִתְבָּרֲכ֣וּ בְזַרְעֲךָ֔ כֹּ֖ל גּוֹיֵ֣י הָאָ֑רֶץ עֵ֕קֶב אֲשֶׁ֥ר שָׁמַ֖עְתָּ בְּקֹלִֽי׃ </div><div class="vzh trans">地上所有的民族都必因你的后裔得福，因为你听从了我的话。”</div></div>
+<div class="vrow" id="v19" data-bcv="1022019"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1022019">19</span>וַיָּ֤שָׁב אַבְרָהָם֙ אֶל־נְעָרָ֔יו וַיָּקֻ֛מוּ וַיֵּלְכ֥וּ יַחְדָּ֖ו אֶל־בְּאֵ֣ר שָׁ֑בַע וַיֵּ֥שֶׁב אַבְרָהָ֖ם בִּבְאֵ֥ר שָֽׁבַע׃ <span class="pesamekh" title="开放段（פתוחה）：另起一行">פ</span> </div><div class="vzh trans">于是亚伯拉罕回到他的侍从们那里，他们就起身一同往别是巴去。亚伯拉罕就住在别是巴。</div></div>
+<div class="vrow pstart" id="v20" data-bcv="1022020"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1022020">20</span>וַיְהִ֗י אַחֲרֵי֙ הַדְּבָרִ֣ים הָאֵ֔לֶּה וַיֻּגַּ֥ד לְאַבְרָהָ֖ם לֵאמֹ֑ר הִ֠נֵּה יָלְדָ֨ה מִלְכָּ֥ה גַם־הִ֛וא בָּנִ֖ים לְנָח֥וֹר אָחִֽיךָ׃ </div><div class="vzh trans">在这些事之后，亚伯拉罕被告知说：“看哪，密迦也给你兄弟拿鹤生了儿子：</div></div>
+<div class="vrow" id="v21" data-bcv="1022021"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1022021">21</span>אֶת־ע֥וּץ בְּכֹר֖וֹ וְאֶת־בּ֣וּז אָחִ֑יו וְאֶת־קְמוּאֵ֖ל אֲבִ֥י אֲרָֽם׃ </div><div class="vzh trans">他长子乌斯，他弟弟布斯，亚兰的父亲基母利，</div></div>
+<div class="vrow" id="v22" data-bcv="1022022"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1022022">22</span>וְאֶת־כֶּ֣שֶׂד וְאֶת־חֲז֔וֹ וְאֶת־פִּלְדָּ֖שׁ וְאֶת־יִדְלָ֑ף וְאֵ֖ת בְּתוּאֵֽל׃ </div><div class="vzh trans">基薛、哈琐、必达、益拉和彼土利。”</div></div>
+<div class="vrow" id="v23" data-bcv="1022023"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1022023">23</span>וּבְתוּאֵ֖ל יָלַ֣ד אֶת־רִבְקָ֑ה שְׁמֹנָ֥ה אֵ֙לֶּה֙ יָלְדָ֣ה מִלְכָּ֔ה לְנָח֖וֹר אֲחִ֥י אַבְרָהָֽם׃ </div><div class="vzh trans">彼土利生了利百加。这八个都是密迦给亚伯拉罕的兄弟拿鹤生的。</div></div>
+<div class="vrow" id="v24" data-bcv="1022024"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="1022024">24</span>וּפִֽילַגְשׁ֖וֹ וּשְׁמָ֣הּ רְאוּמָ֑ה וַתֵּ֤לֶד גַּם־הִוא֙ אֶת־טֶ֣בַח וְאֶת־גַּ֔חַם וְאֶת־תַּ֖חַשׁ וְאֶֽת־מַעֲכָֽה׃ <span class="pesamekh closed" title="封闭段（סתומה）：行内空开">ס</span> </div><div class="vzh trans">而他的妾，名叫流玛，她也生了提八、迦含、他辖和玛迦。</div></div>
+    </div></section>
+  </main>
+</div>
+<div id="feedback" data-feedback="none" data-chapter="genesis/22" data-version="1" hidden></div>
+
+<footer class="foot">译文与结构分析 © 圣经原文辅读，<a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hans">CC BY 4.0</a> · <a href="../../about/">关于、数据来源与许可</a> · <a href="../../changelog/">更新记录</a></footer>
+<script src="data.js?v=dbe5d44b" defer></script>
+<script src="../../assets/books.js?v=23d9fbca" defer></script>
+<script src="../../assets/site.js?v=838d3d51" defer></script>
+</body>
+</html>

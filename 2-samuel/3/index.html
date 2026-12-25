@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>撒母耳记下 3 · 圣经原文辅读</title>
+<meta name="description" content="撒母耳记下第 3 章：原文与中文对照、句子结构图">
+<link rel="icon" href="data:,">
+<script>try { document.documentElement.dataset.theme = localStorage.getItem('bs-theme') || ''; } catch (e) {}</script>
+<link rel="stylesheet" href="../../assets/diagram.css?v=e1739eba">
+<link rel="stylesheet" href="../../assets/site.css?v=edf19943">
+</head>
+<body class="mode-read read-rows" data-root="../../" data-book="2-samuel" data-chapter="3">
+<header id="top">
+  <div class="top-side top-left">
+    <a class="site-name" href="../../genesis/1/">圣经原文辅读</a>
+    <a href="../../about/">关于</a>
+    <a href="../../changelog/">更新记录</a>
+  </div>
+  <div class="top-center">
+    <div id="refPicker" class="ref-picker">
+      <a id="refPrev" href="../2/" aria-label="上一章" title="上一章 · 撒母耳记下 2"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></a>
+      <a id="refBtn" href="../" title="选择书卷与章"><span id="refBook">撒母耳记下</span><span id="refChapter">3</span></a>
+      <a id="refNext" href="../4/" aria-label="下一章" title="下一章 · 撒母耳记下 4"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a>
+      <div id="refPop" class="ref-pop" hidden></div>
+    </div>
+    <a class="state unreviewed" href="../../about/#review" data-review="unreviewed" title="AI 译稿，未经人工审校">未审校</a>
+    <div id="modeSwitch" class="seg" role="group" aria-label="界面模式" hidden>
+      <button type="button" data-mode="read" aria-pressed="true" title="只看原文与译文">对照阅读</button>
+      <button type="button" data-mode="diagram" aria-pressed="false" title="只看结构图">结构图</button>
+    </div>
+  </div>
+  <div class="top-side top-right">
+    <div id="layoutSwitch" class="seg" role="group" aria-label="对照排版" hidden>
+      <button type="button" data-layout="rows" aria-pressed="true" title="每节原文在上、译文在下">逐节</button>
+      <button type="button" data-layout="cols" aria-pressed="false" title="原文、译文左右两栏，各按段落排">左右</button>
+      <button type="button" data-layout="zh" aria-pressed="false" title="只看译文">译文</button>
+    </div>
+    <button type="button" id="themeToggle" class="icon-btn" title="切换到黑夜模式" aria-pressed="false" hidden></button>
+    <div class="settings" id="settings" hidden>
+      <button type="button" id="settingsBtn" class="icon-btn" title="设置" aria-haspopup="true" aria-expanded="false"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button>
+      <div id="settingsPop" class="settings-pop" hidden>
+        <div class="set-sect">结构图</div>
+        <div id="settingsDiagram" class="set-group"></div>
+      </div>
+    </div>
+  </div>
+</header>
+<h1 class="sr-only">撒母耳记下 第 3 章</h1>
+<div id="reader" class="bs-diagram ot">
+  <main>
+    <section class="card" id="textCard"><div id="rows" class="rows">
+<div class="ptitle">押尼珥要使以色列归向大卫</div>
+<div class="vrow" id="v1" data-bcv="10003001"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="10003001">1</span>וַתְּהִ֤י הַמִּלְחָמָה֙ אֲרֻכָּ֔ה בֵּ֚ין בֵּ֣ית שָׁא֔וּל וּבֵ֖ין בֵּ֣ית דָּוִ֑ד וְדָוִד֙ הֹלֵ֣ךְ וְחָזֵ֔ק וּבֵ֥ית שָׁא֖וּל הֹלְכִ֥ים וְדַלִּֽים׃ <span class="pesamekh closed" title="封闭段（סתומה）：行内空开">ס</span> </div><div class="vzh trans">扫罗家与大卫家之间的战争是长久的。大卫越来越强盛，扫罗家却越来越弱。</div></div>
+<div class="vrow" id="v2" data-bcv="10003002"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="10003002">2</span>וַיִּוָלְד֧וּ<span class="kt o">וילדו<span class="qb">写</span></span> לְדָוִ֛ד בָּנִ֖ים בְּחֶבְר֑וֹן וַיְהִ֤י בְכוֹרוֹ֙ אַמְנ֔וֹן לַאֲחִינֹ֖עַם הַיִּזְרְעֵאלִֽת׃ </div><div class="vzh trans">大卫在希伯仑有儿子出生：他的长子是暗嫩，出自耶斯列人亚希暖；</div></div>
+<div class="vrow" id="v3" data-bcv="10003003"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="10003003">3</span>וּמִשְׁנֵ֣הוּ כִלְאָ֔ב לַאֲ‍ֽבִיגַ֕יִל<span class="kt o">לאביגל<span class="qb">写</span></span> אֵ֖שֶׁת נָבָ֣ל הַֽכַּרְמְלִ֑י וְהַשְּׁלִשִׁי֙ אַבְשָׁל֣וֹם בֶּֽן־מַעֲכָ֔ה בַּת־תַּלְמַ֖י מֶ֥לֶךְ גְּשֽׁוּר׃ </div><div class="vzh trans">他的次子是基利押，出自迦密人拿八的妻子亚比该；第三个是押沙龙，基述王达买的女儿玛迦的儿子；</div></div>
+<div class="vrow" id="v4" data-bcv="10003004"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="10003004">4</span>וְהָרְבִיעִ֖י אֲדֹנִיָּ֣ה בֶן־חַגִּ֑ית וְהַחֲמִישִׁ֖י שְׁפַטְיָ֥ה בֶן־אֲבִיטָֽל׃ </div><div class="vzh trans">第四个是哈及的儿子亚多尼雅；第五个是亚比她的儿子示法提雅；</div></div>
+<div class="vrow" id="v5" data-bcv="10003005"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="10003005">5</span>וְהַשִׁשִּׁי יִתְרְעָ֔ם לְעֶגְלָ֖ה אֵ֣שֶׁת דָּוִ֑ד אֵ֛לֶּה יֻלְּד֥וּ לְדָוִ֖ד בְּחֶבְרֽוֹן׃ <span class="pesamekh" title="开放段（פתוחה）：另起一行">פ</span> </div><div class="vzh trans">第六个是以特念，出自大卫的妻子以格拉。这些是在希伯仑给大卫生下的。</div></div>
+<div class="vrow pstart" id="v6" data-bcv="10003006"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="10003006">6</span>וַיְהִ֗י בִּֽהְיוֹת֙ הַמִּלְחָמָ֔ה בֵּ֚ין בֵּ֣ית שָׁא֔וּל וּבֵ֖ין בֵּ֣ית דָּוִ֑ד וְאַבְנֵ֛ר הָיָ֥ה מִתְחַזֵּ֖ק בְּבֵ֥ית שָׁאֽוּל׃ </div><div class="vzh trans">当扫罗家与大卫家之间有战争的时候，押尼珥一直在扫罗家使自己强大。</div></div>
+<div class="vrow" id="v7" data-bcv="10003007"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="10003007">7</span>וּלְשָׁא֣וּל פִּלֶ֔גֶשׁ וּשְׁמָ֖הּ רִצְפָּ֣ה בַת־אַיָּ֑ה וַיֹּ֙אמֶר֙ אֶל־אַבְנֵ֔ר מַדּ֥וּעַ בָּ֖אתָה אֶל־פִּילֶ֥גֶשׁ אָבִֽי׃ </div><div class="vzh trans">扫罗有妾，她名叫利斯巴，是爱亚的女儿。他对押尼珥说：“你为什么进到我父亲的妾那里？”</div></div>
+<div class="vrow" id="v8" data-bcv="10003008"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="10003008">8</span>וַיִּחַר֩ לְאַבְנֵ֨ר מְאֹ֜ד עַל־דִּבְרֵ֣י אִֽישׁ־בֹּ֗שֶׁת וַיֹּ֙אמֶר֙ הֲרֹ֨אשׁ כֶּ֥לֶב אָנֹ֘כִי֮ אֲשֶׁ֣ר לִֽיהוּדָה֒ הַיּ֨וֹם אֶֽעֱשֶׂה־חֶ֜סֶד עִם־בֵּ֣ית׀ שָׁא֣וּל אָבִ֗יךָ אֶל־אֶחָיו֙ וְאֶל־מֵ֣רֵעֵ֔הוּ וְלֹ֥א הִמְצִיתִ֖ךָ בְּיַד־דָּוִ֑ד וַתִּפְקֹ֥ד עָלַ֛י עֲוֺ֥ן הָאִשָּׁ֖ה הַיּֽוֹם׃ </div><div class="vzh trans">押尼珥因伊施波设的话非常生气，说：“难道我是属犹大的狗头吗？今天我向你父亲扫罗的家、向他的弟兄和他的朋友行慈爱，没有使你落在大卫手里，你今天却向我追究那女人的罪孽！</div></div>
+<div class="vrow" id="v9" data-bcv="10003009"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="10003009">9</span>כֹּֽה־יַעֲשֶׂ֤ה אֱלֹהִים֙ לְאַבְנֵ֔ר וְכֹ֖ה יֹסִ֣יף ל֑וֹ כִּ֗י כַּאֲשֶׁ֨ר נִשְׁבַּ֤ע יְהוָה֙ לְדָוִ֔ד כִּֽי־כֵ֖ן אֶֽעֶשֶׂה־לּֽוֹ׃ </div><div class="vzh trans">愿神向押尼珥这样行，并且这样再加给他！耶和华怎样向大卫起誓，我就必怎样为他行：</div></div>
+<div class="vrow" id="v10" data-bcv="10003010"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="10003010">10</span>לְהַֽעֲבִ֥יר הַמַּמְלָכָ֖ה מִבֵּ֣ית שָׁא֑וּל וּלְהָקִ֞ים אֶת־כִּסֵּ֣א דָוִ֗ד עַל־יִשְׂרָאֵל֙ וְעַל־יְהוּדָ֔ה מִדָּ֖ן וְעַד־בְּאֵ֥ר שָֽׁבַע׃ </div><div class="vzh trans">将王国从扫罗家移走，建立大卫的宝座，在以色列和犹大之上，从但直到别是巴。”</div></div>
+<div class="vrow" id="v11" data-bcv="10003011"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="10003011">11</span>וְלֹֽא־יָכֹ֣ל ע֔וֹד לְהָשִׁ֥יב אֶת־אַבְנֵ֖ר דָּבָ֑ר מִיִּרְאָת֖וֹ אֹתֽוֹ׃ <span class="pesamekh closed" title="封闭段（סתומה）：行内空开">ס</span> </div><div class="vzh trans">他再也不能回话给押尼珥，因为畏惧他。</div></div>
+<div class="vrow" id="v12" data-bcv="10003012"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="10003012">12</span>וַיִּשְׁלַח֩ אַבְנֵ֨ר מַלְאָכִ֧ים׀ אֶל־דָּוִ֛ד תַּחְתָּ֥יו<span class="kt o">תחתו<span class="qb">写</span></span> לֵאמֹ֖ר לְמִי־אָ֑רֶץ לֵאמֹ֗ר כָּרְתָ֤ה בְרִֽיתְךָ֙ אִתִּ֔י וְהִנֵּה֙ יָדִ֣י עִמָּ֔ךְ לְהָסֵ֥ב אֵלֶ֖יךָ אֶת־כָּל־יִשְׂרָאֵֽל׃ </div><div class="vzh trans">押尼珥派使者代他到大卫那里，说：“地属于谁？”又说：“你与我立你的约吧，看哪，我的手与你同在，要使全以色列转向你。”</div></div>
+<div class="vrow" id="v13" data-bcv="10003013"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="10003013">13</span>וַיֹּ֣אמֶר ט֔וֹב אֲנִ֕י אֶכְרֹ֥ת אִתְּךָ֖ בְּרִ֑ית אַ֣ךְ דָּבָ֣ר אֶחָ֡ד אָנֹכִי֩ שֹׁאֵ֨ל מֵאִתְּךָ֤ לֵאמֹר֙ לֹא־תִרְאֶ֣ה אֶת־פָּנַ֔י כִּ֣י׀ אִם־לִפְנֵ֣י הֱבִיאֲךָ֗ אֵ֚ת מִיכַ֣ל בַּת־שָׁא֔וּל בְּבֹאֲךָ֖ לִרְא֥וֹת אֶת־פָּנָֽי׃ <span class="pesamekh closed" title="封闭段（סתומה）：行内空开">ס</span> </div><div class="vzh trans">他说：“好，我要与你立约。只是有一件事，我向你要求，说：‘你不得见我的面，除非你来见我面的时候，先把扫罗的女儿米甲带来。’”</div></div>
+<div class="vrow" id="v14" data-bcv="10003014"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="10003014">14</span>וַיִּשְׁלַ֤ח דָּוִד֙ מַלְאָכִ֔ים אֶל־אִֽישׁ־בֹּ֥שֶׁת בֶּן־שָׁא֖וּל לֵאמֹ֑ר תְּנָ֤ה אֶת־אִשְׁתִּי֙ אֶת־מִיכַ֔ל אֲשֶׁר֙ אֵרַ֣שְׂתִּי לִ֔י בְּמֵאָ֖ה עָרְל֥וֹת פְּלִשְׁתִּֽים׃ </div><div class="vzh trans">大卫派使者到扫罗的儿子伊施波设那里，说：“把我妻子米甲给<span class="added">我</span>吧。她是我用非利士人的一百个包皮为自己聘定的。”</div></div>
+<div class="vrow" id="v15" data-bcv="10003015"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="10003015">15</span>וַיִּשְׁלַח֙ אִ֣ישׁ בֹּ֔שֶׁת וַיִּקָּחֶ֖הָ מֵ֣עִֽם אִ֑ישׁ מֵעִ֖ם פַּלְטִיאֵ֥ל בֶּן־לָֽיִשׁ<span class="kt o">לוש<span class="qb">写</span></span>׃ </div><div class="vzh trans">伊施波设派<span class="added">人</span>去，把她从丈夫那里、从拉亿的儿子帕铁那里带走。</div></div>
+<div class="vrow" id="v16" data-bcv="10003016"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="10003016">16</span>וַיֵּ֨לֶךְ אִתָּ֜הּ אִישָׁ֗הּ הָל֧וֹךְ וּבָכֹ֛ה אַחֲרֶ֖יהָ עַד־בַּֽחֻרִ֑ים וַיֹּ֨אמֶר אֵלָ֥יו אַבְנֵ֛ר לֵ֥ךְ שׁ֖וּב וַיָּשֹֽׁב׃ </div><div class="vzh trans">她丈夫和她一起走，边走边哭泣，在她身后直到巴户琳。押尼珥对他说：“走吧，回去！”他就回去了。</div></div>
+<div class="vrow" id="v17" data-bcv="10003017"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="10003017">17</span>וּדְבַר־אַבְנֵ֣ר הָיָ֔ה עִם־זִקְנֵ֥י יִשְׂרָאֵ֖ל לֵאמֹ֑ר גַּם־תְּמוֹל֙ גַּם־שִׁלְשֹׁ֔ם הֱיִיתֶ֞ם מְבַקְשִׁ֧ים אֶת־דָּוִ֛ד לְמֶ֖לֶךְ עֲלֵיכֶֽם׃ </div><div class="vzh trans">押尼珥与以色列的长老有话，说：“昨天也好，前天也好，你们一直在寻找大卫作你们的王。</div></div>
+<div class="vrow" id="v18" data-bcv="10003018"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="10003018">18</span>וְעַתָּ֖ה עֲשׂ֑וּ כִּ֣י יְהוָ֗ה אָמַ֤ר אֶל־דָּוִד֙ לֵאמֹ֔ר בְּיַ֣ד׀ דָּוִ֣ד עַבְדִּ֗י הוֹשִׁ֜יעַ אֶת־עַמִּ֤י יִשְׂרָאֵל֙ מִיַּ֣ד פְּלִשְׁתִּ֔ים וּמִיַּ֖ד כָּל־אֹיְבֵיהֶֽם׃ </div><div class="vzh trans">现在你们做吧，因为耶和华对大卫说过话，说：‘借着我仆人大卫的手，要拯救我的百姓以色列脱离非利士人的手，脱离他们所有仇敌的手。’”</div></div>
+<div class="vrow" id="v19" data-bcv="10003019"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="10003019">19</span>וַיְדַבֵּ֥ר גַּם־אַבְנֵ֖ר בְּאָזְנֵ֣י בִנְיָמִ֑ין וַיֵּ֣לֶךְ גַּם־אַבְנֵ֗ר לְדַבֵּ֞ר בְּאָזְנֵ֤י דָוִד֙ בְּחֶבְר֔וֹן אֵ֤ת כָּל־אֲשֶׁר־טוֹב֙ בְּעֵינֵ֣י יִשְׂרָאֵ֔ל וּבְעֵינֵ֖י כָּל־בֵּ֥ית בִּנְיָמִֽן׃ </div><div class="vzh trans">押尼珥也在便雅悯耳中讲了。押尼珥也去把凡以色列眼中和便雅悯全家眼中以为好的，在希伯仑讲在大卫耳中。</div></div>
+<div class="vrow" id="v20" data-bcv="10003020"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="10003020">20</span>וַיָּבֹ֨א אַבְנֵ֤ר אֶל־דָּוִד֙ חֶבְר֔וֹן וְאִתּ֖וֹ עֶשְׂרִ֣ים אֲנָשִׁ֑ים וַיַּ֨עַשׂ דָּוִ֧ד לְאַבְנֵ֛ר וְלַאֲנָשִׁ֥ים אֲשֶׁר־אִתּ֖וֹ מִשְׁתֶּֽה׃ </div><div class="vzh trans">押尼珥来到希伯仑大卫那里，与他一起的有二十个人。大卫为押尼珥和与他一起的人办了宴席。</div></div>
+<div class="vrow" id="v21" data-bcv="10003021"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="10003021">21</span>וַיֹּ֣אמֶר אַבְנֵ֣ר אֶל־דָּוִ֡ד אָק֣וּמָה׀ וְֽאֵלֵ֡כָה וְאֶקְבְּצָה֩ אֶל־אֲדֹנִ֨י הַמֶּ֜לֶךְ אֶת־כָּל־יִשְׂרָאֵ֗ל וְיִכְרְת֤וּ אִתְּךָ֙ בְּרִ֔ית וּמָ֣לַכְתָּ֔ בְּכֹ֥ל אֲשֶׁר־תְּאַוֶּ֖ה נַפְשֶׁ֑ךָ וַיְּשַׁלַּ֥ח דָּוִ֛ד אֶת־אַבְנֵ֖ר וַיֵּ֥לֶךְ בְּשָׁלֽוֹם׃ </div><div class="vzh trans">押尼珥对大卫说：“我要起来，我要去，我要将全以色列招聚到我主我王那里，他们就与你立约，你就在你心所渴望的一切之上作王。”大卫送走押尼珥，他就平安地走了。</div></div>
+<div class="vrow" id="v22" data-bcv="10003022"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="10003022">22</span>וְהִנֵּה֩ עַבְדֵ֨י דָוִ֤ד וְיוֹאָב֙ בָּ֣א מֵֽהַגְּד֔וּד וְשָׁלָ֥ל רָ֖ב עִמָּ֣ם הֵבִ֑יאוּ וְאַבְנֵ֗ר אֵינֶ֤נּוּ עִם־דָּוִד֙ בְּחֶבְר֔וֹן כִּ֥י שִׁלְּח֖וֹ וַיֵּ֥לֶךְ בְּשָׁלֽוֹם׃ </div><div class="vzh trans">看哪，大卫的仆人和约押从劫掠队来了，他们随身带来许多掠物。那时押尼珥不在希伯仑大卫那里，因为他已把他送走，他就平安地走了。</div></div>
+<div class="vrow" id="v23" data-bcv="10003023"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="10003023">23</span>וְיוֹאָ֛ב וְכָל־הַצָּבָ֥א אֲשֶׁר־אִתּ֖וֹ בָּ֑אוּ וַיַּגִּ֤דוּ לְיוֹאָב֙ לֵאמֹ֔ר בָּֽא־אַבְנֵ֤ר בֶּן־נֵר֙ אֶל־הַמֶּ֔לֶךְ וַֽיְשַׁלְּחֵ֖הוּ וַיֵּ֥לֶךְ בְּשָׁלֽוֹם׃ </div><div class="vzh trans">约押和与他一起的整支军队来到，<span class="added">有人</span>告诉约押，说：“尼珥的儿子押尼珥来到王那里，他把他送走，他就平安地走了。”</div></div>
+<div class="vrow" id="v24" data-bcv="10003024"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="10003024">24</span>וַיָּבֹ֤א יוֹאָב֙ אֶל־הַמֶּ֔לֶךְ וַיֹּ֖אמֶר מֶ֣ה עָשִׂ֑יתָה הִנֵּה־בָ֤א אַבְנֵר֙ אֵלֶ֔יךָ לָמָּה־זֶּ֥ה שִׁלַּחְתּ֖וֹ וַיֵּ֥לֶךְ הָלֽוֹךְ׃ </div><div class="vzh trans">约押来到王那里，说：“你做了什么？看哪，押尼珥来到你这里，你为什么把他送走，他就真的走了呢？</div></div>
+<div class="vrow" id="v25" data-bcv="10003025"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="10003025">25</span>יָדַ֙עְתָּ֙ אֶת־אַבְנֵ֣ר בֶּן־נֵ֔ר כִּ֥י לְפַתֹּתְךָ֖ בָּ֑א וְלָדַ֜עַת אֶת־מוֹצָֽאֲךָ֙ וְאֶת־מ֣וֹבָאֶ֔ךָ<span class="kt o">מבואך<span class="qb">写</span></span> וְלָדַ֕עַת אֵ֛ת כָּל־אֲשֶׁ֥ר אַתָּ֖ה עֹשֶֽׂה׃ </div><div class="vzh trans">你知道尼珥的儿子押尼珥，他来是要欺骗你，要知道你的出、你的入，又要知道凡你正在做的。”</div></div>
+<div class="ptitle">约押杀死押尼珥</div>
+<div class="vrow" id="v26" data-bcv="10003026"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="10003026">26</span>וַיֵּצֵ֤א יוֹאָב֙ מֵעִ֣ם דָּוִ֔ד וַיִּשְׁלַ֤ח מַלְאָכִים֙ אַחֲרֵ֣י אַבְנֵ֔ר וַיָּשִׁ֥בוּ אֹת֖וֹ מִבּ֣וֹר הַסִּרָ֑ה וְדָוִ֖ד לֹ֥א יָדָֽע׃ </div><div class="vzh trans">约押从大卫那里出来，派使者到押尼珥身后，他们就把他从西拉蓄水井带回来，大卫却不知道。</div></div>
+<div class="vrow" id="v27" data-bcv="10003027"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="10003027">27</span>וַיָּ֤שָׁב אַבְנֵר֙ חֶבְר֔וֹן וַיַּטֵּ֤הוּ יוֹאָב֙ אֶל־תּ֣וֹךְ הַשַּׁ֔עַר לְדַבֵּ֥ר אִתּ֖וֹ בַּשֶּׁ֑לִי וַיַּכֵּ֤הוּ שָׁם֙ הַחֹ֔מֶשׁ וַיָּ֕מָת בְּדַ֖ם עֲשָׂה־אֵ֥ל אָחִֽיו׃ </div><div class="vzh trans">押尼珥回到希伯仑，约押把他带到一旁，到城门当中，要在安静中与他讲话，就在那里击打他的肚腹，他就死了，因他兄弟亚撒黑的血。</div></div>
+<div class="vrow" id="v28" data-bcv="10003028"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="10003028">28</span>וַיִּשְׁמַ֤ע דָּוִד֙ מֵאַ֣חֲרֵי כֵ֔ן וַיֹּ֗אמֶר נָקִ֨י אָנֹכִ֧י וּמַמְלַכְתִּ֛י מֵעִ֥ם יְהוָ֖ה עַד־עוֹלָ֑ם מִדְּמֵ֖י אַבְנֵ֥ר בֶּן־נֵֽר׃ </div><div class="vzh trans">此后大卫听见了，就说：“对尼珥的儿子押尼珥的血，我和我的国在耶和华那里是清白的，直到永久。</div></div>
+<div class="vrow" id="v29" data-bcv="10003029"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="10003029">29</span>יָחֻ֙לוּ֙ עַל־רֹ֣אשׁ יוֹאָ֔ב וְאֶ֖ל כָּל־בֵּ֣ית אָבִ֑יו וְֽאַל־יִכָּרֵ֣ת מִבֵּ֣ית יוֹאָ֡ב זָ֠ב וּמְצֹרָ֞ע וּמַחֲזִ֥יק בַּפֶּ֛לֶךְ וְנֹפֵ֥ל בַּחֶ֖רֶב וַחֲסַר־לָֽחֶם׃ </div><div class="vzh trans">愿他旋转，临到约押的头，临到他父亲的全家！愿患漏症的、患麻风的、抓住纺锤的、倒在刀剑下的、缺乏饼的，不从约押的家被剪除！</div></div>
+<div class="vrow" id="v30" data-bcv="10003030"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="10003030">30</span>וְיוֹאָב֙ וַאֲבִישַׁ֣י אָחִ֔יו הָרְג֖וּ לְאַבְנֵ֑ר עַל֩ אֲשֶׁ֨ר הֵמִ֜ית אֶת־עֲשָׂה־אֵ֧ל אֲחִיהֶ֛ם בְּגִבְע֖וֹן בַּמִּלְחָמָֽה׃ <span class="pesamekh" title="开放段（פתוחה）：另起一行">פ</span> </div><div class="vzh trans">约押和他兄弟亚比筛杀了押尼珥，是因为他在基遍的战斗中杀死了他们的兄弟亚撒黑。</div></div>
+<div class="ptitle">以色列人知道王没有杀押尼珥</div>
+<div class="vrow pstart" id="v31" data-bcv="10003031"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="10003031">31</span>וַיֹּאמֶר֩ דָּוִ֨ד אֶל־יוֹאָ֜ב וְאֶל־כָּל־הָעָ֣ם אֲשֶׁר־אִתּ֗וֹ קִרְע֤וּ בִגְדֵיכֶם֙ וְחִגְר֣וּ שַׂקִּ֔ים וְסִפְד֖וּ לִפְנֵ֣י אַבְנֵ֑ר וְהַמֶּ֣לֶךְ דָּוִ֔ד הֹלֵ֖ךְ אַחֲרֵ֥י הַמִּטָּֽה׃ </div><div class="vzh trans">大卫对约押和与他在一起的所有百姓说：“撕裂你们的衣服，束上麻布，在押尼珥面前哀哭！”大卫王正走在灵床后面。</div></div>
+<div class="vrow" id="v32" data-bcv="10003032"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="10003032">32</span>וַיִּקְבְּר֥וּ אֶת־אַבְנֵ֖ר בְּחֶבְר֑וֹן וַיִשָּׂ֧א הַמֶּ֣לֶךְ אֶת־קוֹל֗וֹ וַיֵּבְךְּ֙ אֶל־קֶ֣בֶר אַבְנֵ֔ר וַיִּבְכּ֖וּ כָּל־הָעָֽם׃ <span class="pesamekh" title="开放段（פתוחה）：另起一行">פ</span> </div><div class="vzh trans"><span class="added">有人</span>把押尼珥埋葬在希伯仑。王提高他的声音，向着押尼珥的坟地哭泣，所有百姓也哭泣。</div></div>
+<div class="vrow pstart" id="v33" data-bcv="10003033"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="10003033">33</span>וַיְקֹנֵ֥ן הַמֶּ֛לֶךְ אֶל־אַבְנֵ֖ר וַיֹּאמַ֑ר <br><span class="cl"></span>הַכְּמ֥וֹת נָבָ֖ל יָמ֥וּת אַבְנֵֽר׃ </div><div class="vzh trans">王为押尼珥哀唱，说：“押尼珥要像愚妄人的死亡那样死吗？</div></div>
+<div class="vrow" id="v34" data-bcv="10003034"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="10003034">34</span>יָדֶ֣ךָ לֹֽא־אֲסֻר֗וֹת <br><span class="cl"></span>וְרַגְלֶ֙יךָ֙ לֹא־לִנְחֻשְׁתַּ֣יִם הֻגַּ֔שׁוּ <br><span class="cl"></span>כִּנְפ֛וֹל לִפְנֵ֥י בְנֵֽי־עַוְלָ֖ה נָפָ֑לְתָּ וַיֹּסִ֥פוּ כָל־הָעָ֖ם לִבְכּ֥וֹת עָלָֽיו׃ </div><div class="vzh trans">你的手没有被捆绑，<br><span class="cl"></span>你的脚没有被送进铜链；<br><span class="cl"></span>像倒在不义之子面前那样，你倒下了。”</div></div>
+<div class="vrow" id="v35" data-bcv="10003035"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="10003035">35</span>וַיָּבֹ֣א כָל־הָעָ֗ם לְהַבְר֧וֹת אֶת־דָּוִ֛ד לֶ֖חֶם בְּע֣וֹד הַיּ֑וֹם וַיִּשָּׁבַ֨ע דָּוִ֜ד לֵאמֹ֗ר כֹּ֣ה יַעֲשֶׂה־לִּ֤י אֱלֹהִים֙ וְכֹ֣ה יֹסִ֔יף כִּ֣י אִם־לִפְנֵ֧י בֽוֹא־הַשֶּׁ֛מֶשׁ אֶטְעַם־לֶ֖חֶם א֥וֹ כָל־מְאֽוּמָה׃ </div><div class="vzh trans">所有百姓来趁还是白天的时候让大卫吃饼，大卫却起誓，说：“愿神这样对我行，并且这样再加，如果我在太阳落下之前尝饼或任何东西！”</div></div>
+<div class="vrow" id="v36" data-bcv="10003036"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="10003036">36</span>וְכָל־הָעָ֣ם הִכִּ֔ירוּ וַיִּיטַ֖ב בְּעֵֽינֵיהֶ֑ם כְּכֹל֙ אֲשֶׁ֣ר עָשָׂ֣ה הַמֶּ֔לֶךְ בְּעֵינֵ֥י כָל־הָעָ֖ם טֽוֹב׃ </div><div class="vzh trans">所有百姓认出来了，这在他们眼中合意；正如王所做的一切，在所有百姓眼中都是好的。</div></div>
+<div class="vrow" id="v37" data-bcv="10003037"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="10003037">37</span>וַיֵּדְע֧וּ כָל־הָעָ֛ם וְכָל־יִשְׂרָאֵ֖ל בַּיּ֣וֹם הַה֑וּא כִּ֣י לֹ֤א הָיְתָה֙ מֵֽהַמֶּ֔לֶךְ לְהָמִ֖ית אֶת־אַבְנֵ֥ר בֶּן־נֵֽר׃ <span class="pesamekh" title="开放段（פתוחה）：另起一行">פ</span> </div><div class="vzh trans">那天，所有百姓和全以色列都知道杀死尼珥的儿子押尼珥不是出于王。</div></div>
+<div class="vrow pstart" id="v38" data-bcv="10003038"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="10003038">38</span>וַיֹּ֥אמֶר הַמֶּ֖לֶךְ אֶל־עֲבָדָ֑יו הֲל֣וֹא תֵדְע֔וּ כִּי־שַׂ֣ר וְגָד֗וֹל נָפַ֛ל הַיּ֥וֹם הַזֶּ֖ה בְּיִשְׂרָאֵֽל׃ </div><div class="vzh trans">王对他的仆人说：“你们不知道今天以色列中有一位长官、伟大的人倒下了吗？</div></div>
+<div class="vrow" id="v39" data-bcv="10003039"><div class="vsrc text-line o" lang="hbo"><span class="vn" data-bcv="10003039">39</span>וְאָנֹכִ֨י הַיּ֥וֹם רַךְ֙ וּמָשׁ֣וּחַ מֶ֔לֶךְ וְהָאֲנָשִׁ֥ים הָאֵ֛לֶּה בְּנֵ֥י צְרוּיָ֖ה קָשִׁ֣ים מִמֶּ֑נִּי יְשַׁלֵּ֧ם יְהוָ֛ה לְעֹשֵׂ֥ה הָרָעָ֖ה כְּרָעָתֽוֹ׃ <span class="pesamekh" title="开放段（פתוחה）：另起一行">פ</span> </div><div class="vzh trans">而我今天柔弱，又是被膏的王；这些人，洗鲁雅的儿子，比我强硬。愿耶和华偿还行恶的人，照着他的恶！”</div></div>
+    </div></section>
+  </main>
+</div>
+<div id="feedback" data-feedback="none" data-chapter="2-samuel/3" data-version="1" hidden></div>
+
+<footer class="foot">译文与结构分析 © 圣经原文辅读，<a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hans">CC BY 4.0</a> · <a href="../../about/">关于、数据来源与许可</a> · <a href="../../changelog/">更新记录</a></footer>
+<script src="data.js?v=cc2fea3a" defer></script>
+<script src="../../assets/books.js?v=23d9fbca" defer></script>
+<script src="../../assets/site.js?v=838d3d51" defer></script>
+</body>
+</html>
