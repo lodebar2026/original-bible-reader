@@ -810,7 +810,7 @@ body.mode-read #rows .vzh.trans {
   color: inherit;
   border-bottom: 2px solid #d39b00;
   border-radius: 3px 3px 0 0;
-  padding: 0 1px;
+  padding: 0;
   box-decoration-break: clone;
   -webkit-box-decoration-break: clone;
 }
