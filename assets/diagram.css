@@ -551,6 +551,14 @@
   user-select: none;
   padding: 0 1px;
 }
+.bs-diagram .trans .brief::after {
+  content: "\ff08" attr(data-brief) "\ff09";
+  font-size: 0.82em;
+  color: var(--muted);
+}
+.bs-diagram .hide-brief .brief {
+  display: none;
+}
 .bs-diagram .trans .wn.sel,
 .bs-diagram .trans .nm.sel {
   background: var(--hl);
