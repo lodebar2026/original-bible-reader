@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>马可福音原文与中文对照 · 圣经原文辅读</title>
+<meta name="description" content="马可福音原文与中文译文对照，已公开 16 章。神儿子的福音开始；耶稣带着权柄在加利利宣讲；耶稣的权柄受到质疑；跟随的人与外面的人分开；耶稣的能力使人问他是谁；门徒奉差遣却还不明白；耶稣在路上预告受死和复活；耶稣在圣殿与首领对立；耶稣预告圣殿被毁和人子来临；耶稣被交出、被捉拿；耶稣被定罪钉死。">
+<link rel="icon" href="data:,">
+<link rel="canonical" href="https://lodebar2026.github.io/original-bible-reader/mark/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="圣经原文辅读">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="马可福音原文与中文对照 · 圣经原文辅读">
+<meta property="og:description" content="马可福音原文与中文译文对照，已公开 16 章。神儿子的福音开始；耶稣带着权柄在加利利宣讲；耶稣的权柄受到质疑；跟随的人与外面的人分开；耶稣的能力使人问他是谁；门徒奉差遣却还不明白；耶稣在路上预告受死和复活；耶稣在圣殿与首领对立；耶稣预告圣殿被毁和人子来临；耶稣被交出、被捉拿；耶稣被定罪钉死。">
+<meta property="og:url" content="https://lodebar2026.github.io/original-bible-reader/mark/">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Book","name":"马可福音","url":"https://lodebar2026.github.io/original-bible-reader/mark/","inLanguage":"zh-CN","description":"马可福音原文与中文译文对照，已公开 16 章。神儿子的福音开始；耶稣带着权柄在加利利宣讲；耶稣的权柄受到质疑；跟随的人与外面的人分开；耶稣的能力使人问他是谁；门徒奉差遣却还不明白；耶稣在路上预告受死和复活；耶稣在圣殿与首领对立；耶稣预告圣殿被毁和人子来临；耶稣被交出、被捉拿；耶稣被定罪钉死。","author":{"@type":"Organization","name":"圣经原文辅读","url":"https://lodebar2026.github.io/original-bible-reader/"},"isPartOf":{"@type":"WebSite","name":"圣经原文辅读","url":"https://lodebar2026.github.io/original-bible-reader/","inLanguage":"zh-CN"}}]}</script>
+<script>try { document.documentElement.dataset.theme = localStorage.getItem('bs-theme') || ''; } catch (e) {}</script>
+<link rel="stylesheet" href="../assets/site.css?v=0ea3048d">
+</head>
+<body class="plain" data-root="../" data-book="mark" data-chapter="">
+<header id="top">
+  <div class="top-side top-left">
+    <a class="site-name" href="../genesis/1/">圣经原文辅读</a>
+    <a class="grammar-link" href="../articles/grammar/" title="原文语法怎样影响经文理解">语法</a>
+    <a href="../about/">关于</a>
+    <a href="../changelog/">更新记录</a>
+  </div>
+  <div class="top-center">
+    <div id="refPicker" class="ref-picker">
+      <button type="button" id="refPrev" aria-label="上一章" disabled><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <a id="refBtn" href="../mark/" title="选择书卷与章"><span id="refBook">马可福音</span><span id="refChapter"></span></a>
+      <button type="button" id="refNext" aria-label="下一章" disabled><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+      <div id="refPop" class="ref-pop" hidden></div>
+    </div>
+    
+    <div id="modeSwitch" class="seg" role="group" aria-label="界面模式" hidden>
+      <button type="button" data-mode="read" aria-pressed="true" title="只看原文与译文">对照阅读</button>
+      <button type="button" data-mode="diagram" aria-pressed="false" title="只看结构图">结构图</button>
+    </div>
+  </div>
+  <div class="top-side top-right">
+    <div id="layoutSwitch" class="seg" role="group" aria-label="对照排版" hidden>
+      <button type="button" data-layout="rows" aria-pressed="false" title="每节原文在上、译文在下">逐节</button>
+      <button type="button" data-layout="cols" aria-pressed="true" title="原文、译文左右两栏，各按段落排">左右</button>
+      <button type="button" data-layout="zh" aria-pressed="false" title="只看译文">译文</button>
+    </div>
+    <button type="button" id="themeToggle" class="icon-btn" title="切换到黑夜模式" aria-pressed="false" hidden></button>
+    <div class="settings" id="settings" hidden>
+      <button type="button" id="settingsBtn" class="icon-btn" title="设置" aria-haspopup="true" aria-expanded="false"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button>
+      <div id="settingsPop" class="settings-pop" hidden>
+        <div class="set-sect">结构图</div>
+        <div id="settingsDiagram" class="set-group"></div>
+      </div>
+    </div>
+  </div>
+</header>
+<main class="page">
+  <h1>马可福音</h1>
+  <div class="rpp-ch-grid rpp-inline"><a class="rpp-ch half" href="1/" title="AI 译稿，未经人工审校">1</a><a class="rpp-ch half" href="2/" title="AI 译稿，未经人工审校">2</a><a class="rpp-ch half" href="3/" title="AI 译稿，未经人工审校">3</a><a class="rpp-ch half" href="4/" title="AI 译稿，未经人工审校">4</a><a class="rpp-ch half" href="5/" title="AI 译稿，未经人工审校">5</a><a class="rpp-ch half" href="6/" title="AI 译稿，未经人工审校">6</a><a class="rpp-ch half" href="7/" title="AI 译稿，未经人工审校">7</a><a class="rpp-ch half" href="8/" title="AI 译稿，未经人工审校">8</a><a class="rpp-ch half" href="9/" title="AI 译稿，未经人工审校">9</a><a class="rpp-ch half" href="10/" title="AI 译稿，未经人工审校">10</a><a class="rpp-ch half" href="11/" title="AI 译稿，未经人工审校">11</a><a class="rpp-ch half" href="12/" title="AI 译稿，未经人工审校">12</a><a class="rpp-ch half" href="13/" title="AI 译稿，未经人工审校">13</a><a class="rpp-ch half" href="14/" title="AI 译稿，未经人工审校">14</a><a class="rpp-ch half" href="15/" title="AI 译稿，未经人工审校">15</a><a class="rpp-ch half" href="16/" title="AI 译稿，未经人工审校">16</a></div>
+  <div class="rpp-legend"><span><i class="done"></i>已审校</span><span><i class="half"></i>未审校</span><span><i class="todo"></i>尚未公开</span></div>
+  <h2>单元</h2>
+  <div class="unit"><strong><a href="1/">神儿子的福音开始</a></strong><span class="muted">约翰预告那更有能力的要来，天上的声音称耶稣为爱子，他受试探之后即将出来宣讲。</span></div>
+  <div class="unit"><strong><a href="1/#v14">耶稣带着权柄在加利利宣讲</a></strong><span class="muted">耶稣宣告神的国近了，呼召门徒，赶鬼治病，名声传开，人从各处到他那里来。</span></div>
+  <div class="unit"><strong><a href="2/">耶稣的权柄受到质疑</a></strong><span class="muted">名声传开之后，文士和法利赛人接连在赦罪、吃饭、禁食、安息日的事上质问他，最后商议要除掉他。</span></div>
+  <div class="unit"><strong><a href="3/#v7">跟随的人与外面的人分开</a></strong><span class="muted">有人要除掉耶稣，他却立了十二人；亲属和文士误解他，神的国的奥秘给了他身边的人，对外面的人只用比喻。</span></div>
+  <div class="unit"><strong><a href="4/#v35">耶稣的能力使人问他是谁</a></strong><span class="muted">讲完比喻的当天，风和海、不洁净的灵、疾病和死亡都服在他的能力之下，家乡的人却因他绊倒。</span></div>
+  <div class="unit"><strong><a href="6/#v6">门徒奉差遣却还不明白</a></strong><span class="muted">十二人奉差遣出去，又两次亲手分饼，工作也到了外邦人的地界；法利赛人仍来争论，门徒仍不明白，末了一个瞎子逐步看清。</span></div>
+  <div class="unit"><strong><a href="8/#v27">耶稣在路上预告受死和复活</a></strong><span class="muted">彼得刚说出耶稣是基督，耶稣就开始教导人子必须受苦；往耶路撒冷的路上他三次预告，门徒每次都不明白，他便教导他们怎样跟随。</span></div>
+  <div class="unit"><strong><a href="11/">耶稣在圣殿与首领对立</a></strong><span class="muted">耶稣到了耶路撒冷，进圣殿赶出做买卖的人，首领想除掉他，轮番来质问，直到没有人再敢问他。</span></div>
+  <div class="unit"><strong><a href="13/">耶稣预告圣殿被毁和人子来临</a></strong><span class="muted">耶稣离开圣殿，说它必被拆毁，又在橄榄园山上告诉门徒将来的灾难和人子的来临，要他们警醒。</span></div>
+  <div class="unit"><strong><a href="14/">耶稣被交出、被捉拿</a></strong><span class="muted">首领的图谋因犹大得以成就；耶稣预先说明自己的死，在祷告中顺从父的意愿，随后被捉拿，门徒都逃跑了。</span></div>
+  <div class="unit"><strong><a href="14/#v53">耶稣被定罪钉死</a></strong><span class="muted">耶稣在公会面前承认自己是基督，因此被定死罪，又以“犹太人的王”之名被钉十字架；他断气时，百夫长说他是神的儿子。</span></div>
+  <div class="unit"><strong><a href="16/">耶稣复活</a></strong><span class="muted">正如耶稣三次预告的，他复活了；他向不信的门徒显现，差他们往普天下传福音。</span></div>
+  <h2>其他书卷</h2>
+  <p><a href="../genesis/">创世记</a>、<a href="../ruth/">路得记</a>、<a href="../1-samuel/">撒母耳记上</a>、<a href="../2-samuel/">撒母耳记下</a>、<a href="../nehemiah/">尼希米记</a>、<a href="../ecclesiastes/">传道书</a>、<a href="../hosea/">何西阿书</a>、<a href="../amos/">阿摩司书</a>、<a href="../jonah/">约拿书</a>、<a href="../luke/">路加福音</a>、<a href="../acts/">使徒行传</a>、<a href="../1-timothy/">提摩太前书</a>、<a href="../2-timothy/">提摩太后书</a>、<a href="../james/">雅各书</a></p>
+</main>
+
+<footer class="foot">译文与结构分析 © 圣经原文辅读，<a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hans">CC BY 4.0</a> · <a href="../about/">关于、数据来源与许可</a> · <a href="../changelog/">更新记录</a></footer>
+<script src="../assets/books.js?v=b65e9d36" defer></script>
+<script src="../assets/site.js?v=ad4866b7" defer></script>
+</body>
+</html>

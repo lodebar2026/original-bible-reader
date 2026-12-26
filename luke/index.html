@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>路加福音原文与中文对照 · 圣经原文辅读</title>
+<meta name="description" content="路加福音原文与中文译文对照，已公开 24 章。神眷顾百姓，救主降生；约翰预备主的路，耶稣受圣灵；耶稣在加利利传福音，显出权柄；耶稣选立十二使徒，教导门徒；耶稣施行拯救，人问他是谁；门徒认出基督，听见他要受难；耶稣定意上耶路撒冷，差遣教导门徒；这世代求神迹，耶稣呼吁悔改；耶稣讲明谁能进神的国。">
+<link rel="icon" href="data:,">
+<link rel="canonical" href="https://lodebar2026.github.io/original-bible-reader/luke/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="圣经原文辅读">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="路加福音原文与中文对照 · 圣经原文辅读">
+<meta property="og:description" content="路加福音原文与中文译文对照，已公开 24 章。神眷顾百姓，救主降生；约翰预备主的路，耶稣受圣灵；耶稣在加利利传福音，显出权柄；耶稣选立十二使徒，教导门徒；耶稣施行拯救，人问他是谁；门徒认出基督，听见他要受难；耶稣定意上耶路撒冷，差遣教导门徒；这世代求神迹，耶稣呼吁悔改；耶稣讲明谁能进神的国。">
+<meta property="og:url" content="https://lodebar2026.github.io/original-bible-reader/luke/">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Book","name":"路加福音","url":"https://lodebar2026.github.io/original-bible-reader/luke/","inLanguage":"zh-CN","description":"路加福音原文与中文译文对照，已公开 24 章。神眷顾百姓，救主降生；约翰预备主的路，耶稣受圣灵；耶稣在加利利传福音，显出权柄；耶稣选立十二使徒，教导门徒；耶稣施行拯救，人问他是谁；门徒认出基督，听见他要受难；耶稣定意上耶路撒冷，差遣教导门徒；这世代求神迹，耶稣呼吁悔改；耶稣讲明谁能进神的国。","author":{"@type":"Organization","name":"圣经原文辅读","url":"https://lodebar2026.github.io/original-bible-reader/"},"isPartOf":{"@type":"WebSite","name":"圣经原文辅读","url":"https://lodebar2026.github.io/original-bible-reader/","inLanguage":"zh-CN"}}]}</script>
+<script>try { document.documentElement.dataset.theme = localStorage.getItem('bs-theme') || ''; } catch (e) {}</script>
+<link rel="stylesheet" href="../assets/site.css?v=0ea3048d">
+</head>
+<body class="plain" data-root="../" data-book="luke" data-chapter="">
+<header id="top">
+  <div class="top-side top-left">
+    <a class="site-name" href="../genesis/1/">圣经原文辅读</a>
+    <a class="grammar-link" href="../articles/grammar/" title="原文语法怎样影响经文理解">语法</a>
+    <a href="../about/">关于</a>
+    <a href="../changelog/">更新记录</a>
+  </div>
+  <div class="top-center">
+    <div id="refPicker" class="ref-picker">
+      <button type="button" id="refPrev" aria-label="上一章" disabled><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <a id="refBtn" href="../luke/" title="选择书卷与章"><span id="refBook">路加福音</span><span id="refChapter"></span></a>
+      <button type="button" id="refNext" aria-label="下一章" disabled><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+      <div id="refPop" class="ref-pop" hidden></div>
+    </div>
+    
+    <div id="modeSwitch" class="seg" role="group" aria-label="界面模式" hidden>
+      <button type="button" data-mode="read" aria-pressed="true" title="只看原文与译文">对照阅读</button>
+      <button type="button" data-mode="diagram" aria-pressed="false" title="只看结构图">结构图</button>
+    </div>
+  </div>
+  <div class="top-side top-right">
+    <div id="layoutSwitch" class="seg" role="group" aria-label="对照排版" hidden>
+      <button type="button" data-layout="rows" aria-pressed="false" title="每节原文在上、译文在下">逐节</button>
+      <button type="button" data-layout="cols" aria-pressed="true" title="原文、译文左右两栏，各按段落排">左右</button>
+      <button type="button" data-layout="zh" aria-pressed="false" title="只看译文">译文</button>
+    </div>
+    <button type="button" id="themeToggle" class="icon-btn" title="切换到黑夜模式" aria-pressed="false" hidden></button>
+    <div class="settings" id="settings" hidden>
+      <button type="button" id="settingsBtn" class="icon-btn" title="设置" aria-haspopup="true" aria-expanded="false"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button>
+      <div id="settingsPop" class="settings-pop" hidden>
+        <div class="set-sect">结构图</div>
+        <div id="settingsDiagram" class="set-group"></div>
+      </div>
+    </div>
+  </div>
+</header>
+<main class="page">
+  <h1>路加福音</h1>
+  <div class="rpp-ch-grid rpp-inline"><a class="rpp-ch half" href="1/" title="AI 译稿，未经人工审校">1</a><a class="rpp-ch half" href="2/" title="AI 译稿，未经人工审校">2</a><a class="rpp-ch half" href="3/" title="AI 译稿，未经人工审校">3</a><a class="rpp-ch half" href="4/" title="AI 译稿，未经人工审校">4</a><a class="rpp-ch half" href="5/" title="AI 译稿，未经人工审校">5</a><a class="rpp-ch half" href="6/" title="AI 译稿，未经人工审校">6</a><a class="rpp-ch half" href="7/" title="AI 译稿，未经人工审校">7</a><a class="rpp-ch half" href="8/" title="AI 译稿，未经人工审校">8</a><a class="rpp-ch half" href="9/" title="AI 译稿，未经人工审校">9</a><a class="rpp-ch half" href="10/" title="AI 译稿，未经人工审校">10</a><a class="rpp-ch half" href="11/" title="AI 译稿，未经人工审校">11</a><a class="rpp-ch half" href="12/" title="AI 译稿，未经人工审校">12</a><a class="rpp-ch half" href="13/" title="AI 译稿，未经人工审校">13</a><a class="rpp-ch half" href="14/" title="AI 译稿，未经人工审校">14</a><a class="rpp-ch half" href="15/" title="AI 译稿，未经人工审校">15</a><a class="rpp-ch half" href="16/" title="AI 译稿，未经人工审校">16</a><a class="rpp-ch half" href="17/" title="AI 译稿，未经人工审校">17</a><a class="rpp-ch half" href="18/" title="AI 译稿，未经人工审校">18</a><a class="rpp-ch half" href="19/" title="AI 译稿，未经人工审校">19</a><a class="rpp-ch half" href="20/" title="AI 译稿，未经人工审校">20</a><a class="rpp-ch half" href="21/" title="AI 译稿，未经人工审校">21</a><a class="rpp-ch half" href="22/" title="AI 译稿，未经人工审校">22</a><a class="rpp-ch half" href="23/" title="AI 译稿，未经人工审校">23</a><a class="rpp-ch half" href="24/" title="AI 译稿，未经人工审校">24</a></div>
+  <div class="rpp-legend"><span><i class="done"></i>已审校</span><span><i class="half"></i>未审校</span><span><i class="todo"></i>尚未公开</span></div>
+  <h2>单元</h2>
+  <div class="unit"><strong><a href="1/">神眷顾百姓，救主降生</a></strong><span class="muted">序言说明写作目的之后，约翰和耶稣的出生先后得到预告并应验，众人称颂神记念应许、兴起救主，为二人日后的工作铺路。</span></div>
+  <div class="unit"><strong><a href="3/">约翰预备主的路，耶稣受圣灵</a></strong><span class="muted">约翰在旷野传悔改的洗礼，指向那位更有能力的；耶稣受洗时圣灵降下，天上的声音称他为儿子，他随后胜过魔鬼的试探，预备开始传道。</span></div>
+  <div class="unit"><strong><a href="4/#v14">耶稣在加利利传福音，显出权柄</a></strong><span class="muted">耶稣带着灵的能力回到加利利，宣告以赛亚的话今天应验，以话语赶出不洁净的灵、治病、赦罪、召罪人，也引来文士和法利赛人越来越深的敌意。</span></div>
+  <div class="unit"><strong><a href="6/#v12">耶稣选立十二使徒，教导门徒</a></strong><span class="muted">在敌意之中，耶稣从门徒里选出十二使徒，向门徒讲明谁有福、当怎样待人，并要求听了就去行。</span></div>
+  <div class="unit"><strong><a href="7/">耶稣施行拯救，人问他是谁</a></strong><span class="muted">耶稣的话语和作为临到外邦百夫长、寡妇、有罪的女人和受不洁净的灵辖制的人，约翰、同席的人和门徒都问他是谁；听道而信的人得了拯救。</span></div>
+  <div class="unit"><strong><a href="9/">门徒认出基督，听见他要受难</a></strong><span class="muted">十二使徒受差遣，希律也问这人是谁；彼得答出神的基督，耶稣便预言自己受难，门徒却还不明白，仍争论谁为大。</span></div>
+  <div class="unit"><strong><a href="9/#v51">耶稣定意上耶路撒冷，差遣教导门徒</a></strong><span class="muted">被接上升的日子将到，耶稣面向耶路撒冷而行，说明跟从他的要求，差七十二人先去传神的国近了，并教门徒怜悯人、听主的话、向父祷告。</span></div>
+  <div class="unit"><strong><a href="11/#v14">这世代求神迹，耶稣呼吁悔改</a></strong><span class="muted">神的国已经临到，有人却说耶稣靠别西卜，又求神迹；耶稣指责这世代和法利赛人，教门徒不怕人、不忧虑、警醒等候，并警告众人不悔改就要灭亡。</span></div>
+  <div class="unit"><strong><a href="13/#v22">耶稣讲明谁能进神的国</a></strong><span class="muted">经文再次提到往耶路撒冷去，有人问得救的人少吗；耶稣用窄门、筵席、失去又找到的和财主等比喻，说明自高的、贪财的被关在外面，贫穷的和悔改的罪人蒙接纳。</span></div>
+  <div class="unit"><strong><a href="17/#v11">临近耶路撒冷，失去的人得救</a></strong><span class="muted">经文第三次提到往耶路撒冷去，撒玛利亚人、税吏、小孩子、瞎子和撒该蒙接纳；耶稣又说人子必须先受苦，并用比喻回应神的国马上显现的想法，引到进耶路撒冷。</span></div>
+  <div class="unit"><strong><a href="19/#v28">耶稣进耶路撒冷，在圣殿教导</a></strong><span class="muted">往耶路撒冷的路到了终点，门徒称颂耶稣是奉主名来的王，这城却不知道蒙眷顾的时候；耶稣天天在圣殿教导，首领查问他、想要除灭他，他预言圣殿被毁和人子来临。</span></div>
+  <div class="unit"><strong><a href="22/">基督照经上所写的受难</a></strong><span class="muted">首领因畏惧百姓而不能下手，犹大给了他们机会；耶稣在逾越节筵席上说明自己的身体和血是为门徒舍的，随后被捕、受审，虽查不出罪，仍被钉死、安葬。</span></div>
+  <div class="unit"><strong><a href="23/#v56">基督复活，门徒作见证</a></strong><span class="muted">安葬后的第三天坟墓空了，耶稣向门徒显现，说明基督受苦、复活都是经上所写的，并指明他们是见证人；他被带到天上，门徒回到圣殿称颂神，与开头圣殿的场景呼应。</span></div>
+  <h2>其他书卷</h2>
+  <p><a href="../genesis/">创世记</a>、<a href="../ruth/">路得记</a>、<a href="../1-samuel/">撒母耳记上</a>、<a href="../2-samuel/">撒母耳记下</a>、<a href="../nehemiah/">尼希米记</a>、<a href="../ecclesiastes/">传道书</a>、<a href="../hosea/">何西阿书</a>、<a href="../amos/">阿摩司书</a>、<a href="../jonah/">约拿书</a>、<a href="../mark/">马可福音</a>、<a href="../acts/">使徒行传</a>、<a href="../1-timothy/">提摩太前书</a>、<a href="../2-timothy/">提摩太后书</a>、<a href="../james/">雅各书</a></p>
+</main>
+
+<footer class="foot">译文与结构分析 © 圣经原文辅读，<a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hans">CC BY 4.0</a> · <a href="../about/">关于、数据来源与许可</a> · <a href="../changelog/">更新记录</a></footer>
+<script src="../assets/books.js?v=b65e9d36" defer></script>
+<script src="../assets/site.js?v=ad4866b7" defer></script>
+</body>
+</html>
