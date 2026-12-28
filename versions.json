@@ -4471,6 +4471,11 @@
    "version": 3,
    "at": "2026-12-28",
    "hash": "9a0671ff68821847"
+  },
+  {
+   "version": 4,
+   "at": "2026-12-28",
+   "hash": "9aa30a7e7a97b736"
   }
  ],
  "articles/grammar/greek/g2": [
@@ -4498,6 +4503,11 @@
    "version": 5,
    "at": "2026-12-28",
    "hash": "0f7a8197141dabc5"
+  },
+  {
+   "version": 6,
+   "at": "2026-12-28",
+   "hash": "2bc0c56da39f4f44"
   }
  ],
  "articles/grammar/greek/g3": [
@@ -4546,6 +4556,11 @@
    "version": 2,
    "at": "2026-12-26",
    "hash": "698e48b304e2bd52"
+  },
+  {
+   "version": 3,
+   "at": "2026-12-28",
+   "hash": "5311033b7271bea7"
   }
  ],
  "articles/grammar/greek/g7": [
@@ -4590,6 +4605,11 @@
    "version": 5,
    "at": "2026-12-28",
    "hash": "7478b7de999ddde4"
+  },
+  {
+   "version": 6,
+   "at": "2026-12-28",
+   "hash": "ae6071adf382ee09"
   }
  ],
  "articles/grammar/greek/g9": [
@@ -4619,6 +4639,11 @@
    "version": 4,
    "at": "2026-12-28",
    "hash": "4dde6df8f3570381"
+  },
+  {
+   "version": 5,
+   "at": "2026-12-28",
+   "hash": "e7d435acb238e122"
   }
  ],
  "articles/grammar/greek/g11": [
@@ -4638,6 +4663,11 @@
    "version": 1,
    "at": "2026-12-28",
    "hash": "e24d93c01d062ebc"
+  },
+  {
+   "version": 2,
+   "at": "2026-12-28",
+   "hash": "6524f4b742efa000"
   }
  ],
  "articles/diagram/hebrew-narrative": [
@@ -4659,6 +4689,11 @@
    "version": 1,
    "at": "2026-12-28",
    "hash": "88da19ff6e79bcb1"
+  },
+  {
+   "version": 2,
+   "at": "2026-12-28",
+   "hash": "342862f9a904a973"
   }
  ],
  "articles/diagram/greek-poetry": [

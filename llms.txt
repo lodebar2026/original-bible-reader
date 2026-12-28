@@ -33,7 +33,7 @@
 - [H10 语篇](https://lodebar2026.github.io/original-bible-reader/articles/grammar/hebrew/h10/)（希伯来文，未审校）：划分段落与场景；背景、插叙与倒叙；הִנֵּה：请人看；人物的称呼；重复与小改动；וְעַתָּה 与 לָכֵן：由事实转到结论；诗歌的平行句；首尾呼应与交错；句子副词：אָז、אוּלַי、אוּלָם、אֲבָל、אָכֵן
 - [H11 修辞](https://lodebar2026.github.io/original-bible-reader/articles/grammar/hebrew/h11/)（希伯来文，未审校）：比喻：明喻与隐喻；借代；夸张；两端代表全部；两词合表一意（重言）；反问；反语；近音双关
 - [G1 动词的体与时态](https://lodebar2026.github.io/original-bible-reader/articles/grammar/greek/g1/)（希腊文，未审校）：体与时间：先看怎样呈现，再看何时发生；不定过去时：整体呈现，不等于“一次性”；现在时：进行、惯常、格言；历史现在时；未完成时；完成时与过去完成时；将来时；“第一”“第二”时态：只是词形不同
-- [G2 语态与语气](https://lodebar2026.github.io/original-bible-reader/articles/grammar/greek/g2/)（希腊文，未审校）：中间语态，以及只有中间、被动形的动词；被动与不说出施事者；虚拟式：劝勉、犹疑、目的；οὐ μή 加虚拟式；命令与禁止：现在时与不定过去时；祈愿语气：祝愿、“绝不可”、委婉的问法
+- [G2 语态与语气](https://lodebar2026.github.io/original-bible-reader/articles/grammar/greek/g2/)（希腊文，未审校）：中间语态，以及只有中间、被动形的动词；被动与不说出施事者；虚拟语气：劝勉、犹疑、目的；οὐ μή 加虚拟语气；命令与禁止：现在时与不定过去时；祈愿语气：祝愿、“绝不可”、委婉的问法
 - [G3 格](https://lodebar2026.github.io/original-bible-reader/articles/grammar/greek/g3/)（希腊文，未审校）：主格与呼格；属格：主语性、宾语性等关系；与格：工具、范围、关联；宾格：双宾语、范围
 - [G4 冠词与形容词](https://lodebar2026.github.io/original-bible-reader/articles/grammar/greek/g4/)（希腊文，未审校）：冠词的作用：指认、归类、回指；无冠词名词：不定、性质、有定；系动词前的无冠词表语；一个冠词管两个名词（Sharp 规则及其范围）；形容词的位置：修饰还是作谓语；比较级与最高级
 - [G5 代词](https://lodebar2026.github.io/original-bible-reader/articles/grammar/greek/g5/)（希腊文，未审校）：主格人称代词；αὐτός 的三种用法；关系代词与先行词不合；指示代词：οὗτος 与 ἐκεῖνος；不定代词与疑问代词：τις、τίς；反身代词与相互代词：“自己”与“彼此”；物主代词：ἐμός、σός、ἡμέτερος、ὑμέτερος；关联代词：ὅσος、οἷος、τοσοῦτος
