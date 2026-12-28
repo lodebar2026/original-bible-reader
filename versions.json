@@ -2203,6 +2203,11 @@
    "version": 3,
    "at": "2026-12-27",
    "hash": "0fa73343fe03f9e2"
+  },
+  {
+   "version": 4,
+   "at": "2026-12-28",
+   "hash": "7f04d3d38076b6e9"
   }
  ],
  "hosea/9": [
@@ -2544,6 +2549,11 @@
    "version": 1,
    "at": "2026-12-26",
    "hash": "3841e1414889980e"
+  },
+  {
+   "version": 2,
+   "at": "2026-12-28",
+   "hash": "59165ecac859308b"
   }
  ],
  "mark/10": [
@@ -2898,6 +2908,11 @@
    "version": 2,
    "at": "2026-12-26",
    "hash": "0e2613e540bb7c78"
+  },
+  {
+   "version": 3,
+   "at": "2026-12-28",
+   "hash": "5bd2ba219a21e555"
   }
  ],
  "acts/12": [
@@ -2934,6 +2949,11 @@
    "version": 2,
    "at": "2026-12-26",
    "hash": "36f4f36db723906a"
+  },
+  {
+   "version": 3,
+   "at": "2026-12-28",
+   "hash": "843ec3449fb17478"
   }
  ],
  "acts/15": [
@@ -2994,6 +3014,11 @@
    "version": 2,
    "at": "2026-12-26",
    "hash": "3d51c8c5e678208c"
+  },
+  {
+   "version": 3,
+   "at": "2026-12-28",
+   "hash": "b87c464f0adeca02"
   }
  ],
  "acts/20": [
@@ -3018,6 +3043,11 @@
    "version": 2,
    "at": "2026-12-26",
    "hash": "2d0b492953691fbf"
+  },
+  {
+   "version": 3,
+   "at": "2026-12-28",
+   "hash": "39f73e8585da63b1"
   }
  ],
  "acts/22": [
@@ -3054,6 +3084,11 @@
    "version": 2,
    "at": "2026-12-26",
    "hash": "9e859ee8551ba77a"
+  },
+  {
+   "version": 3,
+   "at": "2026-12-28",
+   "hash": "d053db45fc180c44"
   }
  ],
  "acts/25": [
@@ -3224,6 +3259,11 @@
    "version": 3,
    "at": "2026-12-27",
    "hash": "7fbed2cf772fafea"
+  },
+  {
+   "version": 4,
+   "at": "2026-12-28",
+   "hash": "f7f84cbdefddce36"
   }
  ],
  "articles/grammar/hebrew/h2": [
@@ -3277,6 +3317,11 @@
    "version": 2,
    "at": "2026-12-27",
    "hash": "cb4f443b572553c3"
+  },
+  {
+   "version": 3,
+   "at": "2026-12-28",
+   "hash": "22c45ccd294c190b"
   }
  ],
  "articles/grammar/hebrew/h6": [
@@ -3311,6 +3356,11 @@
    "version": 3,
    "at": "2026-12-27",
    "hash": "28c181dd6bab1365"
+  },
+  {
+   "version": 4,
+   "at": "2026-12-28",
+   "hash": "4fec990fbd45bd9e"
   }
  ],
  "articles/grammar/hebrew/h8": [
@@ -3328,6 +3378,11 @@
    "version": 3,
    "at": "2026-12-27",
    "hash": "7690a3c204b5f750"
+  },
+  {
+   "version": 4,
+   "at": "2026-12-28",
+   "hash": "529e690ebad32777"
   }
  ],
  "articles/grammar/hebrew/h9": [
@@ -3357,6 +3412,11 @@
    "version": 3,
    "at": "2026-12-27",
    "hash": "2b3a26a20fc59f20"
+  },
+  {
+   "version": 4,
+   "at": "2026-12-28",
+   "hash": "befb4a298ba4b812"
   }
  ],
  "articles/grammar/hebrew/h11": [
@@ -3386,6 +3446,11 @@
    "version": 2,
    "at": "2026-12-27",
    "hash": "a46e6fb09a558408"
+  },
+  {
+   "version": 3,
+   "at": "2026-12-28",
+   "hash": "9a0671ff68821847"
   }
  ],
  "articles/grammar/greek/g2": [
@@ -3403,6 +3468,11 @@
    "version": 3,
    "at": "2026-12-27",
    "hash": "52ee8f0bbbbc20d9"
+  },
+  {
+   "version": 4,
+   "at": "2026-12-28",
+   "hash": "f2f5919c5cae3a92"
   }
  ],
  "articles/grammar/greek/g3": [
@@ -3480,6 +3550,11 @@
    "version": 3,
    "at": "2026-12-27",
    "hash": "10e8d8195cbe09b3"
+  },
+  {
+   "version": 4,
+   "at": "2026-12-28",
+   "hash": "b010545825d4f770"
   }
  ],
  "articles/grammar/greek/g9": [
@@ -3499,6 +3574,11 @@
    "version": 2,
    "at": "2026-12-26",
    "hash": "c5eae25cb95c5acf"
+  },
+  {
+   "version": 3,
+   "at": "2026-12-28",
+   "hash": "8fddbeaf4b73755e"
   }
  ],
  "articles/grammar/greek/g11": [
