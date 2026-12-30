@@ -1175,6 +1175,11 @@ body.mode-diagram .top-left .guide-link {
 .essay article :is(p, li) {
   text-align: justify;
 }
+.essay article > :is(h1, h2) {
+  padding: 0 0 8px;
+  border-top: 0;
+  border-bottom: 1px solid var(--line);
+}
 .essay article > h3 {
   margin: 32px 0 10px;
   font-size: 18px;
@@ -1451,6 +1456,11 @@ a:where(:not(.bs-diagram *)) {
 }
 #reader .vrow.in-range :is(.vn, .tok).in-range {
   background-color: transparent;
+}
+#reader :is(.tok, .w, .zw).in-word,
+#reader .vrow.in-range .tok.in-word {
+  background-color: var(--hl);
+  border-radius: 3px;
 }
 body.mode-read.read-zh #textCard {
   max-width: 980px;
