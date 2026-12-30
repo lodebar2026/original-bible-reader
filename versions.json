@@ -5114,6 +5114,11 @@
    "version": 5,
    "at": "2026-12-28",
    "hash": "c4e3ae66434a123d"
+  },
+  {
+   "version": 6,
+   "at": "2026-12-30",
+   "hash": "62fe3ce13fd44e6f"
   }
  ],
  "articles/grammar/hebrew/h2": [
@@ -5578,6 +5583,11 @@
    "version": 1,
    "at": "2026-12-30",
    "hash": "058ae14bbd25b7d0"
+  },
+  {
+   "version": 2,
+   "at": "2026-12-30",
+   "hash": "77153830f37be1da"
   }
  ]
 }

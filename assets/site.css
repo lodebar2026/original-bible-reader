@@ -1172,6 +1172,9 @@ body.mode-diagram .top-left .guide-link {
 .essay p {
   margin: 14px 0;
 }
+.essay article :is(p, li) {
+  text-align: justify;
+}
 .essay article > h3 {
   margin: 32px 0 10px;
   font-size: 18px;
@@ -1304,6 +1307,16 @@ a:where(:not(.bs-diagram *)) {
   color: var(--accent);
   text-underline-offset: 3px;
 }
+:is(cite, em, i) {
+  font-family:
+    "Times New Roman",
+    Times,
+    "PingFang SC",
+    "Hiragino Sans GB",
+    "Noto Sans SC",
+    "Microsoft YaHei",
+    serif;
+}
 :focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 2px;
@@ -1428,6 +1441,16 @@ a:where(:not(.bs-diagram *)) {
 }
 #reader #textCard .vn[data-bcv] {
   cursor: pointer;
+}
+#reader :is(.vrow, .vn, .tok, .w).in-range {
+  background-color: color-mix(in srgb, var(--accent) 13%, transparent);
+}
+#reader .vn.in-range {
+  border-radius: 4px;
+  padding: 0 3px;
+}
+#reader .vrow.in-range :is(.vn, .tok).in-range {
+  background-color: transparent;
 }
 body.mode-read.read-zh #textCard {
   max-width: 980px;
