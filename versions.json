@@ -2860,6 +2860,223 @@
    "hash": "e37b5cf46b59f26b"
   }
  ],
+ "proverbs/1": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "614d5ee5da8e3e82"
+  }
+ ],
+ "proverbs/2": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "f5d851cdfe4f77b7"
+  }
+ ],
+ "proverbs/3": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "985462f9b7f39640"
+  }
+ ],
+ "proverbs/4": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "2774d60e29f2c2f2"
+  }
+ ],
+ "proverbs/5": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "86cb6dde835706cb"
+  }
+ ],
+ "proverbs/6": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "68a2bb6f7c75a4d9"
+  }
+ ],
+ "proverbs/7": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "79f7a245363bb6d0"
+  }
+ ],
+ "proverbs/8": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "fa0e0f9f586c7a3f"
+  }
+ ],
+ "proverbs/9": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "4606c81c54dc9119"
+  }
+ ],
+ "proverbs/10": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "318b5f5aac14f7a8"
+  }
+ ],
+ "proverbs/11": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "fdb0ea93ed121b44"
+  }
+ ],
+ "proverbs/12": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "4ad1e882ee89d392"
+  }
+ ],
+ "proverbs/13": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "01cb0fc32dfc344a"
+  }
+ ],
+ "proverbs/14": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "e9d1fd74063309d3"
+  }
+ ],
+ "proverbs/15": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "817924faff196404"
+  }
+ ],
+ "proverbs/16": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "c519cf952f92acc9"
+  }
+ ],
+ "proverbs/17": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "2d5caf6ae8be89dd"
+  }
+ ],
+ "proverbs/18": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "fd6a39ee129a1db7"
+  }
+ ],
+ "proverbs/19": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "d8ea19aa300d86d9"
+  }
+ ],
+ "proverbs/20": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "bb282826c6814e35"
+  }
+ ],
+ "proverbs/21": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "d3123ee26c8698c1"
+  }
+ ],
+ "proverbs/22": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "0853caa0884b8d15"
+  }
+ ],
+ "proverbs/23": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "e870045196ba5867"
+  }
+ ],
+ "proverbs/24": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "3a8751add299bc04"
+  }
+ ],
+ "proverbs/25": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "c91de7d95efc5960"
+  }
+ ],
+ "proverbs/26": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "7c085034059b98ab"
+  }
+ ],
+ "proverbs/27": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "9fb3bb8373d56a16"
+  }
+ ],
+ "proverbs/28": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "d22a9e271157632f"
+  }
+ ],
+ "proverbs/29": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "502d5bbdaba66dc1"
+  }
+ ],
+ "proverbs/30": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "462685088904f849"
+  }
+ ],
+ "proverbs/31": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "ce948bb3ba481a95"
+  }
+ ],
  "ecclesiastes/1": [
   {
    "version": 1,
@@ -3152,6 +3369,468 @@
    "version": 5,
    "at": "2026-12-30",
    "hash": "a5bd2ca22c8502e0"
+  }
+ ],
+ "isaiah/1": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "11b313d6a2469a4b"
+  }
+ ],
+ "isaiah/2": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "4c5260476591deb0"
+  }
+ ],
+ "isaiah/3": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "5a3ad76036c51b32"
+  }
+ ],
+ "isaiah/4": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "18d8ef7625bbf066"
+  }
+ ],
+ "isaiah/5": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "6520059cfe5ec684"
+  }
+ ],
+ "isaiah/6": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "af713c5c7e91ecf6"
+  }
+ ],
+ "isaiah/7": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "d508220072a677ee"
+  }
+ ],
+ "isaiah/8": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "2ab60e6adbd26fae"
+  }
+ ],
+ "isaiah/9": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "9bc49c79c0e74063"
+  }
+ ],
+ "isaiah/10": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "0c152206a4160faa"
+  }
+ ],
+ "isaiah/11": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "5e1a5e4d849f436d"
+  }
+ ],
+ "isaiah/12": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "696bc08b7ad7a85d"
+  }
+ ],
+ "isaiah/13": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "1de34c9c88a007a6"
+  }
+ ],
+ "isaiah/14": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "4cc4469fd22fc59f"
+  }
+ ],
+ "isaiah/15": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "64832a580e4759d7"
+  }
+ ],
+ "isaiah/16": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "6bb57f791dafb863"
+  }
+ ],
+ "isaiah/17": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "e448434b39c91556"
+  }
+ ],
+ "isaiah/18": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "7f6d36677f14cf96"
+  }
+ ],
+ "isaiah/19": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "2d0b4dfe13a99e0e"
+  }
+ ],
+ "isaiah/20": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "171f33b524cbb618"
+  }
+ ],
+ "isaiah/21": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "cb25fd8ae30a671e"
+  }
+ ],
+ "isaiah/22": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "e624aca1a726f611"
+  }
+ ],
+ "isaiah/23": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "3e9c937ee0489a8a"
+  }
+ ],
+ "isaiah/24": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "238a96f37b16d66f"
+  }
+ ],
+ "isaiah/25": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "69e42f247f9ae683"
+  }
+ ],
+ "isaiah/26": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "a6d205a87d67a9be"
+  }
+ ],
+ "isaiah/27": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "db703cee979d3fa8"
+  }
+ ],
+ "isaiah/28": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "5fcb36584a3e9072"
+  }
+ ],
+ "isaiah/29": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "5fb03f82b1714ba3"
+  }
+ ],
+ "isaiah/30": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "b9bed44095d4d493"
+  }
+ ],
+ "isaiah/31": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "87e708bdd2d2f930"
+  }
+ ],
+ "isaiah/32": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "92e19dd4b16d21b7"
+  }
+ ],
+ "isaiah/33": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "d6b93a1bfdd4a328"
+  }
+ ],
+ "isaiah/34": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "9e3c81a1b262e157"
+  }
+ ],
+ "isaiah/35": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "7958e66f5302d024"
+  }
+ ],
+ "isaiah/36": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "f965719581bf8037"
+  }
+ ],
+ "isaiah/37": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "3cf7cc8841c4099b"
+  }
+ ],
+ "isaiah/38": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "96a2312ea6d7a0d6"
+  }
+ ],
+ "isaiah/39": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "c4f50692d5b81107"
+  }
+ ],
+ "isaiah/40": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "97cfe635ea3a3872"
+  }
+ ],
+ "isaiah/41": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "50fd2dcc29c73582"
+  }
+ ],
+ "isaiah/42": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "b3ec771f7a6c86a6"
+  }
+ ],
+ "isaiah/43": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "dbd968a4886786b4"
+  }
+ ],
+ "isaiah/44": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "5ac3348af212eb79"
+  }
+ ],
+ "isaiah/45": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "8e41b7b1a95abe7e"
+  }
+ ],
+ "isaiah/46": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "596c1a68759ce200"
+  }
+ ],
+ "isaiah/47": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "c5dcc1088ee720b6"
+  }
+ ],
+ "isaiah/48": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "716df1040c36853a"
+  }
+ ],
+ "isaiah/49": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "b72ba42f93e5a43a"
+  }
+ ],
+ "isaiah/50": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "2b9d1587614d2439"
+  }
+ ],
+ "isaiah/51": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "7a4579d93901a8d9"
+  }
+ ],
+ "isaiah/52": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "586839c76e834d08"
+  }
+ ],
+ "isaiah/53": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "cf2148dfdf0092df"
+  }
+ ],
+ "isaiah/54": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "8edceda82521745c"
+  }
+ ],
+ "isaiah/55": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "831c09da62abc51c"
+  }
+ ],
+ "isaiah/56": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "818077bcd944d35d"
+  }
+ ],
+ "isaiah/57": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "27b37b94d3c07ebd"
+  }
+ ],
+ "isaiah/58": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "a451ab843de7e27e"
+  }
+ ],
+ "isaiah/59": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "f76ea5be569e8b94"
+  }
+ ],
+ "isaiah/60": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "a859a7837404a760"
+  }
+ ],
+ "isaiah/61": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "49aa5c4783620422"
+  }
+ ],
+ "isaiah/62": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "6d052df17751d24b"
+  }
+ ],
+ "isaiah/63": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "1b1b780e582ee46b"
+  }
+ ],
+ "isaiah/64": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "02e1e784f54ea800"
+  }
+ ],
+ "isaiah/65": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "97631e2ab5dd8ca8"
+  }
+ ],
+ "isaiah/66": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "7516237da198c934"
   }
  ],
  "hosea/1": [
@@ -3808,6 +4487,11 @@
    "version": 2,
    "at": "2026-12-28",
    "hash": "69fa3b28f2f9699e"
+  },
+  {
+   "version": 3,
+   "at": "2026-12-30",
+   "hash": "38eec034378f3fa9"
   }
  ],
  "mark/2": [
@@ -3849,6 +4533,11 @@
    "version": 2,
    "at": "2026-12-28",
    "hash": "7095a2184582a345"
+  },
+  {
+   "version": 3,
+   "at": "2026-12-30",
+   "hash": "4ee09206e619a626"
   }
  ],
  "mark/5": [
@@ -3885,6 +4574,11 @@
    "version": 2,
    "at": "2026-12-28",
    "hash": "24b7b7c2799fbc5b"
+  },
+  {
+   "version": 3,
+   "at": "2026-12-30",
+   "hash": "47582a6948610fec"
   }
  ],
  "mark/8": [
@@ -3914,6 +4608,11 @@
    "version": 3,
    "at": "2026-12-28",
    "hash": "fc50fb132e5ba52b"
+  },
+  {
+   "version": 4,
+   "at": "2026-12-30",
+   "hash": "43e9e99a1e7f1067"
   }
  ],
  "mark/10": [
@@ -3926,6 +4625,11 @@
    "version": 2,
    "at": "2026-12-28",
    "hash": "03c56a7fb10d1021"
+  },
+  {
+   "version": 3,
+   "at": "2026-12-30",
+   "hash": "f4e33d05b1ac2e3f"
   }
  ],
  "mark/11": [
@@ -3938,6 +4642,11 @@
    "version": 2,
    "at": "2026-12-28",
    "hash": "7dc49a88ed1c53fe"
+  },
+  {
+   "version": 3,
+   "at": "2026-12-30",
+   "hash": "c12228ecd22285f9"
   }
  ],
  "mark/12": [
@@ -3950,6 +4659,11 @@
    "version": 2,
    "at": "2026-12-28",
    "hash": "1bb2777f12f6a915"
+  },
+  {
+   "version": 3,
+   "at": "2026-12-30",
+   "hash": "288d847dedcc349b"
   }
  ],
  "mark/13": [
@@ -3962,6 +4676,11 @@
    "version": 2,
    "at": "2026-12-28",
    "hash": "827838faf08a2317"
+  },
+  {
+   "version": 3,
+   "at": "2026-12-30",
+   "hash": "bb77b54743691d7d"
   }
  ],
  "mark/14": [
@@ -3974,6 +4693,11 @@
    "version": 2,
    "at": "2026-12-28",
    "hash": "9226d2c36a0b373c"
+  },
+  {
+   "version": 3,
+   "at": "2026-12-30",
+   "hash": "6280ac24802c3969"
   }
  ],
  "mark/15": [
@@ -4010,6 +4734,11 @@
    "version": 2,
    "at": "2026-12-28",
    "hash": "d4167ad63dab34cb"
+  },
+  {
+   "version": 3,
+   "at": "2026-12-30",
+   "hash": "e60c2ca0c9d7076d"
   }
  ],
  "luke/2": [
@@ -4022,6 +4751,11 @@
    "version": 2,
    "at": "2026-12-28",
    "hash": "b8717523a2cc1eea"
+  },
+  {
+   "version": 3,
+   "at": "2026-12-30",
+   "hash": "3e4d49fc2c7522c0"
   }
  ],
  "luke/3": [
@@ -4034,6 +4768,11 @@
    "version": 2,
    "at": "2026-12-28",
    "hash": "2ae2165e2aa36544"
+  },
+  {
+   "version": 3,
+   "at": "2026-12-30",
+   "hash": "16c9159a264983c3"
   }
  ],
  "luke/4": [
@@ -4046,6 +4785,11 @@
    "version": 2,
    "at": "2026-12-28",
    "hash": "35905d4e779042b5"
+  },
+  {
+   "version": 3,
+   "at": "2026-12-30",
+   "hash": "6ce161fa6ee421f5"
   }
  ],
  "luke/5": [
@@ -4082,6 +4826,11 @@
    "version": 2,
    "at": "2026-12-28",
    "hash": "d89cdae2041eb541"
+  },
+  {
+   "version": 3,
+   "at": "2026-12-30",
+   "hash": "afaa11048b642b41"
   }
  ],
  "luke/8": [
@@ -4094,6 +4843,11 @@
    "version": 2,
    "at": "2026-12-28",
    "hash": "e8c96c2f1fd4d6e5"
+  },
+  {
+   "version": 3,
+   "at": "2026-12-30",
+   "hash": "54848bfaf00bdf78"
   }
  ],
  "luke/9": [
@@ -4106,6 +4860,11 @@
    "version": 2,
    "at": "2026-12-28",
    "hash": "04231017e93a939b"
+  },
+  {
+   "version": 3,
+   "at": "2026-12-30",
+   "hash": "3aea228597d0e8f3"
   }
  ],
  "luke/10": [
@@ -4118,6 +4877,11 @@
    "version": 2,
    "at": "2026-12-28",
    "hash": "ff7733d88f1d3e7c"
+  },
+  {
+   "version": 3,
+   "at": "2026-12-30",
+   "hash": "1d62d1a2205e48f2"
   }
  ],
  "luke/11": [
@@ -4166,6 +4930,11 @@
    "version": 2,
    "at": "2026-12-28",
    "hash": "c7b2494065d2df2a"
+  },
+  {
+   "version": 3,
+   "at": "2026-12-30",
+   "hash": "07723c01a8d8c29b"
   }
  ],
  "luke/15": [
@@ -4226,6 +4995,11 @@
    "version": 2,
    "at": "2026-12-28",
    "hash": "aece91e1177d6fb0"
+  },
+  {
+   "version": 3,
+   "at": "2026-12-30",
+   "hash": "e53bc5809a7fd4f8"
   }
  ],
  "luke/20": [
@@ -4238,6 +5012,11 @@
    "version": 2,
    "at": "2026-12-28",
    "hash": "a171711f66ebe6a9"
+  },
+  {
+   "version": 3,
+   "at": "2026-12-30",
+   "hash": "626914babe44078e"
   }
  ],
  "luke/21": [
@@ -4250,6 +5029,11 @@
    "version": 2,
    "at": "2026-12-28",
    "hash": "954e01adbe3a3019"
+  },
+  {
+   "version": 3,
+   "at": "2026-12-30",
+   "hash": "987454d0ed361b55"
   }
  ],
  "luke/22": [
@@ -4262,6 +5046,11 @@
    "version": 2,
    "at": "2026-12-28",
    "hash": "8de4014d1c50c19d"
+  },
+  {
+   "version": 3,
+   "at": "2026-12-30",
+   "hash": "d1567480fd885b54"
   }
  ],
  "luke/23": [
@@ -4288,6 +5077,153 @@
    "hash": "0b7af9b23578b51b"
   }
  ],
+ "john/1": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "e71ca7b98b0de5ec"
+  }
+ ],
+ "john/2": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "6c354f510f6f696e"
+  }
+ ],
+ "john/3": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "586bc7527e7b5374"
+  }
+ ],
+ "john/4": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "c12661fa00246e9c"
+  }
+ ],
+ "john/5": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "e5541864b4d4d8ed"
+  }
+ ],
+ "john/6": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "fbcb7b3d131814a1"
+  }
+ ],
+ "john/7": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "77e718626cc02463"
+  }
+ ],
+ "john/8": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "eb35ead7ee7192af"
+  }
+ ],
+ "john/9": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "197d452bfd0dfcc5"
+  }
+ ],
+ "john/10": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "0617d7ebbedb5c1a"
+  }
+ ],
+ "john/11": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "e752b15d0d4d6b5d"
+  }
+ ],
+ "john/12": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "5874f03c709aacd2"
+  }
+ ],
+ "john/13": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "0390a0ca58e45af3"
+  }
+ ],
+ "john/14": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "1c04d41e612d4d99"
+  }
+ ],
+ "john/15": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "4b307eca593c5485"
+  }
+ ],
+ "john/16": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "1d5e7e8618474239"
+  }
+ ],
+ "john/17": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "fbbfcd2c31aca84b"
+  }
+ ],
+ "john/18": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "ef919b84222f6e16"
+  }
+ ],
+ "john/19": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "d7e67c5a2715dcd1"
+  }
+ ],
+ "john/20": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "9f36b44fa068cecc"
+  }
+ ],
+ "john/21": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "8151621aa725434b"
+  }
+ ],
  "acts/1": [
   {
    "version": 1,
@@ -4303,6 +5239,11 @@
    "version": 3,
    "at": "2026-12-28",
    "hash": "c46ce91c76e9ac22"
+  },
+  {
+   "version": 4,
+   "at": "2026-12-30",
+   "hash": "59e6c0a9eb0785ca"
   }
  ],
  "acts/2": [
@@ -4320,6 +5261,11 @@
    "version": 3,
    "at": "2026-12-28",
    "hash": "89e81e5adb630513"
+  },
+  {
+   "version": 4,
+   "at": "2026-12-30",
+   "hash": "af8a35b5fc0089ae"
   }
  ],
  "acts/3": [
@@ -4342,6 +5288,11 @@
    "version": 4,
    "at": "2026-12-30",
    "hash": "4944ddd5be560d1a"
+  },
+  {
+   "version": 5,
+   "at": "2026-12-30",
+   "hash": "744a3486832c85e2"
   }
  ],
  "acts/4": [
@@ -4435,6 +5386,11 @@
    "version": 4,
    "at": "2026-12-28",
    "hash": "0b0f021303412b79"
+  },
+  {
+   "version": 5,
+   "at": "2026-12-30",
+   "hash": "1dd71e448d985287"
   }
  ],
  "acts/8": [
@@ -4457,6 +5413,11 @@
    "version": 4,
    "at": "2026-12-30",
    "hash": "6896436e1a3ac4ae"
+  },
+  {
+   "version": 5,
+   "at": "2026-12-30",
+   "hash": "e9adc537034b6143"
   }
  ],
  "acts/9": [
@@ -4496,6 +5457,11 @@
    "version": 3,
    "at": "2026-12-28",
    "hash": "80d4229fe1915b96"
+  },
+  {
+   "version": 4,
+   "at": "2026-12-30",
+   "hash": "f4a4716cfa7c09b1"
   }
  ],
  "acts/11": [
@@ -4868,6 +5834,11 @@
    "version": 3,
    "at": "2026-12-28",
    "hash": "bda77ce7299f05d9"
+  },
+  {
+   "version": 4,
+   "at": "2026-12-30",
+   "hash": "ebdf32ed5e8d931c"
   }
  ],
  "acts/27": [
@@ -4912,6 +5883,151 @@
    "version": 4,
    "at": "2026-12-30",
    "hash": "28c9471bf7a9d90c"
+  },
+  {
+   "version": 5,
+   "at": "2026-12-30",
+   "hash": "e7842f0c1ee44df4"
+  }
+ ],
+ "romans/1": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "f0efedb64711e7f8"
+  }
+ ],
+ "romans/2": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "f801faeed189021f"
+  }
+ ],
+ "romans/3": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "edd269d1a69cd6f3"
+  }
+ ],
+ "romans/4": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "d9f42007413debcf"
+  }
+ ],
+ "romans/5": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "b0a7f4909c622415"
+  }
+ ],
+ "romans/6": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "fcb23989c791f79e"
+  }
+ ],
+ "romans/7": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "7aa1884bd9e6fbdc"
+  }
+ ],
+ "romans/8": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "9ba73d66fadca06e"
+  }
+ ],
+ "romans/9": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "b2c3a74e93f32713"
+  }
+ ],
+ "romans/10": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "c8711c5047d433cf"
+  }
+ ],
+ "romans/11": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "38cc00f3b2bc6af7"
+  }
+ ],
+ "romans/12": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "aa26910421c12df7"
+  }
+ ],
+ "romans/13": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "e94557de57ae23cd"
+  }
+ ],
+ "romans/14": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "454f84994a521fd9"
+  }
+ ],
+ "romans/15": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "b0f05c2605ea293f"
+  }
+ ],
+ "romans/16": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "cbecd30888cbbd79"
+  }
+ ],
+ "philippians/1": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "bd92585d44a25d61"
+  }
+ ],
+ "philippians/2": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "b8eadf4daeedab99"
+  }
+ ],
+ "philippians/3": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "942db6348176ee54"
+  }
+ ],
+ "philippians/4": [
+  {
+   "version": 1,
+   "at": "2026-12-30",
+   "hash": "3c27161d1ab37852"
   }
  ],
  "1-timothy/1": [
@@ -5003,6 +6119,11 @@
    "version": 2,
    "at": "2026-12-28",
    "hash": "c547f3add908f50c"
+  },
+  {
+   "version": 3,
+   "at": "2026-12-30",
+   "hash": "4a3903c26e8fe27b"
   }
  ],
  "2-timothy/3": [
@@ -5039,6 +6160,11 @@
    "version": 2,
    "at": "2026-12-28",
    "hash": "f87a3edfc0174222"
+  },
+  {
+   "version": 3,
+   "at": "2026-12-30",
+   "hash": "ffc11f95ce204c17"
   }
  ],
  "james/2": [
@@ -5051,6 +6177,11 @@
    "version": 2,
    "at": "2026-12-28",
    "hash": "cf41f6a4bb4dab65"
+  },
+  {
+   "version": 3,
+   "at": "2026-12-30",
+   "hash": "16f451bbad6330ae"
   }
  ],
  "james/3": [
@@ -5075,6 +6206,11 @@
    "version": 2,
    "at": "2026-12-28",
    "hash": "4c6bb05ab1397ab0"
+  },
+  {
+   "version": 3,
+   "at": "2026-12-30",
+   "hash": "033fa60d740333dd"
   }
  ],
  "james/5": [
@@ -5087,6 +6223,11 @@
    "version": 2,
    "at": "2026-12-28",
    "hash": "56053fc0353354cb"
+  },
+  {
+   "version": 3,
+   "at": "2026-12-30",
+   "hash": "336cb2e7801c142a"
   }
  ],
  "articles/grammar/hebrew/h1": [
@@ -5576,6 +6717,11 @@
    "version": 1,
    "at": "2026-12-28",
    "hash": "6f14a632c91773ad"
+  },
+  {
+   "version": 2,
+   "at": "2026-12-30",
+   "hash": "abec09209f38fe3e"
   }
  ],
  "articles/reading-the-original": [

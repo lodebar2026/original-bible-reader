@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>箴言原文与中文对照 · 圣经原文辅读</title>
+<meta name="description" content="箴言原文与中文译文对照，已公开 31 章。父亲与智慧的劝导；所罗门的箴言；智慧人的话；希西家的人抄录的箴言；亚古珥与利慕伊勒的话。">
+<link rel="icon" href="data:,">
+<link rel="canonical" href="https://lodebar2026.github.io/original-bible-reader/proverbs/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="圣经原文辅读">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="箴言原文与中文对照 · 圣经原文辅读">
+<meta property="og:description" content="箴言原文与中文译文对照，已公开 31 章。父亲与智慧的劝导；所罗门的箴言；智慧人的话；希西家的人抄录的箴言；亚古珥与利慕伊勒的话。">
+<meta property="og:url" content="https://lodebar2026.github.io/original-bible-reader/proverbs/">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Book","name":"箴言","url":"https://lodebar2026.github.io/original-bible-reader/proverbs/","inLanguage":"zh-CN","description":"箴言原文与中文译文对照，已公开 31 章。父亲与智慧的劝导；所罗门的箴言；智慧人的话；希西家的人抄录的箴言；亚古珥与利慕伊勒的话。","author":{"@type":"Organization","name":"圣经原文辅读","url":"https://lodebar2026.github.io/original-bible-reader/"},"isPartOf":{"@type":"WebSite","name":"圣经原文辅读","url":"https://lodebar2026.github.io/original-bible-reader/","inLanguage":"zh-CN"}}]}</script>
+<script>try { document.documentElement.dataset.theme = localStorage.getItem('bs-theme') || ''; } catch (e) {}</script>
+<link rel="stylesheet" href="../assets/site.css?v=0a6d8205">
+</head>
+<body class="plain" data-root="../" data-book="proverbs" data-chapter="">
+<header id="top">
+  <div class="top-side top-left">
+    <a class="site-name" href="../" title="首页">圣经原文辅读</a>
+    <a class="grammar-link" href="../articles/grammar/" title="原文语法怎样影响经文理解">语法</a>
+    <a class="grammar-link" href="../articles/" title="怎样读圣经原文的文章">文章</a>
+    
+    <a href="../about/">关于</a>
+    <a href="../changelog/">更新记录</a>
+  </div>
+  <div class="top-center">
+    <div id="refPicker" class="ref-picker">
+      <button type="button" id="refPrev" aria-label="上一章" disabled><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <a id="refBtn" href="../proverbs/" title="选择书卷与章"><span id="refBook">箴言</span><span id="refChapter"></span></a>
+      <button type="button" id="refNext" aria-label="下一章" disabled><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+      <div id="refPop" class="ref-pop" hidden></div>
+    </div>
+    
+    <div id="modeSwitch" class="seg" role="group" aria-label="界面模式" hidden>
+      <button type="button" data-mode="read" aria-pressed="true" title="只看原文与译文">对照阅读</button>
+      <button type="button" data-mode="diagram" aria-pressed="false" title="只看结构图">结构图</button>
+    </div>
+  </div>
+  <div class="top-side top-right">
+    <div id="layoutSwitch" class="seg" role="group" aria-label="对照排版" hidden>
+      <button type="button" data-layout="rows" aria-pressed="false" title="每节原文在上、译文在下">逐节</button>
+      <button type="button" data-layout="cols" aria-pressed="true" title="原文、译文左右两栏，各按段落排">左右</button>
+      <button type="button" data-layout="zh" aria-pressed="false" title="只看译文">译文</button>
+    </div>
+    <button type="button" id="themeToggle" class="icon-btn" title="切换到黑夜模式" aria-pressed="false" hidden></button>
+    <div class="settings" id="settings" hidden>
+      <button type="button" id="settingsBtn" class="icon-btn" title="设置" aria-haspopup="true" aria-expanded="false"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button>
+      <div id="settingsPop" class="settings-pop" hidden>
+        <div class="set-sect">结构图</div>
+        <div id="settingsDiagram" class="set-group"></div>
+        
+      </div>
+    </div>
+  </div>
+</header>
+<main class="page">
+  <h1>箴言</h1>
+  <div class="rpp-ch-grid rpp-inline"><a class="rpp-ch half" href="1/" title="AI 译稿，未经人工审校">1</a><a class="rpp-ch half" href="2/" title="AI 译稿，未经人工审校">2</a><a class="rpp-ch half" href="3/" title="AI 译稿，未经人工审校">3</a><a class="rpp-ch half" href="4/" title="AI 译稿，未经人工审校">4</a><a class="rpp-ch half" href="5/" title="AI 译稿，未经人工审校">5</a><a class="rpp-ch half" href="6/" title="AI 译稿，未经人工审校">6</a><a class="rpp-ch half" href="7/" title="AI 译稿，未经人工审校">7</a><a class="rpp-ch half" href="8/" title="AI 译稿，未经人工审校">8</a><a class="rpp-ch half" href="9/" title="AI 译稿，未经人工审校">9</a><a class="rpp-ch half" href="10/" title="AI 译稿，未经人工审校">10</a><a class="rpp-ch half" href="11/" title="AI 译稿，未经人工审校">11</a><a class="rpp-ch half" href="12/" title="AI 译稿，未经人工审校">12</a><a class="rpp-ch half" href="13/" title="AI 译稿，未经人工审校">13</a><a class="rpp-ch half" href="14/" title="AI 译稿，未经人工审校">14</a><a class="rpp-ch half" href="15/" title="AI 译稿，未经人工审校">15</a><a class="rpp-ch half" href="16/" title="AI 译稿，未经人工审校">16</a><a class="rpp-ch half" href="17/" title="AI 译稿，未经人工审校">17</a><a class="rpp-ch half" href="18/" title="AI 译稿，未经人工审校">18</a><a class="rpp-ch half" href="19/" title="AI 译稿，未经人工审校">19</a><a class="rpp-ch half" href="20/" title="AI 译稿，未经人工审校">20</a><a class="rpp-ch half" href="21/" title="AI 译稿，未经人工审校">21</a><a class="rpp-ch half" href="22/" title="AI 译稿，未经人工审校">22</a><a class="rpp-ch half" href="23/" title="AI 译稿，未经人工审校">23</a><a class="rpp-ch half" href="24/" title="AI 译稿，未经人工审校">24</a><a class="rpp-ch half" href="25/" title="AI 译稿，未经人工审校">25</a><a class="rpp-ch half" href="26/" title="AI 译稿，未经人工审校">26</a><a class="rpp-ch half" href="27/" title="AI 译稿，未经人工审校">27</a><a class="rpp-ch half" href="28/" title="AI 译稿，未经人工审校">28</a><a class="rpp-ch half" href="29/" title="AI 译稿，未经人工审校">29</a><a class="rpp-ch half" href="30/" title="AI 译稿，未经人工审校">30</a><a class="rpp-ch half" href="31/" title="AI 译稿，未经人工审校">31</a></div>
+  <div class="rpp-legend"><span><i class="done"></i>已审校</span><span><i class="half"></i>未审校</span><span><i class="todo"></i>尚未公开</span></div>
+  <h2>单元</h2>
+  <div class="unit"><strong><a href="1/">父亲与智慧的劝导</a></strong><span class="muted">先说明箴言的用处和知识的开端，再由父亲与智慧轮流劝人，最后以智慧与愚昧两家的邀请收结，为后面的格言作引导。</span></div>
+  <div class="unit"><strong><a href="10/">所罗门的箴言</a></strong><span class="muted">以新的标题“所罗门的箴言”起头，由长篇劝导转为一节一句的格言，多以智慧与愚昧、义人与恶人对照。</span></div>
+  <div class="unit"><strong><a href="22/#v17">智慧人的话</a></strong><span class="muted">重新呼吁“侧耳听智慧人的话”，由单句格言转为几节一组的劝诫，24:23 以“这些也是”接上另一组。</span></div>
+  <div class="unit"><strong><a href="25/">希西家的人抄录的箴言</a></strong><span class="muted">以“这些也是所罗门的箴言”接续前面的所罗门箴言，由犹大王希西家的人抄录，先多用比喻，后多用对照。</span></div>
+  <div class="unit"><strong><a href="30/">亚古珥与利慕伊勒的话</a></strong><span class="muted">所罗门的箴言之后，附上两篇各有标题的话，最后以称赞畏惧耶和华的女人的字母诗结束全卷。</span></div>
+  <h2>其他书卷</h2>
+  <p><a href="../genesis/">创世记</a>、<a href="../ruth/">路得记</a>、<a href="../1-samuel/">撒母耳记上</a>、<a href="../2-samuel/">撒母耳记下</a>、<a href="../nehemiah/">尼希米记</a>、<a href="../ecclesiastes/">传道书</a>、<a href="../isaiah/">以赛亚书</a>、<a href="../hosea/">何西阿书</a>、<a href="../amos/">阿摩司书</a>、<a href="../jonah/">约拿书</a>、<a href="../mark/">马可福音</a>、<a href="../luke/">路加福音</a>、<a href="../john/">约翰福音</a>、<a href="../acts/">使徒行传</a>、<a href="../romans/">罗马书</a>、<a href="../philippians/">腓立比书</a>、<a href="../1-timothy/">提摩太前书</a>、<a href="../2-timothy/">提摩太后书</a>、<a href="../james/">雅各书</a></p>
+</main>
+
+<footer class="foot">译文与结构分析 © 圣经原文辅读，<a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hans">CC BY 4.0</a> · <a href="../about/">关于、数据来源与许可</a> · <a href="../changelog/">更新记录</a></footer>
+<script src="../assets/books.js?v=1fc19dae" defer></script>
+<script src="../assets/site.js?v=c1cb015f" defer></script>
+</body>
+</html>

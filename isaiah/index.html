@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>以赛亚书原文与中文对照 · 圣经原文辅读</title>
+<meta name="description" content="以赛亚书原文与中文译文对照，已公开 66 章。耶和华控告锡安；亚述来临时的兆头与余民；关于列国的默示；耶和华审判全地，在锡安作王；祸哉，不倚靠耶和华的人；以东荒废，锡安欢乐；希西家面对亚述和巴别；耶和华要来安慰百姓；耶和华帮助仆人以色列；耶和华使以色列离开巴别；耶和华安慰锡安。">
+<link rel="icon" href="data:,">
+<link rel="canonical" href="https://lodebar2026.github.io/original-bible-reader/isaiah/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="圣经原文辅读">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="以赛亚书原文与中文对照 · 圣经原文辅读">
+<meta property="og:description" content="以赛亚书原文与中文译文对照，已公开 66 章。耶和华控告锡安；亚述来临时的兆头与余民；关于列国的默示；耶和华审判全地，在锡安作王；祸哉，不倚靠耶和华的人；以东荒废，锡安欢乐；希西家面对亚述和巴别；耶和华要来安慰百姓；耶和华帮助仆人以色列；耶和华使以色列离开巴别；耶和华安慰锡安。">
+<meta property="og:url" content="https://lodebar2026.github.io/original-bible-reader/isaiah/">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Book","name":"以赛亚书","url":"https://lodebar2026.github.io/original-bible-reader/isaiah/","inLanguage":"zh-CN","description":"以赛亚书原文与中文译文对照，已公开 66 章。耶和华控告锡安；亚述来临时的兆头与余民；关于列国的默示；耶和华审判全地，在锡安作王；祸哉，不倚靠耶和华的人；以东荒废，锡安欢乐；希西家面对亚述和巴别；耶和华要来安慰百姓；耶和华帮助仆人以色列；耶和华使以色列离开巴别；耶和华安慰锡安。","author":{"@type":"Organization","name":"圣经原文辅读","url":"https://lodebar2026.github.io/original-bible-reader/"},"isPartOf":{"@type":"WebSite","name":"圣经原文辅读","url":"https://lodebar2026.github.io/original-bible-reader/","inLanguage":"zh-CN"}}]}</script>
+<script>try { document.documentElement.dataset.theme = localStorage.getItem('bs-theme') || ''; } catch (e) {}</script>
+<link rel="stylesheet" href="../assets/site.css?v=0a6d8205">
+</head>
+<body class="plain" data-root="../" data-book="isaiah" data-chapter="">
+<header id="top">
+  <div class="top-side top-left">
+    <a class="site-name" href="../" title="首页">圣经原文辅读</a>
+    <a class="grammar-link" href="../articles/grammar/" title="原文语法怎样影响经文理解">语法</a>
+    <a class="grammar-link" href="../articles/" title="怎样读圣经原文的文章">文章</a>
+    
+    <a href="../about/">关于</a>
+    <a href="../changelog/">更新记录</a>
+  </div>
+  <div class="top-center">
+    <div id="refPicker" class="ref-picker">
+      <button type="button" id="refPrev" aria-label="上一章" disabled><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <a id="refBtn" href="../isaiah/" title="选择书卷与章"><span id="refBook">以赛亚书</span><span id="refChapter"></span></a>
+      <button type="button" id="refNext" aria-label="下一章" disabled><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+      <div id="refPop" class="ref-pop" hidden></div>
+    </div>
+    
+    <div id="modeSwitch" class="seg" role="group" aria-label="界面模式" hidden>
+      <button type="button" data-mode="read" aria-pressed="true" title="只看原文与译文">对照阅读</button>
+      <button type="button" data-mode="diagram" aria-pressed="false" title="只看结构图">结构图</button>
+    </div>
+  </div>
+  <div class="top-side top-right">
+    <div id="layoutSwitch" class="seg" role="group" aria-label="对照排版" hidden>
+      <button type="button" data-layout="rows" aria-pressed="false" title="每节原文在上、译文在下">逐节</button>
+      <button type="button" data-layout="cols" aria-pressed="true" title="原文、译文左右两栏，各按段落排">左右</button>
+      <button type="button" data-layout="zh" aria-pressed="false" title="只看译文">译文</button>
+    </div>
+    <button type="button" id="themeToggle" class="icon-btn" title="切换到黑夜模式" aria-pressed="false" hidden></button>
+    <div class="settings" id="settings" hidden>
+      <button type="button" id="settingsBtn" class="icon-btn" title="设置" aria-haspopup="true" aria-expanded="false"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button>
+      <div id="settingsPop" class="settings-pop" hidden>
+        <div class="set-sect">结构图</div>
+        <div id="settingsDiagram" class="set-group"></div>
+        
+      </div>
+    </div>
+  </div>
+</header>
+<main class="page">
+  <h1>以赛亚书</h1>
+  <div class="rpp-ch-grid rpp-inline"><a class="rpp-ch half" href="1/" title="AI 译稿，未经人工审校">1</a><a class="rpp-ch half" href="2/" title="AI 译稿，未经人工审校">2</a><a class="rpp-ch half" href="3/" title="AI 译稿，未经人工审校">3</a><a class="rpp-ch half" href="4/" title="AI 译稿，未经人工审校">4</a><a class="rpp-ch half" href="5/" title="AI 译稿，未经人工审校">5</a><a class="rpp-ch half" href="6/" title="AI 译稿，未经人工审校">6</a><a class="rpp-ch half" href="7/" title="AI 译稿，未经人工审校">7</a><a class="rpp-ch half" href="8/" title="AI 译稿，未经人工审校">8</a><a class="rpp-ch half" href="9/" title="AI 译稿，未经人工审校">9</a><a class="rpp-ch half" href="10/" title="AI 译稿，未经人工审校">10</a><a class="rpp-ch half" href="11/" title="AI 译稿，未经人工审校">11</a><a class="rpp-ch half" href="12/" title="AI 译稿，未经人工审校">12</a><a class="rpp-ch half" href="13/" title="AI 译稿，未经人工审校">13</a><a class="rpp-ch half" href="14/" title="AI 译稿，未经人工审校">14</a><a class="rpp-ch half" href="15/" title="AI 译稿，未经人工审校">15</a><a class="rpp-ch half" href="16/" title="AI 译稿，未经人工审校">16</a><a class="rpp-ch half" href="17/" title="AI 译稿，未经人工审校">17</a><a class="rpp-ch half" href="18/" title="AI 译稿，未经人工审校">18</a><a class="rpp-ch half" href="19/" title="AI 译稿，未经人工审校">19</a><a class="rpp-ch half" href="20/" title="AI 译稿，未经人工审校">20</a><a class="rpp-ch half" href="21/" title="AI 译稿，未经人工审校">21</a><a class="rpp-ch half" href="22/" title="AI 译稿，未经人工审校">22</a><a class="rpp-ch half" href="23/" title="AI 译稿，未经人工审校">23</a><a class="rpp-ch half" href="24/" title="AI 译稿，未经人工审校">24</a><a class="rpp-ch half" href="25/" title="AI 译稿，未经人工审校">25</a><a class="rpp-ch half" href="26/" title="AI 译稿，未经人工审校">26</a><a class="rpp-ch half" href="27/" title="AI 译稿，未经人工审校">27</a><a class="rpp-ch half" href="28/" title="AI 译稿，未经人工审校">28</a><a class="rpp-ch half" href="29/" title="AI 译稿，未经人工审校">29</a><a class="rpp-ch half" href="30/" title="AI 译稿，未经人工审校">30</a><a class="rpp-ch half" href="31/" title="AI 译稿，未经人工审校">31</a><a class="rpp-ch half" href="32/" title="AI 译稿，未经人工审校">32</a><a class="rpp-ch half" href="33/" title="AI 译稿，未经人工审校">33</a><a class="rpp-ch half" href="34/" title="AI 译稿，未经人工审校">34</a><a class="rpp-ch half" href="35/" title="AI 译稿，未经人工审校">35</a><a class="rpp-ch half" href="36/" title="AI 译稿，未经人工审校">36</a><a class="rpp-ch half" href="37/" title="AI 译稿，未经人工审校">37</a><a class="rpp-ch half" href="38/" title="AI 译稿，未经人工审校">38</a><a class="rpp-ch half" href="39/" title="AI 译稿，未经人工审校">39</a><a class="rpp-ch half" href="40/" title="AI 译稿，未经人工审校">40</a><a class="rpp-ch half" href="41/" title="AI 译稿，未经人工审校">41</a><a class="rpp-ch half" href="42/" title="AI 译稿，未经人工审校">42</a><a class="rpp-ch half" href="43/" title="AI 译稿，未经人工审校">43</a><a class="rpp-ch half" href="44/" title="AI 译稿，未经人工审校">44</a><a class="rpp-ch half" href="45/" title="AI 译稿，未经人工审校">45</a><a class="rpp-ch half" href="46/" title="AI 译稿，未经人工审校">46</a><a class="rpp-ch half" href="47/" title="AI 译稿，未经人工审校">47</a><a class="rpp-ch half" href="48/" title="AI 译稿，未经人工审校">48</a><a class="rpp-ch half" href="49/" title="AI 译稿，未经人工审校">49</a><a class="rpp-ch half" href="50/" title="AI 译稿，未经人工审校">50</a><a class="rpp-ch half" href="51/" title="AI 译稿，未经人工审校">51</a><a class="rpp-ch half" href="52/" title="AI 译稿，未经人工审校">52</a><a class="rpp-ch half" href="53/" title="AI 译稿，未经人工审校">53</a><a class="rpp-ch half" href="54/" title="AI 译稿，未经人工审校">54</a><a class="rpp-ch half" href="55/" title="AI 译稿，未经人工审校">55</a><a class="rpp-ch half" href="56/" title="AI 译稿，未经人工审校">56</a><a class="rpp-ch half" href="57/" title="AI 译稿，未经人工审校">57</a><a class="rpp-ch half" href="58/" title="AI 译稿，未经人工审校">58</a><a class="rpp-ch half" href="59/" title="AI 译稿，未经人工审校">59</a><a class="rpp-ch half" href="60/" title="AI 译稿，未经人工审校">60</a><a class="rpp-ch half" href="61/" title="AI 译稿，未经人工审校">61</a><a class="rpp-ch half" href="62/" title="AI 译稿，未经人工审校">62</a><a class="rpp-ch half" href="63/" title="AI 译稿，未经人工审校">63</a><a class="rpp-ch half" href="64/" title="AI 译稿，未经人工审校">64</a><a class="rpp-ch half" href="65/" title="AI 译稿，未经人工审校">65</a><a class="rpp-ch half" href="66/" title="AI 译稿，未经人工审校">66</a></div>
+  <div class="rpp-legend"><span><i class="done"></i>已审校</span><span><i class="half"></i>未审校</span><span><i class="todo"></i>尚未公开</span></div>
+  <h2>单元</h2>
+  <div class="unit"><strong><a href="1/#v2">耶和华控告锡安</a></strong><span class="muted">耶和华指控百姓悖逆、高傲、没有公正，审判与锡安将来得洁净的应许交替出现，最后远方的国被召来，引出以赛亚的奉差。</span></div>
+  <div class="unit"><strong><a href="6/">亚述来临时的兆头与余民</a></strong><span class="muted">以赛亚奉差去对听不明白的百姓说话；亚哈斯不肯信，亚述就来到，但有一子给了百姓、余民归回，以称谢的歌结束。</span></div>
+  <div class="unit"><strong><a href="13/">关于列国的默示</a></strong><span class="muted">审判从犹大扩大到列国：从巴别到推罗，各国的荣耀都降卑，耶路撒冷也在其中，而锡安是困苦人投靠的地方。</span></div>
+  <div class="unit"><strong><a href="24/">耶和华审判全地，在锡安作王</a></strong><span class="muted">列国的审判归结为全地的审判，耶和华在锡安山作王，吞灭死亡，收聚以色列人。</span></div>
+  <div class="unit"><strong><a href="28/">祸哉，不倚靠耶和华的人</a></strong><span class="muted">回到以法莲和耶路撒冷，一连串的“祸哉”责备百姓投靠埃及、不听耶和华，最后转向毁灭者，锡安得见耶和华作王。</span></div>
+  <div class="unit"><strong><a href="34/">以东荒废，锡安欢乐</a></strong><span class="muted">两幅相反的图景收住前面的审判与应许：以东的地变为荒场，旷野却开花，蒙赎的人回到锡安。</span></div>
+  <div class="unit"><strong><a href="36/">希西家面对亚述和巴别</a></strong><span class="muted">叙事把“倚靠谁”的问题放到希西家面前：他向耶和华祷告，城得救，病得医治；巴别使者来访，又引出被掳的预言。</span></div>
+  <div class="unit"><strong><a href="40/">耶和华要来安慰百姓</a></strong><span class="muted">接着被掳到巴别的预言，宣告耶路撒冷的罪孽已经偿清，耶和华要来牧养百姓；他无可比拟，能给疲乏的人力量。</span></div>
+  <div class="unit"><strong><a href="41/">耶和华帮助仆人以色列</a></strong><span class="muted">耶和华与列国和他们的神对质，只有他能预告将来；仆人以色列虽然又瞎又聋，他仍要涂抹其过犯，为他们行新事，把灵浇灌他们的后裔。</span></div>
+  <div class="unit"><strong><a href="44/#v6">耶和华使以色列离开巴别</a></strong><span class="muted">独一的神点名召古列，偶像救不了人，巴别败落，前面应许的新事落到实处，最后呼召百姓从巴别出来。</span></div>
+  <div class="unit"><strong><a href="49/">耶和华安慰锡安</a></strong><span class="muted">离开巴别的呼召之后，转向仆人的使命和自觉被忘记的锡安：仆人作列国的光，受辱不退后；锡安的儿女归来，耶和华回到锡安。</span></div>
+  <div class="unit"><strong><a href="52/#v13">仆人担罪，平安的约坚立</a></strong><span class="muted">仆人担当多人的罪孽，随后不生育的女人欢呼，平安的约不动摇，干渴的人都被召来；末了以耶和华的话必成就、百姓欢喜出来，呼应40章的开头。</span></div>
+  <div class="unit"><strong><a href="56/">拯救临近，罪孽仍使百姓与神隔绝</a></strong><span class="muted">承接永约的邀请，外族人也被领到圣山；但百姓的拜偶像、虚假的禁食和流血使公正远离，直到耶和华见无人帮助，亲自作救赎主来到锡安。</span></div>
+  <div class="unit"><strong><a href="60/">耶和华使锡安得荣耀</a></strong><span class="muted">救赎主来到之后，光照在锡安身上，万国带着财富和她的儿女前来，居丧的得安慰，城得新名；末了以报仇之日踹酒榨的景象，呼应前面耶和华亲自施行的拯救。</span></div>
+  <div class="unit"><strong><a href="63/#v7">耶和华分开仆人与悖逆的人</a></strong><span class="muted">锡安的荣耀尚未看见，百姓追念往日的慈爱，求耶和华不再静默；他回答说必报应悖逆的人，使仆人欢喜，并以新天新地、万国上圣山和悖逆者的结局收住全卷，呼应开头对悖逆儿女的控告。</span></div>
+  <h2>其他书卷</h2>
+  <p><a href="../genesis/">创世记</a>、<a href="../ruth/">路得记</a>、<a href="../1-samuel/">撒母耳记上</a>、<a href="../2-samuel/">撒母耳记下</a>、<a href="../nehemiah/">尼希米记</a>、<a href="../proverbs/">箴言</a>、<a href="../ecclesiastes/">传道书</a>、<a href="../hosea/">何西阿书</a>、<a href="../amos/">阿摩司书</a>、<a href="../jonah/">约拿书</a>、<a href="../mark/">马可福音</a>、<a href="../luke/">路加福音</a>、<a href="../john/">约翰福音</a>、<a href="../acts/">使徒行传</a>、<a href="../romans/">罗马书</a>、<a href="../philippians/">腓立比书</a>、<a href="../1-timothy/">提摩太前书</a>、<a href="../2-timothy/">提摩太后书</a>、<a href="../james/">雅各书</a></p>
+</main>
+
+<footer class="foot">译文与结构分析 © 圣经原文辅读，<a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hans">CC BY 4.0</a> · <a href="../about/">关于、数据来源与许可</a> · <a href="../changelog/">更新记录</a></footer>
+<script src="../assets/books.js?v=1fc19dae" defer></script>
+<script src="../assets/site.js?v=c1cb015f" defer></script>
+</body>
+</html>
