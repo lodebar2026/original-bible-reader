@@ -1447,20 +1447,24 @@ a:where(:not(.bs-diagram *)) {
 #reader #textCard .vn[data-bcv] {
   cursor: pointer;
 }
-#reader :is(.vrow, .vn, .tok, .w).in-range {
+#reader ::highlight(passage) {
+  background-color: color-mix(in srgb, var(--accent) 13%, transparent);
+}
+#reader :is(.vrow, .vn, .w).in-range {
   background-color: color-mix(in srgb, var(--accent) 13%, transparent);
 }
 #reader .vn.in-range {
   border-radius: 4px;
   padding: 0 3px;
 }
-#reader .vrow.in-range :is(.vn, .tok).in-range {
+#reader .vrow.in-range .vn.in-range {
   background-color: transparent;
 }
-#reader :is(.tok, .w, .zw).in-word,
-#reader .vrow.in-range .tok.in-word {
+#reader ::highlight(words) {
   background-color: var(--hl);
-  border-radius: 3px;
+}
+#reader :is(.tok, .w, .zw).in-word {
+  background-color: var(--hl);
 }
 body.mode-read.read-zh #textCard {
   max-width: 980px;
