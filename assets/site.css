@@ -1163,6 +1163,114 @@ body.mode-diagram .top-left .guide-link {
   }
 }
 
+/* assets/essay.css */
+.essay article {
+  max-width: 800px;
+  font-size: 16px;
+  line-height: 1.9;
+}
+.essay p {
+  margin: 14px 0;
+}
+.essay article > h3 {
+  margin: 32px 0 10px;
+  font-size: 18px;
+}
+.essay article > h4 {
+  margin: 26px 0 8px;
+  font-size: 16px;
+}
+.essay article > :is(ul, ol) {
+  max-width: 860px;
+  margin: 12px 0;
+  padding-inline-start: 1.6em;
+}
+.essay article > ol {
+  list-style: decimal;
+}
+.essay article li {
+  margin: 8px 0;
+}
+.essay :is(h3, h4)[id],
+.essay [id^=n],
+.essay [id^=r] {
+  scroll-margin-top: calc(var(--top-height, 45px) + 60px);
+}
+.essay blockquote {
+  margin: 16px 0;
+  padding: 2px 18px;
+  border-inline-start: 3px solid var(--line);
+  background: var(--soft);
+}
+.essay blockquote p {
+  margin: 10px 0;
+}
+.essay sup {
+  font-size: .75em;
+  line-height: 0;
+}
+.essay article > .e-notes {
+  margin-top: 40px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 13.5px;
+  line-height: 1.7;
+}
+.e-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.e-list a {
+  font-size: 17px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.e-list p {
+  margin: 4px 0 20px;
+}
+
+/* assets/home.css */
+.home section {
+  margin-top: 28px;
+  padding-top: 4px;
+  border-top: 1px solid var(--line);
+}
+.home h2 {
+  margin: 18px 0 12px;
+}
+.home h3 {
+  margin: 18px 0 6px;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 600;
+}
+.h-start {
+  display: inline-block;
+  padding: 7px 16px;
+  border: 1px solid currentColor;
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.h-start:hover {
+  background: var(--accent-bg);
+}
+.h-books {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 18px;
+  margin: 0;
+}
+.h-books a {
+  text-decoration: none;
+}
+.h-books a:hover,
+.e-list a:hover {
+  text-decoration: underline;
+}
+
 /* assets/site.css */
 @font-face {
   font-family: "SBL BibLit";

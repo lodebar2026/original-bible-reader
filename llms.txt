@@ -9,6 +9,10 @@
 - [BibleSkill](https://github.com/lodebar2026/BibleSkill)：翻译流程、结构图和生成本站的程序
 - [更新记录](https://lodebar2026.github.io/original-bible-reader/changelog/)
 
+## 文章
+
+- [怎样读懂圣经原文：从“示沙克”说起](https://lodebar2026.github.io/original-bible-reader/articles/reading-the-original/)（未审校）：意义在哪里，圣经能不能翻译，AI 译得很好以后为什么还要学原文。
+
 ## 怎样读结构图
 
 - [怎样读结构图](https://lodebar2026.github.io/original-bible-reader/articles/diagram/)（未审校）：图上的画法说明原文的什么；图不能说明的；怎么读；图例速查

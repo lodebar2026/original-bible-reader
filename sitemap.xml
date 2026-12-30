@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://lodebar2026.github.io/original-bible-reader/</loc></url>
   <url><loc>https://lodebar2026.github.io/original-bible-reader/genesis/</loc></url>
   <url><loc>https://lodebar2026.github.io/original-bible-reader/genesis/1/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://lodebar2026.github.io/original-bible-reader/genesis/2/</loc><lastmod>2026-12-30</lastmod></url>
@@ -273,6 +274,8 @@
   <url><loc>https://lodebar2026.github.io/original-bible-reader/articles/diagram/hebrew-poetry/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://lodebar2026.github.io/original-bible-reader/articles/diagram/greek-narrative/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://lodebar2026.github.io/original-bible-reader/articles/diagram/greek-poetry/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://lodebar2026.github.io/original-bible-reader/articles/</loc></url>
+  <url><loc>https://lodebar2026.github.io/original-bible-reader/articles/reading-the-original/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://lodebar2026.github.io/original-bible-reader/about/</loc></url>
   <url><loc>https://lodebar2026.github.io/original-bible-reader/changelog/</loc></url>
 </urlset>

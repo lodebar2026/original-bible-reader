@@ -4,18 +4,91 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>圣经原文辅读</title>
-<meta name="description" content="圣经希伯来文、希腊文原文与中文译文逐节对照，附句子结构图">
-<meta http-equiv="refresh" content="0; url=genesis/1/">
+<meta name="description" content="圣经希伯来文、希腊文原文与中文译文逐节对照，附句子结构图、原文语法资料与文章">
 <link rel="icon" href="data:,">
-<link rel="canonical" href="https://lodebar2026.github.io/original-bible-reader/genesis/1/">
+<link rel="canonical" href="https://lodebar2026.github.io/original-bible-reader/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="圣经原文辅读">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:title" content="圣经原文辅读">
-<meta property="og:description" content="圣经希伯来文、希腊文原文与中文译文逐节对照，附句子结构图">
-<meta property="og:url" content="https://lodebar2026.github.io/original-bible-reader/genesis/1/">
+<meta property="og:description" content="圣经希伯来文、希腊文原文与中文译文逐节对照，附句子结构图、原文语法资料与文章">
+<meta property="og:url" content="https://lodebar2026.github.io/original-bible-reader/">
 <meta name="twitter:card" content="summary">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"圣经原文辅读","url":"https://lodebar2026.github.io/original-bible-reader/","inLanguage":"zh-CN","publisher":{"@type":"Organization","name":"圣经原文辅读","url":"https://lodebar2026.github.io/original-bible-reader/"}}]}</script>
+<script>try { document.documentElement.dataset.theme = localStorage.getItem('bs-theme') || ''; } catch (e) {}</script>
+<link rel="stylesheet" href="./assets/site.css?v=3d7c515c">
 </head>
-<body><p><a href="genesis/1/">圣经原文辅读：创世记 1</a></p></body>
+<body class="plain" data-root="./" data-book="" data-chapter="">
+<header id="top">
+  <div class="top-side top-left">
+    <a class="site-name" href="./" title="首页">圣经原文辅读</a>
+    <a class="grammar-link" href="./articles/grammar/" title="原文语法怎样影响经文理解">语法</a>
+    <a class="grammar-link" href="./articles/" title="怎样读圣经原文的文章">文章</a>
+    
+    <a href="./about/">关于</a>
+    <a href="./changelog/">更新记录</a>
+  </div>
+  <div class="top-center">
+    <div id="refPicker" class="ref-picker">
+      <button type="button" id="refPrev" aria-label="上一章" disabled><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <a id="refBtn" href="./genesis/" title="选择书卷与章"><span id="refBook">选择书卷</span><span id="refChapter"></span></a>
+      <button type="button" id="refNext" aria-label="下一章" disabled><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+      <div id="refPop" class="ref-pop" hidden></div>
+    </div>
+    
+    <div id="modeSwitch" class="seg" role="group" aria-label="界面模式" hidden>
+      <button type="button" data-mode="read" aria-pressed="true" title="只看原文与译文">对照阅读</button>
+      <button type="button" data-mode="diagram" aria-pressed="false" title="只看结构图">结构图</button>
+    </div>
+  </div>
+  <div class="top-side top-right">
+    <div id="layoutSwitch" class="seg" role="group" aria-label="对照排版" hidden>
+      <button type="button" data-layout="rows" aria-pressed="false" title="每节原文在上、译文在下">逐节</button>
+      <button type="button" data-layout="cols" aria-pressed="true" title="原文、译文左右两栏，各按段落排">左右</button>
+      <button type="button" data-layout="zh" aria-pressed="false" title="只看译文">译文</button>
+    </div>
+    <button type="button" id="themeToggle" class="icon-btn" title="切换到黑夜模式" aria-pressed="false" hidden></button>
+    <div class="settings" id="settings" hidden>
+      <button type="button" id="settingsBtn" class="icon-btn" title="设置" aria-haspopup="true" aria-expanded="false"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button>
+      <div id="settingsPop" class="settings-pop" hidden>
+        <div class="set-sect">结构图</div>
+        <div id="settingsDiagram" class="set-group"></div>
+        
+      </div>
+    </div>
+  </div>
+</header>
+<main class="page home">
+  <h1>圣经原文辅读</h1>
+  <p>圣经希伯来文、希腊文原文与中文译文逐节对照，附句子结构图。点原文的词，可以看词义与语法。</p>
+  <section>
+    <h2>读经</h2>
+    <p><a id="continueReading" class="h-start" href="genesis/1/">从创世记 1 开始读</a></p>
+    <h3>旧约</h3>
+    <p class="h-books"><a href="genesis/">创世记</a><a href="ruth/">路得记</a><a href="1-samuel/">撒母耳记上</a><a href="2-samuel/">撒母耳记下</a><a href="nehemiah/">尼希米记</a><a href="ecclesiastes/">传道书</a><a href="hosea/">何西阿书</a><a href="amos/">阿摩司书</a><a href="jonah/">约拿书</a></p>
+    <h3>新约</h3>
+    <p class="h-books"><a href="mark/">马可福音</a><a href="luke/">路加福音</a><a href="acts/">使徒行传</a><a href="1-timothy/">提摩太前书</a><a href="2-timothy/">提摩太后书</a><a href="james/">雅各书</a></p>
+  </section>
+  <section>
+    <h2>语法资料</h2>
+    <ul class="e-list">
+    <li><a href="articles/grammar/#hebrew">希伯来文语法</a><p class="muted">读旧约用。语法怎样影响经文的意思，配经文例句与直译。</p></li>
+    <li><a href="articles/grammar/#greek">希腊文语法</a><p class="muted">读新约用。语法怎样影响经文的意思，配经文例句与直译。</p></li>
+    <li><a href="articles/diagram/">怎样读结构图</a><p class="muted">图上的框、线、颜色和标签各说明什么，配可以操作的示例。</p></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>文章</h2>
+    <ul class="e-list">
+    <li><a href="articles/reading-the-original/">怎样读懂圣经原文：从“示沙克”说起</a><p class="muted">意义在哪里，圣经能不能翻译，AI 译得很好以后为什么还要学原文。</p></li>
+    </ul>
+  </section>
+
+</main>
+
+<footer class="foot">译文与结构分析 © 圣经原文辅读，<a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hans">CC BY 4.0</a> · <a href="./about/">关于、数据来源与许可</a> · <a href="./changelog/">更新记录</a></footer>
+<script src="./assets/books.js?v=b65e9d36" defer></script>
+<script src="./assets/site.js?v=26f43a48" defer></script>
+</body>
 </html>
