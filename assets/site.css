@@ -1324,7 +1324,7 @@ body.mode-diagram .top-left .guide-link {
   font-weight: 600;
 }
 .pp-body.bs-diagram {
-  flex: 1;
+  flex: 0 1 auto;
   min-height: 72px;
   overflow-y: auto;
   overscroll-behavior: contain;
