@@ -15,11 +15,15 @@
 
 ## 怎样读结构图
 
-- [怎样读结构图](https://lodebar2026.github.io/original-bible-reader/articles/diagram/)（未审校）：图上的画法说明原文的什么；图不能说明的；怎么读；图例速查
+- [怎样读结构图](https://lodebar2026.github.io/original-bible-reader/articles/diagram/)（未审校）：先看这段是什么文体；图上的画法说明原文的什么；图不能说明的；怎么读；图例速查
 - [希伯来文叙事](https://lodebar2026.github.io/original-bible-reader/articles/diagram/hebrew-narrative/)（未审校）：主线：一件接一件的动作；离线与前置：故事在哪里停了一步；从句挂在哪里；引语与说话的语气；框头的代码；动词的颜色与小字
-- [希伯来文诗歌](https://lodebar2026.github.io/original-bible-reader/articles/diagram/hebrew-poetry/)（未审校）：诗行与子句是两回事；对应：同色、同字母；次序：同序与交错；红框：意思相反；引子：在平行之外的词；省略：∅；动词形式交替；联、诗节与旁边的小字；别的格局
+- [希伯来文诗歌](https://lodebar2026.github.io/original-bible-reader/articles/diagram/hebrew-poetry/)（未审校）：诗行与子句是两回事；对应：同色、同字母；次序：同序与交错；红框：意思相反；引子：在平行之外的词；省略：∅；动词形式交替；联、诗节与旁边的小字；先知书的诗：诗行之上还有一层；别的格局
+- [希伯来文的预告、律法与先知讲论](https://lodebar2026.github.io/original-bible-reader/articles/diagram/hebrew-prophecy/)（未审校）：预告：一步一步的 weqatal；先知讲论：指控与宣判；律法：情况与处置
+- [希伯来文的省思](https://lodebar2026.github.io/original-bible-reader/articles/diagram/hebrew-reflection/)（未审校）：观察与结论；为什么没有竖线；“我”写了出来；反复句：“这也是虚空”；子句里照样有主从
 - [希腊文叙事](https://lodebar2026.github.io/original-bible-reader/articles/diagram/greek-narrative/)（未审校）：主线与离线；分词：配合主要动词；关系从句：说的是谁；条件与内容；格、时态、语态的颜色；虚线
-- [希腊文的平行与引诗](https://lodebar2026.github.io/original-bible-reader/articles/diagram/greek-poetry/)（未审校）：新约没有诗行视图；平行：同一件事，还是对照；原因：实线与虚线合起来看；结尾一层一层往里；旧约的出处：「引」与「暗引」
+- [希腊文的平行与引诗](https://lodebar2026.github.io/original-bible-reader/articles/diagram/greek-poetry/)（未审校）：新约没有诗行视图；平行：同一件事，还是对照；原因：实线与虚线合起来看；结尾一层一层往里；旧约的出处：「引」与「暗引」；引文之后逐词讲解
+- [希腊文的论证与劝勉](https://lodebar2026.github.io/original-bible-reader/articles/diagram/greek-argument/)（未审校）：没有竖线，看段落骨架；设问与回答；从道理到命令；何况：从一件事推到另一件事；两种连线
+- [书信与异象](https://lodebar2026.github.io/original-bible-reader/articles/diagram/greek-letters/)（未审校）：书信的几部分；开头与结尾互相呼应；感恩的话为什么放在信末；书信没有主线；异象与七封信：图上怎样看
 
 ## 原文语法
 
@@ -334,9 +338,9 @@
 - [马可福音 5](https://lodebar2026.github.io/original-bible-reader/mark/5/)（未审校）：耶稣赶出名叫军团的不洁净的灵；耶稣使睚鲁的女儿起来
 - [马可福音 6](https://lodebar2026.github.io/original-bible-reader/mark/6/)（未审校）：家乡的人不信耶稣；耶稣差遣十二人；希律砍了约翰的头；耶稣使五千人吃饱；耶稣在海面上行走；摸到耶稣衣服的人都好了
 - [马可福音 7](https://lodebar2026.github.io/original-bible-reader/mark/7/)（未审校）：从人里面出来的才使人污秽；外邦女人的女儿脱离了鬼；耶稣使聋子听见
-- [马可福音 8](https://lodebar2026.github.io/original-bible-reader/mark/8/)（未审校）：耶稣使四千人吃饱；法利赛人求天上来的记号；门徒还不明白；耶稣使瞎子看清楚；彼得说耶稣是基督；耶稣第一次预告受死和复活
+- [马可福音 8](https://lodebar2026.github.io/original-bible-reader/mark/8/)（未审校）：耶稣使四千人吃饱；法利赛人求天上来的记号；门徒还不明白；耶稣使盲人看清楚；彼得说耶稣是基督；耶稣第一次预告受死和复活
 - [马可福音 9](https://lodebar2026.github.io/original-bible-reader/mark/9/)（未审校）：耶稣在高山上改变形像；耶稣赶出门徒赶不出的不洁净的灵；耶稣第二次预告受死和复活；想为首的要作所有人的仆人；不反对我们的就是支持我们的；不可绊倒信耶稣的微小者
-- [马可福音 10](https://lodebar2026.github.io/original-bible-reader/mark/10/)（未审校）：神配合的人不可分开；神的国属于像小孩子的人；有钱财的人难进神的国；耶稣第三次预告受死和复活；人子来是要服事人；瞎子巴底买在路上跟随耶稣
+- [马可福音 10](https://lodebar2026.github.io/original-bible-reader/mark/10/)（未审校）：神配合的人不可分开；神的国属于像小孩子的人；有钱财的人难进神的国；耶稣第三次预告受死和复活；人子来是要服事人；盲人巴底买在路上跟随耶稣
 - [马可福音 11](https://lodebar2026.github.io/original-bible-reader/mark/11/)（未审校）：耶稣骑驴驹进耶路撒冷；耶稣咒诅无花果树；耶稣赶出圣殿里做买卖的人；祷告时要相信已经得到；首领质问耶稣的权柄
 - [马可福音 12](https://lodebar2026.github.io/original-bible-reader/mark/12/)（未审校）：园户杀害爱子的比喻；凯撒的偿还给凯撒，神的偿还给神；神是活人的神；最大的诫命是爱神爱人；大卫称基督为主；耶稣叫人防备文士；穷寡妇投入全部生计
 - [马可福音 13](https://lodebar2026.github.io/original-bible-reader/mark/13/)（未审校）：耶稣预告圣殿被拆毁；阵痛的开始；空前的大灾难；人子在云彩中来临；无花果树的比喻；没有人知道那日子

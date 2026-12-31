@@ -1106,6 +1106,15 @@ body.mode-diagram .top-left .guide-link {
 .gd-static li:first-child {
   border-top: 0;
 }
+.gd-static li.gd-seg {
+  display: block;
+  padding-top: 8px;
+  color: var(--muted);
+  font-size: 14px;
+}
+.gd-static .gd-seg b {
+  color: var(--text);
+}
 .gd-static .o {
   font-size: 20px;
 }
