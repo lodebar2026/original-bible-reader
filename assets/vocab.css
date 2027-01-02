@@ -203,6 +203,12 @@ body.v-fit > .vocab {
 .v-ex {
   margin-top: 8px;
 }
+.v-front .v-ex {
+  margin-top: 0;
+  color: var(--text);
+  font-size: 15px;
+  text-align: start;
+}
 #vMeaning {
   padding-top: 8px;
   border-top: 1px solid var(--line);
