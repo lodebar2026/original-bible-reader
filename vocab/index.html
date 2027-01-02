@@ -17,7 +17,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"圣经原文辅读","url":"https://lodebar2026.github.io/original-bible-reader/","inLanguage":"zh-CN","publisher":{"@type":"Organization","name":"圣经原文辅读","url":"https://lodebar2026.github.io/original-bible-reader/"}}]}</script>
 <script>try { document.documentElement.dataset.theme = localStorage.getItem('bs-theme') || ''; } catch (e) {}</script>
 <link rel="stylesheet" href="../assets/site.css?v=9ab878e8">
-<link rel="stylesheet" href="../assets/vocab.css?v=44ef489a">
+<link rel="stylesheet" href="../assets/vocab.css?v=331dbd2d">
 </head>
 <body class="plain" data-root="../" data-book="" data-chapter="">
 <header id="top" class="top-grammar">
@@ -33,28 +33,39 @@
   </div>
 </header>
 
-<main class="page vocab" id="vocab" data-version="4f464b2a">
-  <h1>原文背词</h1>
-  <p class="muted v-intro">共 958 个常用词，按在圣经里出现的次数分档。每天先复习到期的，再学几个新词。</p>
+<main class="page vocab" id="vocab" data-version="0d7e5cb2">
+  <h1 class="sr-only">原文背词</h1>
   <noscript><p>背词要用到 JavaScript，请在浏览器里打开。</p></noscript>
+  <nav id="vNav" class="v-nav" aria-label="背词" hidden>
+    <div id="vLanguage" class="seg" role="group" aria-label="学哪种语言"></div>
+    <div class="v-tabs">
+      <button type="button" data-go="study">学习</button>
+      <button type="button" data-go="quiz">测验</button>
+      <button type="button" data-go="words">选词</button>
+      <button type="button" data-go="progress">进度</button>
+      <button type="button" data-go="settings">设置</button>
+    </div>
+  </nav>
   <p id="vStatus" role="status">载入中……</p>
 
-  <section id="vStudy" hidden>
+  <section id="vStudy" class="v-screen" data-view="study" hidden>
     <div class="v-bar">
       <span id="vCount"></span>
-      <button type="button" id="vUndo" title="撤销上一次评分（Z）">撤销</button>
+      <button type="button" id="vUndo" title="撤销上一步（Z）">撤销</button>
     </div>
     <div id="vCard" class="v-card">
-      <div class="v-front">
-        <p id="vLemma" class="v-lemma"></p>
-        <details id="vHint"><summary>看原文例句</summary><div id="vHintText"></div></details>
-      </div>
-      <div id="vBack" hidden>
-        <div id="vMeaning"></div>
-        <button type="button" id="vSuspend" class="v-link">暂停这个词</button>
+      <div id="vScroll" class="v-scroll">
+        <div class="v-front">
+          <p id="vLemma" class="v-lemma"></p>
+          <details id="vHint"><summary>看原文例句</summary><div id="vHintText"></div></details>
+        </div>
+        <div id="vMeaning" hidden></div>
       </div>
       <div class="v-act">
-        <button type="button" id="vFlip" class="v-main" title="空格键">看释义</button>
+        <div id="vAsk" class="v-ask">
+          <button type="button" id="vKnown" title="不从头学，过一两个月抽查一次">早就会</button>
+          <button type="button" id="vFlip" class="v-main" title="空格键">看释义</button>
+        </div>
         <div id="vGrades" class="v-grades" role="group" aria-label="记得怎么样" hidden>
           <button type="button" data-rating="1">忘了<small></small></button>
           <button type="button" data-rating="2">吃力<small></small></button>
@@ -63,37 +74,39 @@
         </div>
       </div>
     </div>
-    <p id="vDone" class="v-done"></p>
+    <div id="vDone" class="v-panel"></div>
     <p id="vRemind" class="v-remind" hidden>进度只存在这个浏览器里，浏览器仍可能清掉。建议现在导出一份备份。<button type="button" data-export>导出备份</button></p>
   </section>
 
-  <section id="vProgress" hidden>
-    <h2>进度</h2>
+  <section id="vQuiz" class="v-screen" data-view="quiz" hidden></section>
+
+  <section id="vWords" data-view="words" hidden>
+    <p class="muted">共 958 个常用词，按在圣经里出现的次数分档，第 1 档最常用。读经时点开一个词，也可以单独加入。</p>
+    <div id="vPackList"></div>
+    <p class="muted">“都会了”把一档里没学过的词标为已会，不从头学，过一两个月起陆续抽查，忘了的再学。</p>
+    <div id="vOwn" hidden>
+      <h2>自己加的与暂停的词</h2>
+      <ul id="vOwnList" class="v-own"></ul>
+    </div>
+  </section>
+
+  <section id="vProgress" data-view="progress" hidden>
     <p id="vWeek"></p>
     <ol id="vDays" class="v-days"></ol>
-    <p class="v-pick">
-      <label>书卷 <select id="vBook"></select></label>
-      <label>章 <select id="vChapter"></select></label>
-      <span id="vShare"></span>
-    </p>
-    <ul id="vWhole"></ul>
-    <p class="muted">“认得”指预计隔 21 天以上仍记得的词；忘了会退出来，所以数字也会下降。人名地名不计。</p>
+    <div id="vChapterBox">
+      <p class="v-pick">
+        <label>书卷 <select id="vBook"></select></label>
+        <label>章 <select id="vChapter"></select></label>
+      </p>
+      <div id="vShare" aria-live="polite"></div>
+    </div>
+    <h2>整部</h2>
+    <div id="vWhole"></div>
+    <p class="muted">“学过”是评过分或标为已会的词；“认得”指预计隔 21 天以上仍记得的词，新学的词要复习几次才算，忘了会退出来。百分比按出现次数算，人名地名不计。</p>
   </section>
 
-  <section id="vPacks" hidden>
-    <h2>选词</h2>
-    <p class="muted">建议从第 1 档学起。读经时点开一个词，也可以单独加入。</p>
-    <div id="vPackList"></div>
-  </section>
-
-  <section id="vOwn" hidden>
-    <h2>自己加的与暂停的词</h2>
-    <ul id="vOwnList" class="v-own"></ul>
-  </section>
-
-  <section id="vSettings" hidden>
-    <h2>设置与备份</h2>
-    <p><label>每天新词 <input type="number" id="vNew" min="0" max="999" inputmode="numeric"> 个</label></p>
+  <section id="vSettings" data-view="settings" hidden>
+    <p><label>每种语言每天新词 <input type="number" id="vNew" min="0" max="999" inputmode="numeric"> 个</label><br><span class="muted">这只是每天的起点，学完随时可以再要。</span></p>
     <p><label><input type="checkbox" id="vAramaic"> 也学亚兰文（但以理书、以斯拉记的部分章节）</label></p>
     <p><label><input type="checkbox" id="vMotivation"> 显示进度</label></p>
     <p><label>每周目标 <select id="vGoal"></select> 天</label></p>
@@ -104,13 +117,13 @@
       <input type="file" id="vFile" accept=".json,application/json" hidden>
       <button type="button" id="vClear">清空进度</button>
     </p>
+    <p class="muted">释义由 AI 参考学术词典拟写，经程序核对，未经人工逐条审校。例句取自本站已发布的各章。配图由 AI 生成，只作联想用。复习间隔用开源的 FSRS 算法安排。</p>
   </section>
-  <p class="muted">释义由 AI 参考学术词典拟写，经程序核对，未经人工逐条审校。例句取自本站已发布的各章。复习间隔用开源的 FSRS 算法安排。</p>
 </main>
 
 <footer class="foot">译文与结构分析 © 圣经原文辅读，<a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hans">CC BY 4.0</a> · <a href="../about/">关于、数据来源与许可</a> · <a href="../changelog/">更新记录</a></footer>
 <script src="../assets/books.js?v=31774ca2" defer></script>
-<script src="../assets/site.js?v=7cd2eed6" defer></script>
-<script src="../assets/vocab.js?v=6eff547e" defer></script>
+<script src="../assets/site.js?v=a2c7477b" defer></script>
+<script src="../assets/vocab.js?v=3798a4ff" defer></script>
 </body>
 </html>

@@ -61,86 +61,265 @@
 .v-o {
   font-family: var(--o-font);
 }
+.v-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px 8px;
+}
+.vocab .v-nav button {
+  min-height: 36px;
+  padding: 4px 10px;
+  font-size: 14px;
+  white-space: nowrap;
+}
+.vocab .v-nav .seg button {
+  border: 0;
+  border-radius: 0;
+}
+.vocab .v-nav .seg button + button {
+  border-left: 1px solid var(--line);
+}
+.vocab .v-tabs {
+  display: flex;
+}
+.vocab .v-tabs button {
+  border: 0;
+  border-bottom: 2px solid transparent;
+  border-radius: 0;
+  background: none;
+  color: var(--muted);
+}
+.vocab .v-tabs button[aria-current] {
+  border-bottom-color: var(--accent);
+  color: var(--accent);
+  font-weight: 600;
+}
+.vocab > section:not(.v-screen) {
+  padding-top: 12px;
+}
+body.v-fit {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  height: 100svh;
+  overflow: hidden;
+}
+body.v-fit > .foot {
+  display: none;
+}
+body.v-fit > .vocab {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 0;
+  padding-block: 8px;
+}
+.v-screen {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-height: 0;
+  max-height: 720px;
+}
 .v-bar {
   display: flex;
+  flex: none;
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  margin: 16px 0 8px;
+  min-height: 36px;
+  margin: 4px 0;
   color: var(--muted);
   font-size: 14px;
 }
+.vocab .v-bar button {
+  min-height: 32px;
+  padding: 2px 12px;
+}
 .v-card {
-  padding: 20px 20px 16px;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-height: 0;
+  overflow: hidden;
   border: 1px solid var(--line);
   border-radius: 14px;
   background: var(--panel);
 }
+.v-card:not(.flipped) {
+  cursor: pointer;
+}
+.v-scroll {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-height: 0;
+  padding: 8px 16px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
 .v-front {
   text-align: center;
 }
+.v-card:not(.flipped) .v-front {
+  margin: auto 0;
+}
 .v-lemma {
-  margin: 0 0 8px;
-  font: 44px/1.9 var(--o-font);
+  margin: 0;
+  font: 52px/1.7 var(--o-font);
   overflow-wrap: anywhere;
 }
+.flipped .v-lemma {
+  font-size: 36px;
+  line-height: 1.6;
+}
 .v-front details {
-  margin: 0 0 14px;
   color: var(--muted);
   font-size: 14px;
 }
 .v-front summary {
+  padding: 10px;
   cursor: pointer;
 }
 .v-text {
-  margin: 8px 0 2px;
+  margin: 4px 0 0;
   color: var(--text);
-  font: 22px/1.9 var(--o-font);
+  font: 21px/1.75 var(--o-font);
   text-align: start;
 }
 .v-zh {
-  margin: 2px 0;
+  margin: 0;
 }
 .v-ex {
-  margin-top: 14px;
+  margin-top: 8px;
 }
 #vMeaning {
-  margin-top: 16px;
-  padding-top: 14px;
+  padding-top: 8px;
   border-top: 1px solid var(--line);
-}
-#vMeaning .v-gloss {
-  margin: 0;
-  font-size: 20px;
-  font-weight: 600;
-  line-height: 1.5;
+  line-height: 1.6;
 }
 #vMeaning p {
-  margin: 4px 0;
+  margin: 2px 0;
+}
+#vMeaning .v-gloss {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.45;
+}
+.v-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+.v-head > div {
+  flex: 1;
+  min-width: 0;
+}
+.v-img {
+  flex: none;
+  margin: 0;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.5;
+  text-align: center;
+}
+.v-img img {
+  display: block;
+  width: 116px;
+  height: 116px;
+  border-radius: 10px;
+}
+.v-more {
+  margin-top: 6px;
+  font-size: 14px;
+}
+.v-more summary {
+  padding: 6px 0;
+  color: var(--muted);
+  cursor: pointer;
+}
+.tight1 .v-text {
+  font-size: 18px;
+  line-height: 1.65;
+}
+.tight1 .v-lemma {
+  font-size: 30px;
+  line-height: 1.5;
+}
+.tight2 #vMeaning {
+  font-size: 14px;
+  line-height: 1.5;
+}
+.tight2 .v-text {
+  font-size: 16px;
+  line-height: 1.6;
+}
+.tight2 .v-img img {
+  width: 84px;
+  height: 84px;
+}
+.tight2 .v-zh {
+  font-size: 14px;
+  line-height: 1.5;
+}
+.tight3 .v-minor {
+  display: none;
+}
+.tight3 .v-ex {
+  margin-top: 2px;
+}
+.tight3 .v-lemma {
+  font-size: 26px;
+  line-height: 1.4;
+}
+.tight3 .v-more {
+  margin-top: 0;
+}
+.tight3 .v-more summary {
+  padding: 0;
+}
+.tight3 .v-scroll {
+  padding-block: 4px;
 }
 .v-act {
-  margin-top: 14px;
-  text-align: center;
+  flex: none;
+  padding: 10px 14px max(10px, env(safe-area-inset-bottom));
+  border-top: 1px solid var(--line);
+}
+.v-act button,
+.v-options button {
+  touch-action: manipulation;
+}
+.v-ask {
+  display: flex;
+  gap: 8px;
+}
+.vocab .v-ask button {
+  min-height: 52px;
+  font-size: 16px;
+}
+.v-ask .v-main {
+  flex: 1;
 }
 .v-grades {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 8px;
 }
-.v-act button {
-  touch-action: manipulation;
-}
 .vocab .v-grades button {
-  padding: 8px 4px;
-  font-size: 15px;
+  min-height: 52px;
+  padding: 6px 4px;
+  font-size: 16px;
+  line-height: 1.35;
 }
 .v-grades small {
   display: block;
   color: var(--muted);
   font-size: 12px;
-}
-.v-done {
-  font-size: 16px;
 }
 .v-remind {
   padding: 10px 14px;
@@ -152,6 +331,97 @@
 }
 .v-remind button {
   margin-inline-start: 10px;
+}
+.v-panel {
+  min-height: 0;
+  overflow-y: auto;
+}
+.v-panel h2 {
+  margin: 12px 0 8px;
+}
+.v-choices {
+  display: grid;
+  gap: 10px;
+  margin: 12px 0;
+}
+.vocab .v-choices button {
+  min-height: 52px;
+  padding: 8px 16px;
+  font-size: 16px;
+  text-align: start;
+}
+.v-choices small {
+  display: block;
+  color: var(--muted);
+  font-size: 13px;
+}
+.v-wrong {
+  margin: 8px 0;
+  padding: 0;
+  list-style: none;
+}
+.v-wrong li {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  padding: 2px 0;
+  border-bottom: 1px solid var(--line);
+}
+.v-wrong .v-o {
+  font-size: 20px;
+  line-height: 1.7;
+}
+.v-ask-text {
+  margin: auto 0;
+  text-align: center;
+}
+.v-ask-text .v-lemma.zh {
+  font: 600 28px/1.5 inherit;
+  font-family: inherit;
+}
+.v-options {
+  display: grid;
+  flex: none;
+  gap: 8px;
+  padding: 10px 14px max(10px, env(safe-area-inset-bottom));
+  border-top: 1px solid var(--line);
+}
+.vocab .v-options button {
+  min-height: 48px;
+  padding: 4px 14px;
+  font-size: 16px;
+  line-height: 1.4;
+}
+.vocab .v-options button.v-o {
+  font: 24px/1.6 var(--o-font);
+}
+.vocab .v-options button:disabled {
+  opacity: 1;
+}
+.vocab .v-options .right {
+  border-color: var(--ok);
+  color: var(--ok);
+  font-weight: 600;
+}
+.vocab .v-options .wrong {
+  border-color: var(--warn);
+  color: var(--warn);
+  text-decoration: line-through;
+}
+.v-meter {
+  display: flex;
+  height: 10px;
+  margin: 8px 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--panel);
+}
+.v-meter i {
+  background: var(--ok);
+}
+.v-meter i + i {
+  opacity: .4;
 }
 .v-days {
   display: flex;
@@ -236,84 +506,43 @@
   align-items: center;
   gap: 12px;
 }
-#vStudy {
-  scroll-margin-top: 48px;
-}
 .v-actions {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
 }
+.v-packs td:last-child {
+  white-space: nowrap;
+}
+.v-packs td button + button {
+  margin-inline-start: 6px;
+}
 @media (max-width: 480px) {
   .v-packs .v-range {
     display: none;
   }
+  .vocab .v-packs button {
+    padding-inline: 9px;
+  }
 }
 @media (max-width: 640px) {
-  .vocab.studying {
-    padding-top: 0;
+  .vocab {
+    padding: 8px 12px 32px;
   }
-  .vocab.studying :is(h1, .v-intro) {
-    display: none;
+  .vocab .v-nav button {
+    padding-inline: 7px;
   }
-  .vocab.studying .v-bar {
-    min-height: 40px;
-    margin: 4px 0;
+  .vocab .v-nav {
+    gap: 4px;
   }
-  .v-card {
-    display: flex;
-    flex-direction: column;
-    min-height: calc(100vh - 120px);
-    min-height: calc(100svh - 120px);
-    padding: 12px 14px 0;
+  .v-scroll {
+    padding-inline: 14px;
   }
-  .v-card:not(.flipped) {
-    cursor: pointer;
-  }
-  .v-card:not(.flipped) .v-front {
-    margin: auto 0;
-  }
-  .v-lemma {
-    font-size: 52px;
-    line-height: 1.7;
-  }
-  .flipped .v-lemma {
-    margin: 0;
-    font-size: 38px;
-  }
-  .v-front summary {
-    padding: 10px;
-  }
-  #vMeaning {
-    margin-top: 6px;
-    padding-top: 10px;
-  }
-  .v-act {
-    position: sticky;
-    bottom: 0;
-    margin: auto -14px 0;
-    padding: 10px 14px max(10px, env(safe-area-inset-bottom));
-    border-top: 1px solid var(--line);
-    border-radius: 0 0 14px 14px;
-    background: var(--panel);
-  }
-  .vocab .v-act .v-main {
-    width: 100%;
-    min-height: 52px;
-    font-size: 17px;
-  }
-  .vocab .v-grades button {
-    min-height: 56px;
-    font-size: 16px;
-  }
-  .vocab button {
+  .vocab :is(.v-packs, .v-own, .v-actions) button {
     min-height: 40px;
   }
   .vocab .v-link {
-    min-height: 44px;
-  }
-  .vocab .v-packs button {
-    padding-inline: 10px;
+    min-height: 40px;
   }
   .v-own-act {
     width: 100%;
