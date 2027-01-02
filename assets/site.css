@@ -397,6 +397,19 @@ body.mode-read #diagramCard {
 body.mode-diagram #textCard {
   display: none;
 }
+.guide-open {
+  display: none;
+  border: 0;
+  background: none;
+  padding: 0;
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+body.mode-diagram .guide-open {
+  display: inline;
+}
 body.mode-read.read-rows #textCard {
   max-width: 980px;
   margin-inline: auto;

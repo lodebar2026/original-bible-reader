@@ -246,11 +246,6 @@
   border-color: var(--logic);
   color: var(--logic);
 }
-.bs-diagram .anti-key {
-  outline: 2px solid var(--anti);
-  padding: 0 3px;
-  border-radius: 3px;
-}
 .bs-diagram .hide-pairs .pl,
 .bs-diagram .hide-pairs .chi,
 .bs-diagram .hide-pairs svg.plinks,
@@ -317,8 +312,7 @@
   cursor: pointer;
   text-align: start;
 }
-.bs-diagram .discourse ul,
-.bs-diagram .discourse ol {
+.bs-diagram :where(.discourse) :is(ul, ol) {
   list-style: none;
   margin: 0;
   padding: 0;
@@ -378,7 +372,73 @@
   color: var(--ink);
   border-radius: 4px;
 }
+.bs-diagram .dtree {
+  position: relative;
+  padding-inline-start: calc(var(--gutter) + 10px);
+}
+.bs-diagram .dtree .dh > .dat {
+  position: absolute;
+  inset-inline-start: 0;
+  margin-top: 1px;
+}
+.bs-diagram .dtree :is(.dright, .dpair) .dh > .dat {
+  position: static;
+  margin-top: 0;
+}
+.bs-diagram .dh:hover,
+.bs-diagram .dh.dpoint {
+  --row: color-mix(in srgb, var(--muted) 12%, transparent);
+  border-image: conic-gradient(var(--row) 0 0) fill 0 / 0 / 0 0 0 100vw;
+}
+.bs-diagram .dh.dpoint {
+  --row: color-mix(in srgb, var(--accent) 22%, transparent);
+}
+.bs-diagram :is(.dright, .dpair) .dh {
+  border-image-outset: 0 !important;
+}
 .bs-diagram .dh {
+  display: flex;
+  align-items: baseline;
+  gap: 2px 8px;
+}
+.bs-diagram .dh > .dat,
+.bs-diagram .dh > .dr {
+  flex: none;
+  box-sizing: border-box;
+}
+.bs-diagram .dh > .dat {
+  min-width: var(--at);
+}
+.bs-diagram .dh > .dr {
+  min-width: var(--role);
+  text-align: center;
+}
+.bs-diagram .dtoggle {
+  flex: none;
+  width: 12px;
+}
+.bs-diagram .discourse button.dtoggle {
+  color: var(--muted);
+}
+.bs-diagram .discourse button.dtoggle:hover {
+  color: var(--ink);
+}
+.bs-diagram .discourse button.dfine {
+  position: relative;
+  z-index: 1;
+  float: inline-end;
+  margin-inline-start: 8px;
+  font-size: 12px;
+  color: var(--accent);
+}
+.bs-diagram .discourse .dempty {
+  visibility: hidden;
+}
+.bs-diagram .dmain {
+  flex: 1;
+  min-width: 0;
+}
+.bs-diagram .dline {
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
@@ -396,17 +456,24 @@
   font-size: 12px;
   color: var(--focus);
 }
+.bs-diagram .discourse button.dnm {
+  font-size: 10px;
+  font-weight: 400;
+  line-height: 1;
+  vertical-align: super;
+  color: var(--accent);
+  padding: 3px 5px;
+  margin: -3px -2px;
+  cursor: help;
+}
+.bs-diagram .discourse button.dnm:is(:hover, .sel) {
+  background: var(--hl);
+  border-radius: 4px;
+}
 .bs-diagram .dnote {
   display: inline-block;
   font-size: 12px;
   color: var(--muted);
-}
-.bs-diagram .dnote summary {
-  cursor: pointer;
-}
-.bs-diagram .dnote[open] {
-  display: block;
-  flex-basis: 100%;
 }
 .bs-diagram .drel {
   font-size: 12.5px;
@@ -415,8 +482,14 @@
 .bs-diagram .dmid b {
   color: var(--logic);
 }
+.bs-diagram .dformulas > li {
+  display: grid;
+  grid-template-columns: 58px minmax(0, 1fr);
+  gap: 8px;
+  align-items: baseline;
+}
 .bs-diagram .dformulas .dr {
-  margin-inline-end: 6px;
+  text-align: center;
 }
 .bs-diagram .dloose,
 .bs-diagram .dformulas {
@@ -424,7 +497,7 @@
   padding-top: 6px !important;
   border-top: 1px solid var(--line);
 }
-.bs-diagram .discourse > .dseg + .dseg {
+.bs-diagram .dtree > .dseg + .dseg {
   margin-top: 12px;
   padding-top: 10px;
   border-top: 1px solid var(--line);
@@ -435,11 +508,13 @@
   margin-top: 6px;
 }
 .bs-diagram .dlist,
-.bs-diagram .dverdict {
+.bs-diagram .dverdict,
+.bs-diagram .dsteps,
+.bs-diagram .dseq {
   display: flex;
   flex-direction: column;
   gap: 6px;
-  padding-inline-start: 14px;
+  padding-inline-start: 18px;
   border-inline-start: 2px solid var(--line);
 }
 .bs-diagram .dcap {
@@ -451,7 +526,7 @@
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   gap: 6px 10px;
-  padding-inline-start: 14px;
+  padding-inline-start: 18px;
   border-inline-start: 2px solid var(--line);
 }
 .bs-diagram .dcols.two {
@@ -469,10 +544,18 @@
 .bs-diagram .dcols > .dfull {
   grid-column: 1 / -1;
 }
-.bs-diagram .dcommand > .dseg,
-.bs-diagram .dcases.two > .dright > .dseg {
-  border-inline-start: 3px solid var(--muted);
+.bs-diagram .dcols > .dcommand:not(.dright) > .dseg {
+  margin-inline-start: -20px;
+  border-inline-start: 4px solid var(--muted);
+  padding-inline-start: 16px;
+}
+.bs-diagram .dcols > .dright > .dseg {
+  border-inline-start: 3px solid transparent;
   padding-inline-start: 8px;
+}
+.bs-diagram .dcols > .dright.dcommand > .dseg,
+.bs-diagram .dcases.two > .dright > .dseg {
+  border-inline-start-color: var(--muted);
 }
 .bs-diagram .dmotive {
   padding-inline-start: 18px;
@@ -499,20 +582,14 @@
   border: 1px dashed var(--muted);
   border-radius: 6px;
   padding: 4px 8px;
+  margin-inline-start: -9px;
 }
-.bs-diagram .dsteps,
-.bs-diagram .dseq {
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-}
-.bs-diagram .dsteps > li,
-.bs-diagram .dseq > li {
+.bs-diagram .dnumbered > li {
   display: grid;
-  grid-template-columns: 24px minmax(0, 1fr);
-  gap: 6px;
+  grid-template-columns: 20px minmax(0, 1fr);
+  gap: 8px;
 }
-.bs-diagram .dsteps > .dside > .dseg {
+.bs-diagram .dnumbered > .dside > .dseg {
   grid-column: 2;
 }
 .bs-diagram .dseq > .dinter {
@@ -527,7 +604,6 @@
   align-items: center;
   justify-content: center;
   height: 20px;
-  min-width: 20px;
   border-radius: 999px;
   background: var(--soft);
   font-size: 11px;
@@ -646,6 +722,19 @@
 .bs-diagram .dhead .dg {
   background: var(--line);
 }
+.bs-diagram .dhead button.dat {
+  font: inherit;
+  font-size: 12px;
+  color: var(--accent);
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+.bs-diagram .dhead button.dat:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
 .bs-diagram .dfold {
   font: inherit;
   border: none;
@@ -697,6 +786,32 @@
   }
   .bs-diagram .dhead + .dhead {
     margin-top: -6px;
+  }
+  .bs-diagram .dh {
+    flex-wrap: wrap;
+  }
+  .bs-diagram .dtree {
+    padding-inline-start: 0;
+  }
+  .bs-diagram .dtree .dh > .dat {
+    position: static;
+    margin-top: 0;
+  }
+  .bs-diagram .dh {
+    border-image-outset: 0 !important;
+  }
+  .bs-diagram .dh > :is(.dat, .dr) {
+    min-width: 0;
+  }
+  .bs-diagram .dh > .dempty {
+    display: none;
+  }
+  .bs-diagram .dmain,
+  .bs-diagram .dline {
+    display: contents;
+  }
+  .bs-diagram .dmain > .drel {
+    flex-basis: 100%;
   }
 }
 
@@ -893,6 +1008,12 @@
   align-items: center;
   gap: 8px;
   flex-wrap: wrap;
+}
+.bs-diagram .guide-entry {
+  margin-inline-start: 10px;
+  font-size: 12px;
+  font-weight: normal;
+  color: var(--muted);
 }
 .bs-diagram .toolbar {
   display: flex;
@@ -1127,7 +1248,7 @@
   border-radius: 10px;
   padding: 8px 10px 10px;
   width: fit-content;
-  min-width: 280px;
+  min-width: min(280px, calc(var(--gist, 0) * 18px + 24px));
   max-width: 100%;
   margin-inline-start: calc(var(--depth, 0) * 40px);
 }
@@ -1153,20 +1274,33 @@
   user-select: none;
   direction: ltr;
 }
-.bs-diagram .bh .det {
-  margin-inline-start: auto;
+.bs-diagram .bh .ops {
+  position: absolute;
+  z-index: 2;
+  top: -11px;
+  right: 10px;
+  display: flex;
+  gap: 4px;
+}
+.bs-diagram .bh .ops > button {
+  opacity: 0;
   font: inherit;
   font-size: 11px;
-  border: 1px solid var(--line);
-  background: var(--soft);
+  border: 1px solid var(--muted);
+  background: var(--panel);
   color: var(--muted);
-  border-radius: 999px;
-  padding: 0 8px;
+  border-radius: 4px;
+  padding: 0 6px;
   cursor: pointer;
+}
+.bs-diagram .box:hover .bh .ops > button,
+.bs-diagram .bh .ops > button:focus-visible,
+.bs-diagram .box.folded .bh .fold,
+.bs-diagram .box.open .bh .det {
+  opacity: 1;
 }
 .bs-diagram .box.open .bh .det {
   color: var(--ink);
-  border-color: var(--muted);
 }
 .bs-diagram .bh .nb {
   margin-inline-start: auto;
@@ -1178,9 +1312,6 @@
   border-radius: 999px;
   padding: 0 8px;
   cursor: pointer;
-}
-.bs-diagram .bh .nb + .det {
-  margin-inline-start: 0;
 }
 .bs-diagram .box.open .bh .nb {
   background: var(--accent);
@@ -1229,24 +1360,6 @@
 }
 .bs-diagram #wires .spine {
   stroke-linecap: round;
-}
-.bs-diagram .forms-legend {
-  display: flex;
-  gap: 10px;
-  flex-wrap: wrap;
-  font-size: 12px;
-  color: var(--muted);
-  margin-top: 6px;
-}
-.bs-diagram .bh .fold {
-  font: inherit;
-  font-size: 11px;
-  border: 1px solid var(--muted);
-  background: var(--panel);
-  color: var(--muted);
-  border-radius: 4px;
-  padding: 0 6px;
-  cursor: pointer;
 }
 .bs-diagram .box.folded .bh .fold {
   background: var(--ink);
@@ -1326,7 +1439,16 @@
 }
 .bs-diagram .row > .box.side {
   margin-inline-start: 0;
-  min-width: 250px;
+}
+.bs-diagram .row:not(.marker) {
+  align-self: stretch;
+}
+.bs-diagram .row:not(.marker) > .box:not(.side) {
+  flex: 1 1 280px;
+  max-width: max-content;
+}
+.bs-diagram .row:not(.marker) > .box.side {
+  flex: none;
 }
 .bs-diagram .row.marker {
   align-items: center;
@@ -1342,17 +1464,6 @@
   border-radius: 4px;
   padding: 0 5px;
   font-variant-numeric: tabular-nums;
-}
-.bs-diagram .bh .lab {
-  font-size: 12px;
-  font-weight: 600;
-  color: var(--panel);
-  background: var(--muted);
-  border-radius: 4px;
-  padding: 0 6px;
-}
-.bs-diagram .box.root .bh .lab {
-  background: var(--ink);
 }
 .bs-diagram .bh .st {
   font-size: 11px;
@@ -1626,35 +1737,6 @@
   color: var(--ink) !important;
   box-shadow: none !important;
 }
-.bs-diagram .case-legend {
-  display: flex;
-  gap: 10px;
-  flex-wrap: wrap;
-  font-size: 12px;
-  color: var(--muted);
-  margin-top: 6px;
-  align-items: baseline;
-}
-.bs-diagram .case-legend .o {
-  font-size: 15px;
-}
-.bs-diagram .case-legend .vt {
-  border: 1.5px solid var(--t);
-  border-radius: 4px;
-  padding: 0 4px;
-}
-.bs-diagram .case-legend .vx {
-  color: var(--t);
-  background: var(--m-ind);
-  border-radius: 4px;
-  padding: 0 4px;
-}
-.bs-diagram .case-legend .vm {
-  background: var(--m);
-  border: 1px solid var(--line);
-  border-radius: 4px;
-  padding: 0 4px;
-}
 .bs-diagram .chip.r-conj {
   --c: var(--r-conj);
   border-style: dashed;
@@ -1816,12 +1898,6 @@
 }
 .bs-diagram .canvas:not(.hide-focus):not(.hide-case) .w.emph .g.o {
   background: var(--hl);
-}
-.bs-diagram .forms-legend .hl-key {
-  background: var(--hl);
-  border-radius: 4px;
-  padding: 0 5px;
-  color: var(--ink);
 }
 .bs-diagram .box:not(.open) .w .m,
 .bs-diagram .box:not(.open) .w .z,
@@ -1986,23 +2062,6 @@
     display: none;
   }
 }
-.bs-diagram .legend {
-  display: flex;
-  gap: 12px;
-  flex-wrap: wrap;
-  font-size: 12px;
-  color: var(--muted);
-  margin-top: 12px;
-}
-.bs-diagram .legend > span[style*=--c]::before {
-  content: "";
-  display: inline-block;
-  width: 14px;
-  height: 4px;
-  margin-right: 4px;
-  vertical-align: middle;
-  background: var(--c);
-}
 .bs-diagram .hl {
   background: var(--hl) !important;
 }
@@ -2083,6 +2142,12 @@
 }
 .bs-diagram #pop.show {
   display: block;
+}
+.bs-diagram #pop.peek {
+  pointer-events: none;
+}
+.bs-diagram #pop.peek .x {
+  display: none;
 }
 .bs-diagram #pop .lemma {
   font-size: 24px;

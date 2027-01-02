@@ -15,7 +15,7 @@
 
 ## 怎样读结构图
 
-- [怎样读结构图](https://lodebar2026.github.io/original-bible-reader/articles/diagram/)（未审校）：先看这段是什么文体；图上的画法说明原文的什么；图不能说明的；怎么读；图例速查
+- [怎样读结构图](https://lodebar2026.github.io/original-bible-reader/articles/diagram/)（未审校）：先看这段是什么文体；文体的名称是什么意思；作用的名称是什么意思；图上的画法说明原文的什么；图不能说明的；怎么读；图例速查
 - [希伯来文叙事](https://lodebar2026.github.io/original-bible-reader/articles/diagram/hebrew-narrative/)（未审校）：主线：一件接一件的动作；离线与前置：故事在哪里停了一步；从句挂在哪里；引语与说话的语气；框头的代码；动词的颜色与小字
 - [希伯来文诗歌](https://lodebar2026.github.io/original-bible-reader/articles/diagram/hebrew-poetry/)（未审校）：诗行与子句是两回事；对应：同色、同字母；次序：同序与交错；红框：意思相反；引子：在平行之外的词；省略：∅；动词形式交替；联、诗节与旁边的小字；先知书的诗：诗行之上还有一层；别的格局
 - [希伯来文的预告、律法与先知讲论](https://lodebar2026.github.io/original-bible-reader/articles/diagram/hebrew-prophecy/)（未审校）：预告：一步一步的 weqatal；先知讲论：指控与宣判；律法：情况与处置
