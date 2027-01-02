@@ -1562,6 +1562,22 @@ a:where(:not(.bs-diagram *)) {
 #reader #textCard .vn[data-bcv] {
   cursor: pointer;
 }
+#reader #pop .act {
+  display: block;
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+}
+#reader #pop .act button {
+  padding: 3px 10px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: none;
+  color: var(--accent);
+  font: inherit;
+  cursor: pointer;
+}
 #reader ::highlight(passage) {
   background-color: color-mix(in srgb, var(--accent) 13%, transparent);
 }
@@ -1645,6 +1661,9 @@ body.mode-read.read-zh #trans {
   .top-left a:not(.site-name, .grammar-link, #backToText) {
     display: none;
   }
+  .top-left {
+    gap: 9px;
+  }
   .top-center {
     gap: 6px;
   }
@@ -1666,6 +1685,11 @@ body.mode-read.read-zh #trans {
   }
   #reader section.card {
     padding: 12px;
+  }
+}
+@media (max-width: 380px) {
+  .top-left .essay-link {
+    display: none;
   }
 }
 @media print {

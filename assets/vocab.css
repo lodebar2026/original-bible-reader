@@ -1,0 +1,243 @@
+/* assets/vocab.css */
+.vocab {
+  --v-hit: #fff0b8;
+}
+:root[data-theme=dark] .vocab {
+  --v-hit: #5a4a17;
+}
+.vocab [hidden] {
+  display: none !important;
+}
+.vocab button {
+  padding: 6px 14px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--panel);
+  color: var(--text);
+  font: inherit;
+  font-size: 14px;
+  cursor: pointer;
+}
+.vocab button:hover:not(:disabled) {
+  border-color: var(--accent);
+}
+.vocab button:disabled {
+  opacity: .5;
+  cursor: default;
+}
+.vocab :is(select, input[type=number]) {
+  padding: 4px 8px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--panel);
+  color: var(--text);
+  font: inherit;
+  font-size: 16px;
+}
+.vocab input[type=number] {
+  width: 5em;
+}
+.vocab mark {
+  padding: 0 2px;
+  border-radius: 3px;
+  background: var(--v-hit);
+  color: inherit;
+}
+.vocab .v-main {
+  padding: 8px 28px;
+  border-color: var(--accent);
+  color: var(--accent);
+  font-weight: 600;
+}
+.vocab .v-link {
+  padding: 4px 0;
+  border: 0;
+  background: none;
+  color: var(--muted);
+  font-size: 13px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.v-o {
+  font-family: var(--o-font);
+}
+.v-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 16px 0 8px;
+  color: var(--muted);
+  font-size: 14px;
+}
+.v-card {
+  padding: 20px 20px 16px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--panel);
+}
+.v-front {
+  text-align: center;
+}
+.v-lemma {
+  margin: 0 0 8px;
+  font: 44px/1.9 var(--o-font);
+  overflow-wrap: anywhere;
+}
+.v-front details {
+  margin: 0 0 14px;
+  color: var(--muted);
+  font-size: 14px;
+}
+.v-front summary {
+  cursor: pointer;
+}
+.v-text {
+  margin: 8px 0 2px;
+  color: var(--text);
+  font: 22px/1.9 var(--o-font);
+  text-align: start;
+}
+.v-zh {
+  margin: 2px 0;
+}
+.v-ex {
+  margin-top: 14px;
+}
+#vMeaning {
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+}
+#vMeaning .v-gloss {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+#vMeaning p {
+  margin: 4px 0;
+}
+.v-grades {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  margin: 18px 0 6px;
+}
+.vocab .v-grades button {
+  padding: 8px 4px;
+  font-size: 15px;
+}
+.v-grades small {
+  display: block;
+  color: var(--muted);
+  font-size: 12px;
+}
+.v-done {
+  font-size: 16px;
+}
+.v-remind {
+  padding: 10px 14px;
+  border: 1px solid var(--pick-line);
+  border-radius: 10px;
+  background: var(--pick-bg);
+  color: var(--pick-fg);
+  font-size: 14px;
+}
+.v-remind button {
+  margin-inline-start: 10px;
+}
+.v-days {
+  display: flex;
+  gap: 8px;
+  margin: 0 0 16px;
+  padding: 0;
+  list-style: none;
+}
+.v-days li {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  color: var(--muted);
+  font-size: 13px;
+}
+.v-days li.on {
+  border-color: var(--ok);
+  background: var(--ok);
+  color: #fff;
+}
+.v-pick {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 14px;
+}
+.v-pick select {
+  max-width: 11em;
+}
+.v-packs {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+.v-packs caption {
+  padding: 14px 0 4px;
+  font-size: 15px;
+  font-weight: 600;
+  text-align: start;
+}
+.v-packs :is(th, td) {
+  padding: 7px 10px 7px 0;
+  border-bottom: 1px solid var(--line);
+  text-align: start;
+  white-space: nowrap;
+}
+.v-packs th {
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 600;
+}
+.v-packs :is(th, td):last-child {
+  padding-inline-end: 0;
+  text-align: end;
+}
+.v-own {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.v-own li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 12px;
+  padding: 7px 0;
+  border-bottom: 1px solid var(--line);
+}
+.v-own .v-o {
+  font-size: 20px;
+  line-height: 1.8;
+}
+.v-own .v-what {
+  flex: 1;
+  min-width: 8em;
+}
+.v-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+@media (max-width: 480px) {
+  .v-card {
+    padding: 16px 14px 12px;
+  }
+  .v-lemma {
+    font-size: 38px;
+  }
+  .v-packs .v-range {
+    display: none;
+  }
+}

@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>原文背词 · 圣经原文辅读</title>
+<meta name="description" content="圣经希腊文、希伯来文常用词，按出现次数分档，配中英简义与经文例句，按间隔重复安排复习。">
+<link rel="icon" href="data:,">
+<link rel="canonical" href="https://lodebar2026.github.io/original-bible-reader/vocab/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="圣经原文辅读">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="原文背词 · 圣经原文辅读">
+<meta property="og:description" content="圣经希腊文、希伯来文常用词，按出现次数分档，配中英简义与经文例句，按间隔重复安排复习。">
+<meta property="og:url" content="https://lodebar2026.github.io/original-bible-reader/vocab/">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"圣经原文辅读","url":"https://lodebar2026.github.io/original-bible-reader/","inLanguage":"zh-CN","publisher":{"@type":"Organization","name":"圣经原文辅读","url":"https://lodebar2026.github.io/original-bible-reader/"}}]}</script>
+<script>try { document.documentElement.dataset.theme = localStorage.getItem('bs-theme') || ''; } catch (e) {}</script>
+<link rel="stylesheet" href="../assets/site.css?v=8b8710e3">
+<link rel="stylesheet" href="../assets/vocab.css?v=d7284138">
+</head>
+<body class="plain" data-root="../" data-book="" data-chapter="">
+<header id="top" class="top-grammar">
+  <div class="top-side top-left">
+    <a class="site-name" href="../" title="首页">圣经原文辅读</a>
+    <a id="backToText" href="../genesis/1/" title="回到经文">‹ 返回经文</a>
+    <a href="../about/">关于</a>
+    <a href="../changelog/">更新记录</a>
+  </div>
+  <div class="top-center"></div>
+  <div class="top-side top-right">
+    <button type="button" id="themeToggle" class="icon-btn" title="切换到黑夜模式" aria-pressed="false" hidden></button>
+  </div>
+</header>
+
+<main class="page vocab" id="vocab" data-version="4f464b2a">
+  <h1>原文背词</h1>
+  <p class="muted">共 958 个常用词，按在圣经里出现的次数分档。每天先复习到期的，再学几个新词。</p>
+  <noscript><p>背词要用到 JavaScript，请在浏览器里打开。</p></noscript>
+  <p id="vStatus" role="status">载入中……</p>
+
+  <section id="vStudy" hidden>
+    <div class="v-bar">
+      <span id="vCount"></span>
+      <button type="button" id="vUndo" title="撤销上一次评分（Z）">撤销</button>
+    </div>
+    <div id="vCard" class="v-card">
+      <div class="v-front">
+        <p id="vLemma" class="v-lemma"></p>
+        <details id="vHint"><summary>看原文例句</summary><div id="vHintText"></div></details>
+        <button type="button" id="vFlip" class="v-main" title="空格键">看释义</button>
+      </div>
+      <div id="vBack" hidden>
+        <div id="vMeaning"></div>
+        <div id="vGrades" class="v-grades" role="group" aria-label="记得怎么样">
+          <button type="button" data-rating="1">忘了<small></small></button>
+          <button type="button" data-rating="2">吃力<small></small></button>
+          <button type="button" data-rating="3">记得<small></small></button>
+          <button type="button" data-rating="4">很熟<small></small></button>
+        </div>
+        <button type="button" id="vSuspend" class="v-link">暂停这个词</button>
+      </div>
+    </div>
+    <p id="vDone" class="v-done"></p>
+    <p id="vRemind" class="v-remind" hidden>进度只存在这个浏览器里，浏览器仍可能清掉。建议现在导出一份备份。<button type="button" data-export>导出备份</button></p>
+  </section>
+
+  <section id="vProgress" hidden>
+    <h2>进度</h2>
+    <p id="vWeek"></p>
+    <ol id="vDays" class="v-days"></ol>
+    <p class="v-pick">
+      <label>书卷 <select id="vBook"></select></label>
+      <label>章 <select id="vChapter"></select></label>
+      <span id="vShare"></span>
+    </p>
+    <ul id="vWhole"></ul>
+    <p class="muted">“认得”指预计隔 21 天以上仍记得的词；忘了会退出来，所以数字也会下降。人名地名不计。</p>
+  </section>
+
+  <section id="vPacks" hidden>
+    <h2>选词</h2>
+    <p class="muted">建议从第 1 档学起。读经时点开一个词，也可以单独加入。</p>
+    <div id="vPackList"></div>
+  </section>
+
+  <section id="vOwn" hidden>
+    <h2>自己加的与暂停的词</h2>
+    <ul id="vOwnList" class="v-own"></ul>
+  </section>
+
+  <section id="vSettings" hidden>
+    <h2>设置与备份</h2>
+    <p><label>每天新词 <input type="number" id="vNew" min="0" max="999" inputmode="numeric"> 个</label></p>
+    <p><label><input type="checkbox" id="vAramaic"> 也学亚兰文（但以理书、以斯拉记的部分章节）</label></p>
+    <p><label><input type="checkbox" id="vMotivation"> 显示进度</label></p>
+    <p><label>每周目标 <select id="vGoal"></select> 天</label></p>
+    <p>进度只存在这个浏览器里，换设备或清理浏览器数据就没有了，请不时导出备份。<span id="vExported"></span></p>
+    <p class="v-actions">
+      <button type="button" data-export>导出备份</button>
+      <button type="button" id="vImport">导入备份</button>
+      <input type="file" id="vFile" accept=".json,application/json" hidden>
+      <button type="button" id="vClear">清空进度</button>
+    </p>
+  </section>
+  <p class="muted">释义由 AI 参考学术词典拟写，经程序核对，未经人工逐条审校。例句取自本站已发布的各章。复习间隔用开源的 FSRS 算法安排。</p>
+</main>
+
+<footer class="foot">译文与结构分析 © 圣经原文辅读，<a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hans">CC BY 4.0</a> · <a href="../about/">关于、数据来源与许可</a> · <a href="../changelog/">更新记录</a></footer>
+<script src="../assets/books.js?v=31774ca2" defer></script>
+<script src="../assets/site.js?v=7cd2eed6" defer></script>
+<script src="../assets/vocab.js?v=a05e5fa5" defer></script>
+</body>
+</html>
