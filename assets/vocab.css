@@ -166,7 +166,13 @@ body.v-fit > .vocab {
   text-align: center;
 }
 .v-card:not(.flipped) .v-front {
-  margin: auto 0;
+  display: grid;
+  flex: 1;
+  grid-template-rows: minmax(0, 2fr) minmax(0, 3fr);
+  min-height: 0;
+}
+.v-card:not(.flipped) .v-front .v-lemma {
+  align-self: end;
 }
 .v-lemma {
   margin: 0;
