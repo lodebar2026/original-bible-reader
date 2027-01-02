@@ -16,8 +16,8 @@
 <meta name="twitter:card" content="summary">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"圣经原文辅读","url":"https://lodebar2026.github.io/original-bible-reader/","inLanguage":"zh-CN","publisher":{"@type":"Organization","name":"圣经原文辅读","url":"https://lodebar2026.github.io/original-bible-reader/"}}]}</script>
 <script>try { document.documentElement.dataset.theme = localStorage.getItem('bs-theme') || ''; } catch (e) {}</script>
-<link rel="stylesheet" href="../assets/site.css?v=8b8710e3">
-<link rel="stylesheet" href="../assets/vocab.css?v=d7284138">
+<link rel="stylesheet" href="../assets/site.css?v=9ab878e8">
+<link rel="stylesheet" href="../assets/vocab.css?v=44ef489a">
 </head>
 <body class="plain" data-root="../" data-book="" data-chapter="">
 <header id="top" class="top-grammar">
@@ -35,7 +35,7 @@
 
 <main class="page vocab" id="vocab" data-version="4f464b2a">
   <h1>原文背词</h1>
-  <p class="muted">共 958 个常用词，按在圣经里出现的次数分档。每天先复习到期的，再学几个新词。</p>
+  <p class="muted v-intro">共 958 个常用词，按在圣经里出现的次数分档。每天先复习到期的，再学几个新词。</p>
   <noscript><p>背词要用到 JavaScript，请在浏览器里打开。</p></noscript>
   <p id="vStatus" role="status">载入中……</p>
 
@@ -48,17 +48,19 @@
       <div class="v-front">
         <p id="vLemma" class="v-lemma"></p>
         <details id="vHint"><summary>看原文例句</summary><div id="vHintText"></div></details>
-        <button type="button" id="vFlip" class="v-main" title="空格键">看释义</button>
       </div>
       <div id="vBack" hidden>
         <div id="vMeaning"></div>
-        <div id="vGrades" class="v-grades" role="group" aria-label="记得怎么样">
+        <button type="button" id="vSuspend" class="v-link">暂停这个词</button>
+      </div>
+      <div class="v-act">
+        <button type="button" id="vFlip" class="v-main" title="空格键">看释义</button>
+        <div id="vGrades" class="v-grades" role="group" aria-label="记得怎么样" hidden>
           <button type="button" data-rating="1">忘了<small></small></button>
           <button type="button" data-rating="2">吃力<small></small></button>
           <button type="button" data-rating="3">记得<small></small></button>
           <button type="button" data-rating="4">很熟<small></small></button>
         </div>
-        <button type="button" id="vSuspend" class="v-link">暂停这个词</button>
       </div>
     </div>
     <p id="vDone" class="v-done"></p>
@@ -109,6 +111,6 @@
 <footer class="foot">译文与结构分析 © 圣经原文辅读，<a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hans">CC BY 4.0</a> · <a href="../about/">关于、数据来源与许可</a> · <a href="../changelog/">更新记录</a></footer>
 <script src="../assets/books.js?v=31774ca2" defer></script>
 <script src="../assets/site.js?v=7cd2eed6" defer></script>
-<script src="../assets/vocab.js?v=a05e5fa5" defer></script>
+<script src="../assets/vocab.js?v=6eff547e" defer></script>
 </body>
 </html>

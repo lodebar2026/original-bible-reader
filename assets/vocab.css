@@ -118,11 +118,17 @@
 #vMeaning p {
   margin: 4px 0;
 }
+.v-act {
+  margin-top: 14px;
+  text-align: center;
+}
 .v-grades {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 8px;
-  margin: 18px 0 6px;
+}
+.v-act button {
+  touch-action: manipulation;
 }
 .vocab .v-grades button {
   padding: 8px 4px;
@@ -225,19 +231,95 @@
   flex: 1;
   min-width: 8em;
 }
+.v-own-act {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+#vStudy {
+  scroll-margin-top: 48px;
+}
 .v-actions {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
 }
 @media (max-width: 480px) {
-  .v-card {
-    padding: 16px 14px 12px;
-  }
-  .v-lemma {
-    font-size: 38px;
-  }
   .v-packs .v-range {
     display: none;
+  }
+}
+@media (max-width: 640px) {
+  .vocab.studying {
+    padding-top: 0;
+  }
+  .vocab.studying :is(h1, .v-intro) {
+    display: none;
+  }
+  .vocab.studying .v-bar {
+    min-height: 40px;
+    margin: 4px 0;
+  }
+  .v-card {
+    display: flex;
+    flex-direction: column;
+    min-height: calc(100vh - 120px);
+    min-height: calc(100svh - 120px);
+    padding: 12px 14px 0;
+  }
+  .v-card:not(.flipped) {
+    cursor: pointer;
+  }
+  .v-card:not(.flipped) .v-front {
+    margin: auto 0;
+  }
+  .v-lemma {
+    font-size: 52px;
+    line-height: 1.7;
+  }
+  .flipped .v-lemma {
+    margin: 0;
+    font-size: 38px;
+  }
+  .v-front summary {
+    padding: 10px;
+  }
+  #vMeaning {
+    margin-top: 6px;
+    padding-top: 10px;
+  }
+  .v-act {
+    position: sticky;
+    bottom: 0;
+    margin: auto -14px 0;
+    padding: 10px 14px max(10px, env(safe-area-inset-bottom));
+    border-top: 1px solid var(--line);
+    border-radius: 0 0 14px 14px;
+    background: var(--panel);
+  }
+  .vocab .v-act .v-main {
+    width: 100%;
+    min-height: 52px;
+    font-size: 17px;
+  }
+  .vocab .v-grades button {
+    min-height: 56px;
+    font-size: 16px;
+  }
+  .vocab button {
+    min-height: 40px;
+  }
+  .vocab .v-link {
+    min-height: 44px;
+  }
+  .vocab .v-packs button {
+    padding-inline: 10px;
+  }
+  .v-own-act {
+    width: 100%;
+    justify-content: flex-end;
+  }
+  .v-own-act a {
+    margin-inline-end: auto;
   }
 }

@@ -1667,6 +1667,9 @@ body.mode-read.read-zh #trans {
   .top-center {
     gap: 6px;
   }
+  .top-center:empty {
+    display: none;
+  }
   .state {
     padding-inline: 7px;
   }
